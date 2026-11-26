@@ -13,6 +13,11 @@
  *   3. Deploy → New deployment → Web app.
  *        Execute as: Me.   Who has access: Anyone.
  *   4. Copy the web app URL into CAREERS_ENDPOINT in project/pages.jsx.
+ *
+ * Live: Apps Script project "7code Careers page to Job Application Sheet"
+ * (nicu.mardari@7code.ro), web app deployment "Careers page v1", version 2.
+ * To change it: edit there, then Deploy → Manage deployments → edit →
+ * New version (keeps the same URL).
  */
 const SHEET_ID = "1V_kmsCAvI0-XqkF3626HI_9m1o3l4BKUK1lQQIRdUpE";
 const SHEET_NAME = "Form Responses 1";
@@ -67,7 +72,7 @@ function doPost(e) {
       if (ts >= 0) row[ts] = new Date();
       COLUMNS.forEach(([title, key]) => {
         const i = headers.findIndex(h => h.indexOf(title.toLowerCase()) === 0);
-        if (i >= 0) row[i] = String(d[key] || "").trim();
+        if (i >= 0) row[i] = asText(d[key]);
       });
       sh.appendRow(row);
     } finally {
@@ -81,4 +86,11 @@ function doPost(e) {
 
 function json(o) {
   return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON);
+}
+
+// Leading apostrophe keeps every answer as plain text in Sheets:
+// "+40 7..." or "0757..." stay intact and formulas (=, +, -, @) never run.
+function asText(v) {
+  const s = String(v || "").trim();
+  return s ? "'" + s : "";
 }
