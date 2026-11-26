@@ -1138,9 +1138,8 @@ function CareersPage() {
   }), c)))), /*#__PURE__*/React.createElement(CareersField, {
     err: errors.salary,
     k: "salary",
-    label: "Expected salary",
-    hint: "Monthly or hourly, with currency"
-  }, input("salary", "text", "e.g. 35 EUR/h or 4,000 EUR/month", "off"))), /*#__PURE__*/React.createElement(CareersField, {
+    label: "Expected salary"
+  }, input("salary", "text", "", "off"))), /*#__PURE__*/React.createElement(CareersField, {
     err: errors.cv,
     k: "cv",
     label: "Upload your CV"

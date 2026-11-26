@@ -807,7 +807,7 @@ function CareersPage() {
                         ))}
                       </div>
                     </CareersField>
-                    <CareersField err={errors.salary} k="salary" label="Expected salary" hint="Monthly or hourly, with currency">{input("salary", "text", "e.g. 35 EUR/h or 4,000 EUR/month", "off")}</CareersField>
+                    <CareersField err={errors.salary} k="salary" label="Expected salary">{input("salary", "text", "", "off")}</CareersField>
                   </div>
 
                   <CareersField err={errors.cv} k="cv" label="Upload your CV">
