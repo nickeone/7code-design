@@ -9,14 +9,14 @@
  *
  * Setup (once, signed in as nicu.mardari@7code.ro):
  *   1. Open the response Sheet → Extensions → Apps Script. Paste this file.
- *   2. Set CV_FOLDER_ID to the Drive folder where CVs should be stored.
+ *   2. CV_FOLDER_ID is already set to the form's own CV folder.
  *   3. Deploy → New deployment → Web app.
  *        Execute as: Me.   Who has access: Anyone.
  *   4. Copy the web app URL into CAREERS_ENDPOINT in project/pages.jsx.
  */
 const SHEET_ID = "1V_kmsCAvI0-XqkF3626HI_9m1o3l4BKUK1lQQIRdUpE";
 const SHEET_NAME = "Form Responses 1";
-const CV_FOLDER_ID = ""; // Drive folder ID for CVs (from the folder's URL)
+const CV_FOLDER_ID = "1qIBwmXTNg3wkM45t6JRuDaGShs6B46VGnvC7w8G1gFAhocJpYFGiIT3t62gsxcZf63dxFKET"; // "Upload you CV (File responses)", same folder the Google Form uses
 const MAX_CV_BYTES = 10 * 1024 * 1024;
 const ALLOWED_TYPES = [
   "application/pdf",
