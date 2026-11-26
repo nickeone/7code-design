@@ -1138,7 +1138,7 @@ function CareersPage() {
   }), c)))), /*#__PURE__*/React.createElement(CareersField, {
     err: errors.salary,
     k: "salary",
-    label: "Expected salary"
+    label: "Expected compensation"
   }, input("salary", "text", "", "off"))), /*#__PURE__*/React.createElement(CareersField, {
     err: errors.cv,
     k: "cv",
