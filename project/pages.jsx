@@ -642,6 +642,203 @@ function ContactPage() {
 }
 
 // ──────────────────────────────────────────────────────────────────
+// CAREERS — job application. Same questions as the "Job Application - 7code"
+// Google Form; answers go to the same response Sheet through a Google Apps
+// Script web app (docs/careers-apps-script.gs, setup steps inside). Set CAREERS_ENDPOINT to the
+// web app URL to switch submissions on.
+// ──────────────────────────────────────────────────────────────────
+const CAREERS_ENDPOINT = "";
+const CAREERS_ENGLISH = ["A1", "A2", "B1", "B2", "C1", "C2"];
+const CAREERS_COLLAB = ["SRL/PFA", "CIM"];
+const CAREERS_MAX_CV_MB = 10;
+
+function CareersField({ k, label, hint, err, children }) {
+  return (
+    <div className={"field" + (err ? " field--error" : "")}>
+      <label htmlFor={"cv-" + k}>{label} <span className="careers-req">*</span></label>
+      {hint && <span className="careers-hint">{hint}</span>}
+      {children}
+      {err && <span className="field-error">{err}</span>}
+    </div>
+  );
+}
+
+function CareersPage() {
+  useSeoMeta(
+    "Careers at 7code — Apply as a Software Engineer",
+    "Apply to work with 7code, AI-native software engineering company in Cluj-Napoca, Romania. Send your experience and CV in a few minutes."
+  );
+  const empty = { email: "", name: "", phone: "", location: "", linkedin: "", role: "", tech: "", english: "", noticeStart: "", noticeInterview: "", collab: [], salary: "", website: "" };
+  const [form, setForm] = useStateP(empty);
+  const [cv, setCv] = useStateP(null);
+  const [errors, setErrors] = useStateP({});
+  const [sent, setSent] = useStateP(false);
+  const [submitting, setSubmitting] = useStateP(false);
+  const [serverError, setServerError] = useStateP(null);
+
+  const update = (k) => (e) => setForm({ ...form, [k]: e.target.value });
+  const toggleCollab = (v) => setForm({ ...form, collab: form.collab.includes(v) ? form.collab.filter(x => x !== v) : [...form.collab, v] });
+  const pickCv = (e) => {
+    const f = e.target.files && e.target.files[0];
+    if (!f) return;
+    if (f.size > CAREERS_MAX_CV_MB * 1024 * 1024) { setErrors({ ...errors, cv: "File is larger than " + CAREERS_MAX_CV_MB + " MB" }); setCv(null); return; }
+    setErrors({ ...errors, cv: undefined });
+    setCv(f);
+  };
+
+  const readBase64 = (file) => new Promise((resolve, reject) => {
+    const r = new FileReader();
+    r.onload = () => resolve(String(r.result).split(",")[1] || "");
+    r.onerror = reject;
+    r.readAsDataURL(file);
+  });
+
+  const submit = async (e) => {
+    e.preventDefault();
+    const errs = {};
+    const req = ["email", "name", "phone", "location", "linkedin", "role", "tech", "english", "noticeStart", "noticeInterview", "salary"];
+    req.forEach(k => { if (!String(form[k]).trim()) errs[k] = "Required"; });
+    if (form.email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(form.email)) errs.email = "Invalid email";
+    if (form.linkedin && !/linkedin\.com\//i.test(form.linkedin)) errs.linkedin = "Paste your LinkedIn profile URL";
+    if (form.collab.length === 0) errs.collab = "Pick at least one";
+    if (!cv) errs.cv = "Please attach your CV";
+    setErrors(errs);
+    if (Object.keys(errs).length > 0) {
+      const first = document.querySelector(".field--error");
+      if (first) first.scrollIntoView({ behavior: "smooth", block: "center" });
+      return;
+    }
+    setSubmitting(true);
+    setServerError(null);
+    try {
+      if (!CAREERS_ENDPOINT) throw new Error("preview");
+      const payload = { ...form, collab: form.collab.join(", "), cvName: cv.name, cvType: cv.type, cvData: await readBase64(cv) };
+      // text/plain keeps this a simple request (no CORS preflight) for Apps Script.
+      const res = await fetch(CAREERS_ENDPOINT, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(payload) });
+      const data = await res.json();
+      if (data.ok) { setSent(true); trackLead("careers_application"); }
+      else setServerError(data.error || "Submission failed. Please try again.");
+    } catch (err) {
+      setServerError(err && err.message === "preview"
+        ? "Preview only: applications are not connected yet."
+        : "Network error. Please check your connection and try again.");
+    } finally {
+      setSubmitting(false);
+    }
+  };
+
+  const input = (k, type, placeholder, auto) => (
+    <input id={"cv-" + k} name={k} type={type} autoComplete={auto} value={form[k]} onChange={update(k)} placeholder={placeholder} />
+  );
+
+  return (
+    <div className="page">
+      <section className="page-hero">
+        <div className="container">
+          <span className="eyebrow" style={{ justifyContent: "center" }}>Careers</span>
+          <h1>Build AI-Native Products With 7code</h1>
+          <p>Senior engineers working on real client products. Tell us about your experience and send your CV. It takes about five minutes.</p>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="container">
+          <div className="contact-grid careers-grid">
+            <div className="contact-info reveal">
+              <h2 style={{ fontSize: 28 }}>How it works</h2>
+              <ol className="careers-steps">
+                <li><strong>Apply</strong><span>Fill in the form with your stack, availability and CV.</span></li>
+                <li><strong>Interview</strong><span>If your profile fits an open role, we contact you to set up an interview.</span></li>
+                <li><strong>Start</strong><span>We agree the collaboration form and the start date together.</span></li>
+              </ol>
+              <div className="contact-row">
+                <span className="icon-tile"><Icon.email /></span>
+                <div><strong>Questions?</strong><a href="mailto:office@7code.ro" style={{ color: "var(--slate-500)" }}>office@7code.ro</a></div>
+              </div>
+              <div className="contact-row">
+                <span className="icon-tile"><Icon.pin /></span>
+                <div><strong>Office</strong><span>Cluj-Napoca, Romania</span></div>
+              </div>
+            </div>
+
+            <div className="form-card reveal">
+              {sent ? (
+                <div className="form-success">
+                  <div className="check-circle"><Icon.check style={{ width: 28, height: 28 }} /></div>
+                  <h3>Application received.</h3>
+                  <p style={{ marginTop: 8, color: "var(--slate-500)" }}>Thanks for applying. We'll reach out if your profile fits an open role.</p>
+                </div>
+              ) : (
+                <form onSubmit={submit} noValidate>
+                  <div className="careers-group">About you</div>
+                  <div className="form-row">
+                    <CareersField err={errors.name} k="name" label="Full Name">{input("name", "text", "Jane Doe", "name")}</CareersField>
+                    <CareersField err={errors.email} k="email" label="Email Address">{input("email", "email", "jane@email.com", "email")}</CareersField>
+                  </div>
+                  <div className="form-row">
+                    <CareersField err={errors.phone} k="phone" label="Phone (with country code)">{input("phone", "tel", "+40 7xx xxx xxx", "tel")}</CareersField>
+                    <CareersField err={errors.location} k="location" label="Location (city, country)">{input("location", "text", "Cluj-Napoca, Romania", "address-level2")}</CareersField>
+                  </div>
+                  <CareersField err={errors.linkedin} k="linkedin" label="LinkedIn profile URL">{input("linkedin", "url", "https://www.linkedin.com/in/…", "url")}</CareersField>
+
+                  <div className="careers-group">Your experience</div>
+                  <CareersField err={errors.role} k="role" label="Which role are you applying for?">{input("role", "text", "e.g. Senior AI Software Engineer", "off")}</CareersField>
+                  <CareersField err={errors.tech} k="tech" label="Key technologies + years of experience" hint="Example: “React- 3 years; Node.js- 2 years; Docker - 1 year.”">
+                    <textarea id="cv-tech" name="tech" rows="4" value={form.tech} onChange={update("tech")} placeholder="React - 5 years; Node.js - 4 years; AWS - 2 years" />
+                  </CareersField>
+                  <CareersField err={errors.english} k="english" label="English level">
+                    <div className="careers-chips" role="radiogroup" aria-label="English level">
+                      {CAREERS_ENGLISH.map(l => (
+                        <button type="button" key={l} role="radio" aria-checked={form.english === l} className={"careers-chip" + (form.english === l ? " is-on" : "")} onClick={() => setForm({ ...form, english: l })}>{l}</button>
+                      ))}
+                    </div>
+                  </CareersField>
+
+                  <div className="careers-group">Availability & terms</div>
+                  <CareersField err={errors.noticeStart} k="noticeStart" label="Notice period before starting the collaboration">{input("noticeStart", "text", "e.g. 2 weeks", "off")}</CareersField>
+                  <CareersField err={errors.noticeInterview} k="noticeInterview" label="Notice period before interview">{input("noticeInterview", "text", "e.g. 1 day", "off")}</CareersField>
+                  <div className="form-row">
+                    <CareersField err={errors.collab} k="collab" label="What is the desired form of collaboration" hint="Pick one or both">
+                      <div className="careers-chips">
+                        {CAREERS_COLLAB.map(c => (
+                          <button type="button" key={c} aria-pressed={form.collab.includes(c)} className={"careers-chip" + (form.collab.includes(c) ? " is-on" : "")} onClick={() => toggleCollab(c)}>
+                            {form.collab.includes(c) && <Icon.check style={{ width: 14, height: 14 }} />}{c}
+                          </button>
+                        ))}
+                      </div>
+                    </CareersField>
+                    <CareersField err={errors.salary} k="salary" label="Expected salary" hint="Monthly or hourly, with currency">{input("salary", "text", "e.g. 35 EUR/h or 4,000 EUR/month", "off")}</CareersField>
+                  </div>
+
+                  <CareersField err={errors.cv} k="cv" label="Upload your CV">
+                    <label htmlFor="cv-cv" className={"careers-drop" + (cv ? " has-file" : "")}>
+                      <input id="cv-cv" name="cv" type="file" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" onChange={pickCv} />
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                      <span>{cv ? cv.name : "Choose a file"}</span>
+                      <small>{cv ? (cv.size / 1024 / 1024).toFixed(1) + " MB" : "PDF, DOC or DOCX, up to " + CAREERS_MAX_CV_MB + " MB"}</small>
+                    </label>
+                  </CareersField>
+
+                  <div className="careers-hp" aria-hidden="true">
+                    <label htmlFor="cv-website">Website</label>
+                    <input id="cv-website" name="website" type="text" tabIndex="-1" autoComplete="off" value={form.website} onChange={update("website")} />
+                  </div>
+                  {serverError && <div className="field-error" style={{ marginBottom: 12, fontSize: 14 }}>{serverError}</div>}
+                  <button type="submit" className="btn btn--cyan btn--lg" style={{ width: "100%" }} disabled={submitting}>
+                    {submitting ? "Sending…" : <span style={{ display: "flex", alignItems: "center", gap: 8 }}>Send application <Icon.arrow /></span>}
+                  </button>
+                  <p className="careers-privacy">By applying you agree that 7code stores your application to assess it for current and future roles. See our <a href="/privacy-policy">privacy policy</a>.</p>
+                </form>
+              )}
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}
+
+// ──────────────────────────────────────────────────────────────────
 // CASE STUDIES, moved to case-studies.jsx (variants live there)
 // ──────────────────────────────────────────────────────────────────
 function _CaseStudiesPage_DEPRECATED() {
@@ -1063,6 +1260,7 @@ window.ProcessPage = ProcessPage;
 window.AboutPage = AboutPage;
 window.BlogPage = BlogPage;
 window.ContactPage = ContactPage;
+window.CareersPage = CareersPage;
 window.AiMvpPage = AiMvpPage;
 window.UkGeoPage = UkGeoPage;
 window.CompareAgencyFreelancerPage = CompareAgencyFreelancerPage;
