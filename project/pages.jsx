@@ -644,10 +644,10 @@ function ContactPage() {
 // ──────────────────────────────────────────────────────────────────
 // CAREERS — job application. Same questions as the "Job Application - 7code"
 // Google Form; answers go to the same response Sheet through a Google Apps
-// Script web app (docs/careers-apps-script.gs, setup steps inside). Set CAREERS_ENDPOINT to the
-// web app URL to switch submissions on.
+// Script web app (docs/careers-apps-script.gs). Apps Script project:
+// "7code Careers page to Job Application Sheet" (nicu.mardari@7code.ro).
 // ──────────────────────────────────────────────────────────────────
-const CAREERS_ENDPOINT = "";
+const CAREERS_ENDPOINT = "https://script.google.com/macros/s/AKfycbyXBUYCOVzNHD2hF8Mqjp7RfY6qV2V-DgTDU-mQVgIEpWwIHw3l52r6G9We_kE_IATD/exec";
 const CAREERS_ENGLISH = ["A1", "A2", "B1", "B2", "C1", "C2"];
 const CAREERS_COLLAB = ["SRL/PFA", "CIM"];
 const CAREERS_MAX_CV_MB = 10;
