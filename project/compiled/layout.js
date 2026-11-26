@@ -461,6 +461,8 @@ function Footer() {
   }, "Blog")), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("a", {
     href: "/contact"
   }, "Contact")), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("a", {
+    href: "/careers"
+  }, "Careers")), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("a", {
     href: "https://clutch.co/profile/7code#reviews",
     target: "_blank",
     rel: "noopener noreferrer"

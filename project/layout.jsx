@@ -316,6 +316,7 @@ function Footer() {
               <li><a href="/process">Our Process</a></li>
               <li><a href="/blog">Blog</a></li>
               <li><a href="/contact">Contact</a></li>
+              <li><a href="/careers">Careers</a></li>
               <li><a href="https://clutch.co/profile/7code#reviews" target="_blank" rel="noopener noreferrer">Reviews on Clutch</a></li>
             </ul>
           </div>
