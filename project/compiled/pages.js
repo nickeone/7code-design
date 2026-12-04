@@ -1350,7 +1350,7 @@ function _CaseStudiesPage_DEPRECATED() {
 // AI MVP DEVELOPMENT LANDING PAGE
 // ──────────────────────────────────────────────────────────────────
 function AiMvpPage() {
-  useSeoMeta("AI MVP Development — Ship in 6 Weeks | 7code", "AI MVP development by 7Code. LLM-powered products designed, built, and shipped in six weeks. Evaluation harness, cloud infrastructure, and production launch included.");
+  useSeoMeta("MVP Development Company — AI MVPs in 6 Weeks | 7code", "MVP development company for AI products: we design, build and launch your MVP in six weeks, with an evaluation harness and production cloud. From €50,000.");
   const steps = [{
     step: "01",
     title: "Week 1–2: Discovery & eval design",
@@ -1399,6 +1399,9 @@ function AiMvpPage() {
     q: "What's included in the six-week scope?",
     a: "Product design (AI-aware UX), the LLM or agent integration, RAG pipeline if needed, evaluation harness, production cloud deployment, basic observability (latency, cost, error rate), and a handover package. It does not include extensive data migration, complex third-party integrations, or mobile apps, those extend the timeline."
   }, {
+    q: "How much does MVP development cost at 7code?",
+    a: "AI MVPs at 7code have a fixed scope, with pricing from €50,000. The price covers design, the LLM or agent build, the evaluation harness, production deployment and 30 days of hypercare after launch. The exact figure depends on the integrations and data the MVP needs."
+  }, {
     q: "What if we want to build further after the MVP?",
     a: "Most clients do. We typically move to a sprint retainer (two-week sprints, rolling monthly) or an outstaffing arrangement where we embed one or two senior engineers in your team. The MVP's clean architecture and eval harness make it straightforward to add features without accumulating technical debt."
   }];
@@ -1413,7 +1416,7 @@ function AiMvpPage() {
     style: {
       justifyContent: "center"
     }
-  }, "AI MVP Development"), /*#__PURE__*/React.createElement("h1", null, "AI MVP Development \u2014 Production-Ready in Weeks"), /*#__PURE__*/React.createElement("p", {
+  }, "AI MVP Development"), /*#__PURE__*/React.createElement("h1", null, "AI MVP Development Company \u2014 Production-Ready in Six Weeks"), /*#__PURE__*/React.createElement("p", {
     className: "answer-first",
     style: {
       maxWidth: 720,

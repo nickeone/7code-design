@@ -376,6 +376,9 @@ const RESOURCES_DATA = {
       heading: "7code's Position in the Romanian Market",
       body: "7code (Seven Code Development SRL) was founded in 2017 in Cluj-Napoca. The company has grown from a generalist software agency to a specialist AI product engineering firm serving clients in the UK, EU, UAE, and US. 7code's differentiation within the Romanian market rests on three pillars: AI-first specialisation — 7code has structured its entire service line around AI product engineering, AI process automation, LLM agent development, and cloud agentic infrastructure. Senior-only policy — 7code does not place junior engineers on client engagements. Business-outcome focus — 7code measures project success by client business outcomes and begins with a business case.",
       blocks: [{
+        type: "p-html",
+        text: "Ways to work with us: <a href=\"/service/ai-outstaffing\">IT staff augmentation</a> with senior engineers from €45/h, <a href=\"/ai-mvp-development\">AI MVP development</a> in six weeks, and <a href=\"/solutions/automate-business-processes\">business process automation services</a> for operations teams. For rates in detail, read <a href=\"/blog/senior-developer-cost-romania-vs-poland\">senior developer cost in Romania vs Poland</a>."
+      }, {
         type: "book-call",
         title: "Need senior engineers in Romania?",
         text: "Book 20 minutes. Tell us the role and your team's time zone, and we'll tell you whether we have a senior match and what it costs."
@@ -420,10 +423,18 @@ const RESOURCES_DATA = {
       body: "Control: staff augmentation places maximum control with the client — you direct each individual engineer day-to-day. Dedicated teams distribute control differently: you set business priorities and strategic direction; the team translates those into tasks and takes collective ownership of delivery. Team management: in staff augmentation, every management touchpoint falls on the client's team. In a dedicated team, day-to-day management is handled within the team itself. Speed to start: staff augmentation is faster (days to weeks per individual). Dedicated teams take slightly longer to assemble (2–4 weeks) because team composition must be considered as a whole. Cost structure: staff augmentation costs are per-head and variable. Dedicated team costs are more fixed — a monthly team rate that provides predictability for budgeting. IP ownership risk: low in both models when contracts are properly structured."
     }, {
       heading: "When Staff Augmentation Works Best",
-      body: "Staff augmentation works best when: you need to fill a specific, defined skill gap quickly; your engagement is project-bounded with a clear end date; your in-house team has the management capacity to direct and supervise external individuals; and you need flexibility to scale up and down based on workload. It is the faster path when you need to fill a specific role quickly — a senior backend engineer for a sprint that starts next Monday. Individual engineers can be profiled, selected, and onboarded within one to two weeks."
+      body: "Staff augmentation works best when: you need to fill a specific, defined skill gap quickly; your engagement is project-bounded with a clear end date; your in-house team has the management capacity to direct and supervise external individuals; and you need flexibility to scale up and down based on workload. It is the faster path when you need to fill a specific role quickly — a senior backend engineer for a sprint that starts next Monday. Individual engineers can be profiled, selected, and onboarded within one to two weeks.",
+      blocks: [{
+        type: "p-html",
+        text: "7code offers <a href=\"/service/ai-outstaffing\">IT staff augmentation</a> with senior engineers who join your sprints, from €45/h on a monthly rolling contract."
+      }]
     }, {
       heading: "When a Dedicated Team Works Best",
-      body: "A dedicated team works best when: you are building or maintaining a product over an extended period; you want a team with collective ownership and internal accountability; you prefer to manage outcomes rather than individuals; and engineering continuity matters to your delivery model. Dedicated teams typically run on three-month minimum commitments. The upfront investment in assembly pays back in faster collective ramp-up once the team is running."
+      body: "A dedicated team works best when: you are building or maintaining a product over an extended period; you want a team with collective ownership and internal accountability; you prefer to manage outcomes rather than individuals; and engineering continuity matters to your delivery model. Dedicated teams typically run on three-month minimum commitments. The upfront investment in assembly pays back in faster collective ramp-up once the team is running.",
+      blocks: [{
+        type: "p-html",
+        text: "For a team that owns delivery end to end, see <a href=\"/service/ai-product-engineering\">AI-native product engineering</a>."
+      }]
     }, {
       heading: "Frequently Asked Questions",
       faqs: [{

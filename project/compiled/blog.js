@@ -273,6 +273,9 @@ const POSTS = [{
     type: "h2",
     text: "Want to talk it through?"
   }, {
+    type: "p-html",
+    text: "To see how we scope and price this work, read about our <a href=\"/solutions/automate-business-processes\">business process automation services</a>."
+  }, {
     type: "book-call",
     text: "Book 20 minutes with us. Tell us what your team does by hand, and we’ll tell you honestly whether to buy software, automate, or leave it as it is."
   }, {
@@ -348,6 +351,9 @@ const POSTS = [{
   }, {
     type: "h2",
     text: "Not sure which fits you?"
+  }, {
+    type: "p-html",
+    text: "If automation wins for your case, our <a href=\"/solutions/automate-business-processes\">business process automation services</a> start with a pilot on one process."
   }, {
     type: "book-call",
     text: "Book 20 minutes with us. Tell us the process, and we’ll tell you honestly whether to automate or hire."
@@ -440,6 +446,9 @@ const POSTS = [{
     type: "h2",
     text: "Not sure where to start?"
   }, {
+    type: "p-html",
+    text: "Once you have picked the process, see how our <a href=\"/solutions/automate-business-processes\">business process automation services</a> take it from pilot to production."
+  }, {
     type: "book-call",
     text: "Book 20 minutes with us. Tell us your top three manual processes and we’ll tell you which one to do first."
   }, {
@@ -519,6 +528,9 @@ const POSTS = [{
     type: "h2",
     text: "Want a number for your process?"
   }, {
+    type: "p-html",
+    text: "For scope, process and pilot pricing, see our <a href=\"/solutions/automate-business-processes\">business process automation services</a>."
+  }, {
     type: "book-call",
     text: "Book 20 minutes with us. Tell us what you’re trying to automate, and we’ll tell you which scope fits, roughly what it costs, and whether it’s worth doing at all."
   }, {
@@ -589,6 +601,9 @@ const POSTS = [{
   }, {
     type: "p",
     text: "The Discovery Mission isn't a sales motion, it's an engineering decision. Walk away with a build-ready plan, even if you decide not to build with us."
+  }, {
+    type: "p-html",
+    text: "After discovery, the next step is usually a six-week build: see <a href=\"/ai-mvp-development\">AI MVP development</a>."
   }]
 }, {
   slug: "ship-ai-mvp-six-weeks",
@@ -650,6 +665,9 @@ const POSTS = [{
   }, {
     type: "p",
     text: "The goal of an AI MVP isn't to ship the AI product. It's to learn whether you should."
+  }, {
+    type: "p-html",
+    text: "For scope, deliverables and pricing, see our <a href=\"/ai-mvp-development\">AI MVP development</a> page."
   }]
 }, {
   slug: "ai-engineering-pricing-fixed-vs-time-materials",
@@ -771,6 +789,9 @@ const POSTS = [{
   }, {
     type: "p",
     text: "AI agents in manufacturing aren't a 2030 story. They're a 2026 story for the factories that get the architecture right."
+  }, {
+    type: "p-html",
+    text: "To see how we build and run agents like these, read about our <a href=\"/service/llm-agent-development\">AI agent development services</a>."
   }]
 }, {
   slug: "ai-native-automation-crm-erp-iot",
@@ -823,6 +844,9 @@ const POSTS = [{
   }, {
     type: "p",
     text: "Pick one cross-system workflow that costs your operators measurable hours every week. Build a thin agent that does just that workflow. Instrument the eval set. Ship in six weeks. Then expand the agent's tool surface, not the agent's count."
+  }, {
+    type: "p-html",
+    text: "See also our <a href=\"/solutions/automate-business-processes\">business process automation services</a> and our <a href=\"/service/llm-agent-development\">AI agent development services</a>."
   }]
 }, {
   slug: "adrenaline-ai-debugger-case-study",
@@ -1031,6 +1055,9 @@ const POSTS = [{
   }, {
     type: "p",
     text: "We don't compromise on the four-hour overlap, the in-person quarter, or the weekly prompt review. Cut any of them and the feedback loops break. Once they break, the eval pass-rate slides quietly for weeks before anyone notices."
+  }, {
+    type: "p-html",
+    text: "Want senior engineers in your time zone without building a pod yourself? See our <a href=\"/service/ai-outstaffing\">IT staff augmentation</a> service."
   }]
 }, {
   slug: "switch-ai-engineering-partner",
@@ -1135,6 +1162,9 @@ const POSTS = [{
   }, {
     type: "p",
     text: "We don't recommend outstaffing for the discovery phase or the first MVP. Those are short, fixed-scope engagements where a project-based model aligns incentives better. Outstaffing earns its place from month four onwards, when the product is live, the roadmap is real, and the client needs a long-running team that knows the system."
+  }, {
+    type: "p-html",
+    text: "For how this works with 7code in practice, see our <a href=\"/service/ai-outstaffing\">IT staff augmentation</a> service."
   }]
 }, {
   slug: "lessons-from-london-tech-week-ai",
@@ -1565,6 +1595,9 @@ const POSTS = [{
   }, {
     type: "p",
     text: "The pattern across all of them: strong university computer science programmes, senior engineers who've worked on production AI systems at scale, and timezone overlap that makes real-time collaboration with UK and EU teams natural, not forced."
+  }, {
+    type: "p-html",
+    text: "Need one or two senior engineers inside your own team rather than a hire? See our <a href=\"/service/ai-outstaffing\">IT staff augmentation</a> service: senior engineers from €45/h, invoiced monthly."
   }, {
     type: "book-call",
     title: "Hiring nearshore AI engineers?",

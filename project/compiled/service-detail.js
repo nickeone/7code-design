@@ -455,7 +455,7 @@ const SERVICES_DATA = {
   "ai-outstaffing": {
     slug: "ai-outstaffing",
     title: "AI Engineering Outstaffing",
-    h1: "AI Engineering Outstaffing & Staff Augmentation",
+    h1: "IT Staff Augmentation & AI Engineering Outstaffing",
     shortTitle: "AI Outstaffing",
     tagline: "Senior AI engineers embedded in your team, matched in days, not months. Your roadmap, your rituals, our engineers.",
     summary: "The AI talent market is broken for most companies. Senior engineers with production LLM experience are expensive, rare, and not responding to LinkedIn. The teams winning with AI right now aren't the ones with the biggest recruiting budgets, they're the ones who found a smarter way to access the talent. We embed our engineers directly into your team: your Slack, your standups, your sprint cadence. You get the leverage of a specialist without the overhead of a hire.",
@@ -517,9 +517,18 @@ const SERVICES_DATA = {
       desc: "Monthly rolling contract. A dedicated account lead on our side handles performance, feedback, and any escalations, so you get the responsiveness of a direct hire without the HR overhead. Scale up or down with 30 days' notice."
     }],
     cases: ["numerize", "drum-bun", "lidl-road-safety"],
-    seoTitle: "AI Engineering Outstaffing — Senior Engineers | 7code",
-    metaDescription: "AI engineering outstaffing by 7Code. Senior AI and ML engineers with LLM, RAG, and MLOps experience, embedded in your team in 72 hours. No lock-in.",
+    seoTitle: "IT Staff Augmentation Services — Senior Engineers | 7code",
+    metaDescription: "IT staff augmentation from Romania: senior AI and full-stack engineers embedded in your team, from €45/h, monthly rolling. First profiles in 72 hours.",
     faqs: [{
+      q: "What is IT staff augmentation?",
+      a: "IT staff augmentation means adding external engineers to your own team for as long as you need them. They work inside your tools, standups and sprints, under your direction, while 7code employs them and handles contracts, equipment and replacement. You get senior capacity without a permanent hire."
+    }, {
+      q: "How much does IT staff augmentation cost with 7code?",
+      a: "Senior engineers start from €45 per hour. You are invoiced monthly for the work done, on a monthly rolling contract. The rate for a specific role depends on seniority and skills; we confirm it together with the matched profiles."
+    }, {
+      q: "How does staff augmentation work with 7code?",
+      a: "You describe the role, the stack and your team's hours. We send matched senior profiles, your team interviews them, and the engineer you choose joins your tools and sprints. After the start we hold check-ins with you and with the engineer every two to four weeks, so issues surface early."
+    }, {
       q: "What is AI outstaffing?",
       a: "AI outstaffing means placing dedicated AI engineers from 7code — including LLM specialists, ML engineers, AI architects, and data engineers — directly within a client’s team. The engineers work exclusively on the client’s projects, using the client’s tools and processes, under the client’s day-to-day direction, with 7code handling employment, HR, benefits, and technical oversight."
     }, {
@@ -559,7 +568,7 @@ const SERVICES_DATA = {
   "llm-agent-development": {
     slug: "llm-agent-development",
     title: "LLM & Agent Development",
-    h1: "LLM & AI Agent Development",
+    h1: "AI Agent & LLM Development Services",
     shortTitle: "LLM & Agents",
     tagline: "Custom LLM integrations and multi-step agent systems built for production, not demos. From OpenAI and Anthropic API integrations to LangGraph pipelines with full evaluation coverage.",
     summary: "LLM and agent development is where most teams underestimate the gap between a working prototype and a reliable production system. We build that layer: prompt architectures that hold under adversarial input, retrieval pipelines tuned on held-out eval sets, multi-step agents with state persistence and human-in-the-loop checkpoints, and the observability to catch model drift before users file tickets. We've shipped LLM-first products across news, healthcare, legal, and enterprise SaaS — and we know the difference between a demo that impresses a boardroom and a system that earns trust at scale.",
@@ -625,9 +634,12 @@ const SERVICES_DATA = {
       url: "/solutions/ai-agents-for-business-operations"
     },
     cases: ["wholesum", "daily8", "hera"],
-    seoTitle: "LLM & Agent Development Services | 7code AI Agency",
-    metaDescription: "Custom LLM and agent development by 7Code. OpenAI and Anthropic integrations, LangGraph pipelines, RAG systems, and eval-gated releases for production AI.",
+    seoTitle: "AI Agent Development Services — LLM & RAG | 7code",
+    metaDescription: "AI agent development services: LLM agents, RAG systems and OpenAI or Anthropic integrations, built with evaluation harnesses and run in production.",
     faqs: [{
+      q: "What does an AI agent development company do?",
+      a: "An AI agent development company designs, builds and runs software agents that use a large language model to read a request, call your systems and decide the next step. 7code first defines the agent's job and the mistakes it must not make, then builds it with retrieval (RAG), guardrails and an evaluation set, and runs it in production with logging and escalation to a person."
+    }, {
       q: "What are LLM agents?",
       a: "LLM agents are AI systems that use large language models as a reasoning engine to plan, make decisions, and take actions — calling tools, querying databases, browsing the web, or triggering other systems — in pursuit of a defined goal. Unlike a simple chatbot, an agent can decompose complex tasks, retry on failure, and operate autonomously over multiple steps."
     }, {
@@ -635,7 +647,7 @@ const SERVICES_DATA = {
       a: "Common enterprise use cases include: AI research agents that gather and synthesise information; customer support agents that resolve queries end-to-end; sales agents that enrich CRM records and draft outreach; compliance agents that monitor documents for regulatory changes; and operations agents that orchestrate multi-system workflows without human handoffs. 7code builds purpose-built agents for each context."
     }, {
       q: "How much does it cost to build an LLM agent?",
-      a: "Costs depend on scope and complexity. 7code provides fixed-price Discovery Sprints so clients understand architecture and cost before committing to the full build. Contact office@7code.ro for a scoped estimate."
+      a: "Costs depend on scope and complexity. 7code provides fixed-price Discovery Sprints so clients understand architecture and cost before committing to the full build. As a reference, automation pilots start from €10,000 and product builds from €50,000. Contact office@7code.ro for a scoped estimate."
     }, {
       q: "How long does it take to build an LLM agent?",
       a: "A production-ready single-purpose LLM agent typically takes four to eight weeks to build, including discovery, architecture, development, evaluation, and deployment. Multi-agent systems or agents requiring deep integration with enterprise systems may take twelve to twenty weeks. 7code uses two-week sprint cycles with working demos at the end of each sprint."
