@@ -40,11 +40,11 @@ const SEO_TITLES = {
   "/service/ai-automation": "AI Process Automation Services | 7code",
   "/service/cloud-agentic-infra": "Cloud & Agentic Infrastructure for AI Products | 7code",
   "/service/ai-outstaffing": "IT Staff Augmentation Services — Senior Engineers | 7code",
-  "/service/llm-agent-development": "AI Agent Development Services — LLM & RAG | 7code",
+  "/service/llm-agent-development": "LLM Integration & RAG Development Services | 7code",
   "/solutions": "Business Problems We Solve: Integration, Automation, AI Agents | 7code",
   "/solutions/connect-business-systems": "Connect ERP, CRM & Business Systems Without Replacing Them | 7code",
   "/solutions/automate-business-processes": "Business Process Automation Services for SMEs | 7code",
-  "/solutions/ai-agents-for-business-operations": "AI Agents for Business Operations: What They Do and Don't | 7code",
+  "/solutions/ai-agents-for-business-operations": "AI Agent Development Services for Operations | 7code",
   "/case-study/revote": "ReVote: Remote Voting for the European Parliament | 7code",
   "/case-study/cloud-of-legacy": "Cloud of Legacy: Secure Digital Inheritance | 7code",
   "/case-study/melsonic": "Melsonic: AI Guitar Learning with Live Feedback | 7code",
@@ -163,14 +163,14 @@ const SERVICES = [
   {"slug":"cloud-agentic-infra","title":"Cloud & Agentic Infrastructure","description":"Cloud and agentic infrastructure by 7Code. AWS, GCP, and Azure foundations for AI products, agent pipelines (LangGraph, Temporal), vector stores, eval CI, and cost optimisation.","ogImage":"/project/uploads/g42-fleet-hero.jpg"},
   {"slug":"ai-outstaffing","title":"AI Engineering Outstaffing","description":"IT staff augmentation from Romania: senior AI and full-stack engineers embedded in your team, from €45/h, monthly rolling. First profiles in 72 hours.","ogImage":"/project/uploads/hera-hero.jpg"},
   {"slug":"product-strategy","title":"Product Strategy & Design","description":"Product strategy and design by 7Code. Discovery to design system for AI-native products, UX for streaming, confidence, and fallback paths. Figma to code.","ogImage":"/project/uploads/melsonic-hero.jpg"},
-  {"slug":"llm-agent-development","title":"LLM & Agent Development","description":"AI agent development services: LLM agents, RAG systems and OpenAI or Anthropic integrations, built with evaluation harnesses and run in production.","ogImage":"/project/uploads/daily8-hero.png"},
+  {"slug":"llm-agent-development","title":"LLM & Agent Development","description":"LLM integration and RAG development: OpenAI and Anthropic integrations, retrieval pipelines, agent workflows and evaluation harnesses for production AI.","ogImage":"/project/uploads/daily8-hero.png"},
 ];
 
 // Problem-focused pages (project/solutions.jsx). `service` is the matching technical service page.
 const SOLUTIONS = [
   {"slug":"connect-business-systems","title":"Connect Your Business Systems","service":"system-integrations","description":"Connect your ERP, CRM and finance systems so data moves automatically, without replacing the software you use. Custom system integration by 7code.","ogImage":"/project/uploads/numerize-hero.jpg"},
   {"slug":"automate-business-processes","title":"Automate Manual Business Processes","service":"ai-automation","description":"Business process automation services for SMEs: invoices, approvals, procurement and documents, with integrations and AI where it helps. Pilots from €10,000.","ogImage":"/project/uploads/wholesum-hero.png","offer":{"name":"Process automation pilot","description":"One business process automated end to end, with a working, measured result in 4–6 weeks.","minPrice":10000}},
-  {"slug":"ai-agents-for-business-operations","title":"AI Agents for Business Operations","service":"llm-agent-development","description":"AI agents that read requests, pull data from your ERP and CRM, decide the next step and act, with RAG, guardrails, observability and eval-gated releases.","ogImage":"/project/uploads/hera-hero.jpg"},
+  {"slug":"ai-agents-for-business-operations","title":"AI Agents for Business Operations","service":"llm-agent-development","description":"AI agent development services for business operations: agents that read requests, pull data from your ERP and CRM, decide the next step and act.","ogImage":"/project/uploads/hera-hero.jpg"},
 ];
 
 const EXPERTISE = [

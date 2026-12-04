@@ -236,7 +236,7 @@ const SOLUTIONS_DATA = {
     navTitle: "AI agents for operations",
     navDesc: "Agents that gather data, decide the next step and act",
     eyebrow: "AI agents for business operations",
-    h1: "AI agents for business operations.",
+    h1: "AI agent development for business operations.",
     h1Accent: "For work that needs more than rules.",
     lead: "We build AI agents that read requests, pull data from your systems, decide the next step and act on it, and pass anything outside their remit to a person.",
     sub: "Each agent is connected to your ERP, CRM and internal tools, grounded in your data with RAG, limited by explicit guardrails and eval-gated every release.",
@@ -307,12 +307,13 @@ const SOLUTIONS_DATA = {
       {
         type: "faq", eyebrow: "Frequently asked", title: "Frequently asked questions about AI agents for business operations",
         items: [
+          { q: "What does an AI agent development company do?", a: "An AI agent development company designs, builds and runs software agents that use a large language model to read a request, call your systems and decide the next step. 7code first defines the agent's job and the mistakes it must not make, then builds it with retrieval (RAG), guardrails and an evaluation set, and runs it in production with logging and escalation to a person." },
           { q: "What is an AI agent in business?", a: "A business AI agent is software that reads information, decides the next step and takes action in your systems through the tools it is given. Unlike a chatbot, it does work: it retrieves records, compares documents, updates tickets and prepares decisions for people to approve." },
           { q: "What is the difference between an AI agent and an AI chatbot?", a: "A chatbot answers messages. An agent also retrieves data from connected systems, calls tools, takes the actions it is permitted to take and coordinates multi-step work. What it may do is set by its tools, permissions and guardrails." },
           { q: "Can AI agents connect to our existing ERP and CRM?", a: "Yes, through their APIs or other integration interfaces. The agent gets scoped access: it can read and change only what its task needs, and every call is logged." },
           { q: "Can AI agents automate finance and accounting tasks?", a: "They handle the information work: invoice analysis, document comparison, reconciliation support and exception flagging. Payments, postings and approvals stay with your finance team." },
           { q: "Are AI agents safe to use in business operations?", a: "They are as safe as their guardrails: scoped permissions, human approval on payments and other high-impact actions, audit logs, and an evaluation set every release must pass. Agents still make mistakes, which is why every action is traced and reviewable." },
-          { q: "How much does it cost to develop a custom AI agent?", a: "It depends on the task, the number of systems the agent connects to, data access, security and testing. A focused agent for one operational task is a very different scope from a multi-agent system across departments, so we assess the use case before estimating." },
+          { q: "How much does it cost to develop a custom AI agent?", a: "It depends on the task, the number of systems the agent connects to, data access, security and testing. A focused agent for one operational task is a very different scope from a multi-agent system across departments, so we assess the use case before estimating. As a reference, automation pilots start from €10,000 and product builds from €50,000." },
         ],
       },
     ],

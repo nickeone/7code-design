@@ -479,7 +479,7 @@ const POSTS = [
       { type: "h2", text: "What production looks like" },
       { type: "bullets", items: ["A defined eval suite that runs nightly against real factory data", "A policy file that an ops manager, not an engineer, can read", "A human-in-the-loop console for any action above a defined risk threshold", "An audit trail every regulator and internal auditor can read", "A monthly review of the policy and a quarterly review of the model choice"] },
       { type: "p", text: "AI agents in manufacturing aren't a 2030 story. They're a 2026 story for the factories that get the architecture right." },
-      { type: "p-html", text: "To see how we build and run agents like these, read about our <a href=\"/service/llm-agent-development\">AI agent development services</a>." },
+      { type: "p-html", text: "To see how we build and run agents like these, read about our <a href=\"/solutions/ai-agents-for-business-operations\">AI agent development services</a>." },
     ],
   },
   {
@@ -505,7 +505,7 @@ const POSTS = [
       { type: "p", text: "We don't recommend rewriting your CRM or ERP. The wins are at the orchestration layer, the agents, the retrieval, the natural-language interfaces, not in the systems of record. Keep the boring databases boring and put the intelligence in the agents that speak to them." },
       { type: "h2", text: "How to start" },
       { type: "p", text: "Pick one cross-system workflow that costs your operators measurable hours every week. Build a thin agent that does just that workflow. Instrument the eval set. Ship in six weeks. Then expand the agent's tool surface, not the agent's count." },
-      { type: "p-html", text: "See also our <a href=\"/solutions/automate-business-processes\">business process automation services</a> and our <a href=\"/service/llm-agent-development\">AI agent development services</a>." },
+      { type: "p-html", text: "See also our <a href=\"/solutions/automate-business-processes\">business process automation services</a> and our <a href=\"/solutions/ai-agents-for-business-operations\">AI agent development services</a>." },
     ],
   },
   {

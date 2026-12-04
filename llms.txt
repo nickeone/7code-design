@@ -10,14 +10,14 @@
 - [AI Process Automation Services](https://www.7code.tech/service/ai-automation): AI & process automation by 7Code. RAG copilots, agentic workflows, and LLM integrations grounded in your data, evaluated rigorously, and shipped to production in six weeks.
 - [Cloud & Agentic Infrastructure for AI Products](https://www.7code.tech/service/cloud-agentic-infra): Cloud and agentic infrastructure by 7Code. AWS, GCP, and Azure foundations for AI products, agent pipelines (LangGraph, Temporal), vector stores, eval CI, and cost optimisation.
 - [IT Staff Augmentation Services — Senior Engineers](https://www.7code.tech/service/ai-outstaffing): IT staff augmentation from Romania: senior AI and full-stack engineers embedded in your team, from €45/h, monthly rolling. First profiles in 72 hours.
-- [AI Agent Development Services — LLM & RAG](https://www.7code.tech/service/llm-agent-development): AI agent development services: LLM agents, RAG systems and OpenAI or Anthropic integrations, built with evaluation harnesses and run in production.
+- [LLM Integration & RAG Development Services](https://www.7code.tech/service/llm-agent-development): LLM integration and RAG development: OpenAI and Anthropic integrations, retrieval pipelines, agent workflows and evaluation harnesses for production AI.
 
 ## Solutions (business problems we solve)
 
 - [Solutions — Business Problems We Solve](https://www.7code.tech/solutions): Start from the problem, not the technology: connect business systems, automate manual processes, and put AI agents to work in operations.
 - [Connect Your Business Systems](https://www.7code.tech/solutions/connect-business-systems): Connect ERP, CRM and finance systems so data moves automatically, without replacing the software you use.
 - [Business Process Automation Services for SMEs](https://www.7code.tech/solutions/automate-business-processes): Business process automation services for SMEs: invoices, approvals, procurement and documents, with integrations and AI where it helps. Pilots from €10,000, 4–6 weeks.
-- [AI Agents for Business Operations](https://www.7code.tech/solutions/ai-agents-for-business-operations): What an AI agent does and doesn't do, where it works, and how 7code builds agents with RAG, guardrails, observability and eval-gated releases.
+- [AI Agent Development Services for Business Operations](https://www.7code.tech/solutions/ai-agents-for-business-operations): AI agent development services for business operations: agents that read requests, pull data from your ERP and CRM, decide the next step and act. Built with RAG, guardrails, observability and eval-gated releases.
 
 ## Industries
 
