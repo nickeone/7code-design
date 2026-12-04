@@ -55,6 +55,7 @@ const SEO_TITLES = {
   "/expertise/defence": "AI Software Development for Defence & Security | 7code",
   "/expertise/hr": "AI Software Development for HR | 7code",
   "/expertise/operations": "AI Software Development for Operations | 7code",
+  "/blog/top-nearshore-ai-development-agencies-europe": "How to Choose a Nearshore AI Development Agency (2026) | 7code",
   "/blog/ai-discovery-mission-de-risk-ai-products": "The AI Discovery Mission: de-risk AI in four weeks | 7code",
   "/blog/ai-engineering-pricing-fixed-vs-time-materials": "Fixed price vs. T&M for AI engineering: LLM budgets | 7code",
   "/blog/senior-engineers-ai-leverage": "Why senior engineers with AI beat junior copilots | 7code",
@@ -89,7 +90,7 @@ const BLOG_UPDATED = {
   "ai-engineering-pricing-fixed-vs-time-materials": "2026-05-06",
   "ship-ai-mvp-six-weeks": "2026-05-06",
   "ai-discovery-mission-de-risk-ai-products": "2026-05-06",
-  "top-nearshore-ai-development-agencies-europe": "2026-10-20",
+  "top-nearshore-ai-development-agencies-europe": "2026-12-04",
   "how-to-hire-nearshore-ai-engineers": "2026-10-20"
 };
 
@@ -233,7 +234,7 @@ const BLOG_POSTS = [
   {"slug":"low-code-no-code-vs-custom-development","title":"Low code / no code vs. custom development: making the right choice for your product","description":"Low-code platforms are powerful for standard needs. Custom code is the only answer when your product demands performance, flexibility, and long-term viability.","datePublished":"2023-10-10"},
   {"slug":"migrating-users-auth0-python","title":"Migrating users between Auth0 tenants in Python: handling large payloads","description":"A practical guide to the pitfalls, edge cases, and Python patterns for moving users from one Auth0 tenant to another, without data loss or downtime.","datePublished":"2023-10-25"},
   {"slug":"how-to-hire-nearshore-ai-engineers","title":"How to Hire Nearshore AI Engineers: A Practical Guide for CTOs","description":"Hiring nearshore AI engineers is faster and cheaper than most CTOs expect — if you evaluate the right signals and avoid the three most common mistakes.","datePublished":"2026-06-09"},
-  {"slug":"top-nearshore-ai-development-agencies-europe","title":"Top 5 Nearshore AI Development Agencies in Europe (2026)","description":"A structured comparison of the leading nearshore AI engineering agencies serving UK and EU clients in 2026, based on delivery track record, team seniority, and AI specialism.","datePublished":"2026-07-14"},
+  {"slug":"top-nearshore-ai-development-agencies-europe","title":"How to Choose a Nearshore AI Development Agency in Europe (2026)","description":"Five checks for choosing a nearshore AI development agency in Europe: AI specialism, team seniority, delivery model, client base and time zone.","datePublished":"2026-07-14"},
 ];
 
 // ──────────────────────────────────────────────────────────────────────────
