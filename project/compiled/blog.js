@@ -791,7 +791,7 @@ const POSTS = [{
     text: "AI agents in manufacturing aren't a 2030 story. They're a 2026 story for the factories that get the architecture right."
   }, {
     type: "p-html",
-    text: "To see how we build and run agents like these, read about our <a href=\"/service/llm-agent-development\">AI agent development services</a>."
+    text: "To see how we build and run agents like these, read about our <a href=\"/solutions/ai-agents-for-business-operations\">AI agent development services</a>."
   }]
 }, {
   slug: "ai-native-automation-crm-erp-iot",
@@ -846,7 +846,7 @@ const POSTS = [{
     text: "Pick one cross-system workflow that costs your operators measurable hours every week. Build a thin agent that does just that workflow. Instrument the eval set. Ship in six weeks. Then expand the agent's tool surface, not the agent's count."
   }, {
     type: "p-html",
-    text: "See also our <a href=\"/solutions/automate-business-processes\">business process automation services</a> and our <a href=\"/service/llm-agent-development\">AI agent development services</a>."
+    text: "See also our <a href=\"/solutions/automate-business-processes\">business process automation services</a> and our <a href=\"/solutions/ai-agents-for-business-operations\">AI agent development services</a>."
   }]
 }, {
   slug: "adrenaline-ai-debugger-case-study",

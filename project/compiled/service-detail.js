@@ -568,7 +568,7 @@ const SERVICES_DATA = {
   "llm-agent-development": {
     slug: "llm-agent-development",
     title: "LLM & Agent Development",
-    h1: "AI Agent & LLM Development Services",
+    h1: "LLM Integration & RAG Development Services",
     shortTitle: "LLM & Agents",
     tagline: "Custom LLM integrations and multi-step agent systems built for production, not demos. From OpenAI and Anthropic API integrations to LangGraph pipelines with full evaluation coverage.",
     summary: "LLM and agent development is where most teams underestimate the gap between a working prototype and a reliable production system. We build that layer: prompt architectures that hold under adversarial input, retrieval pipelines tuned on held-out eval sets, multi-step agents with state persistence and human-in-the-loop checkpoints, and the observability to catch model drift before users file tickets. We've shipped LLM-first products across news, healthcare, legal, and enterprise SaaS — and we know the difference between a demo that impresses a boardroom and a system that earns trust at scale.",
@@ -634,12 +634,9 @@ const SERVICES_DATA = {
       url: "/solutions/ai-agents-for-business-operations"
     },
     cases: ["wholesum", "daily8", "hera"],
-    seoTitle: "AI Agent Development Services — LLM & RAG | 7code",
-    metaDescription: "AI agent development services: LLM agents, RAG systems and OpenAI or Anthropic integrations, built with evaluation harnesses and run in production.",
+    seoTitle: "LLM Integration & RAG Development Services | 7code",
+    metaDescription: "LLM integration and RAG development: OpenAI and Anthropic integrations, retrieval pipelines, agent workflows and evaluation harnesses for production AI.",
     faqs: [{
-      q: "What does an AI agent development company do?",
-      a: "An AI agent development company designs, builds and runs software agents that use a large language model to read a request, call your systems and decide the next step. 7code first defines the agent's job and the mistakes it must not make, then builds it with retrieval (RAG), guardrails and an evaluation set, and runs it in production with logging and escalation to a person."
-    }, {
       q: "What are LLM agents?",
       a: "LLM agents are AI systems that use large language models as a reasoning engine to plan, make decisions, and take actions — calling tools, querying databases, browsing the web, or triggering other systems — in pursuit of a defined goal. Unlike a simple chatbot, an agent can decompose complex tasks, retry on failure, and operate autonomously over multiple steps."
     }, {
