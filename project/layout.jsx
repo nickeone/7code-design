@@ -336,7 +336,7 @@ function Footer() {
             <button onClick={() => openCookieSettings()} style={{ background: "none", border: "none", color: "rgba(255,255,255,.55)", fontSize: 13, cursor: "pointer", padding: 0, fontFamily: "inherit", textDecoration: "underline" }}>Cookie settings</button>
           </div>
           <div className="footer-social">
-            <a href="https://github.com/7code" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><Icon.github /></a>
+            <a href="https://github.com/7codeRO" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><Icon.github /></a>
             <a href="https://www.linkedin.com/company/7-code/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><Icon.linkedin /></a>
             <a href="https://clutch.co/profile/7code" target="_blank" rel="noopener noreferrer" aria-label="Clutch profile"><Icon.award /></a>
           </div>
