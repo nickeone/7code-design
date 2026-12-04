@@ -201,6 +201,7 @@ const POSTS = [
       { type: "p", text: "We offer a short check called the Operational Quick Scan. A senior consultant looks at your five most expensive processes, picks the two or three worth automating, and gives you the expected return in numbers." },
       { type: "p", text: "If ready-made software is enough for you, we’ll say so." },
       { type: "h2", text: "Want to talk it through?" },
+      { type: "p-html", text: "To see how we scope and price this work, read about our <a href=\"/solutions/automate-business-processes\">business process automation services</a>." },
       { type: "book-call", text: "Book 20 minutes with us. Tell us what your team does by hand, and we’ll tell you honestly whether to buy software, automate, or leave it as it is." },
       { type: "related-guide", href: "/resources/ai-automation-for-smes", title: "AI Automation for SMEs: The Complete Guide", desc: "Where to start, how to measure the return, and how a rollout is phased." },
       { type: "h2", text: "Common questions" },
@@ -250,6 +251,7 @@ const POSTS = [
         "You need someone who talks to clients",
       ]},
       { type: "h2", text: "Not sure which fits you?" },
+      { type: "p-html", text: "If automation wins for your case, our <a href=\"/solutions/automate-business-processes\">business process automation services</a> start with a pilot on one process." },
       { type: "book-call", text: "Book 20 minutes with us. Tell us the process, and we’ll tell you honestly whether to automate or hire." },
       { type: "h2", text: "Common questions" },
       { type: "p-html", text: "<strong>Is automation cheaper than hiring?</strong><br />For repetitive work, usually yes. For work that needs judgment, usually no." },
@@ -311,6 +313,7 @@ const POSTS = [
       { type: "p", text: "We offer a short check called the Operational Quick Scan. A senior consultant looks at your five most expensive processes, picks the two or three worth automating, and gives you the expected return in numbers." },
       { type: "p", text: "If nothing is worth automating, we’ll tell you." },
       { type: "h2", text: "Not sure where to start?" },
+      { type: "p-html", text: "Once you have picked the process, see how our <a href=\"/solutions/automate-business-processes\">business process automation services</a> take it from pilot to production." },
       { type: "book-call", text: "Book 20 minutes with us. Tell us your top three manual processes and we’ll tell you which one to do first." },
       { type: "h2", text: "Common questions" },
       { type: "p-html", text: "<strong>Do I need to change my current software?</strong><br />No. We build around the tools you already use." },
@@ -358,6 +361,7 @@ const POSTS = [
       ]},
       { type: "p", text: "If the answers are vague, that tells you something." },
       { type: "h2", text: "Want a number for your process?" },
+      { type: "p-html", text: "For scope, process and pilot pricing, see our <a href=\"/solutions/automate-business-processes\">business process automation services</a>." },
       { type: "book-call", text: "Book 20 minutes with us. Tell us what you’re trying to automate, and we’ll tell you which scope fits, roughly what it costs, and whether it’s worth doing at all." },
       { type: "h2", text: "Frequently asked questions" },
       { type: "p-html", text: "<strong>Do we have to replace our current systems?</strong><br />No. We build around the tools you already use." },
@@ -390,6 +394,7 @@ const POSTS = [
       { type: "h2", text: "What the output looks like" },
       { type: "bullets", items: ["A product vision document the leadership team has signed off on", "A wireframe set that makes prompt and agent boundaries explicit", "An evaluation plan with a golden dataset and pass/fail thresholds", "A reference architecture covering models, retrieval, orchestration, and observability", "A delivery plan with milestones, ownership, and a budget the CFO can defend"] },
       { type: "p", text: "The Discovery Mission isn't a sales motion, it's an engineering decision. Walk away with a build-ready plan, even if you decide not to build with us." },
+      { type: "p-html", text: "After discovery, the next step is usually a six-week build: see <a href=\"/ai-mvp-development\">AI MVP development</a>." },
     ],
   },
   {
@@ -418,6 +423,7 @@ const POSTS = [
       { type: "bullets", items: ["Cost efficiency, six weeks of pod time is a recoverable bet, six months is not", "Faster time to revenue, paying users surface monetisation signal evals never will", "Flexibility, pivoting from a six-week MVP costs days; pivoting from a six-month build costs careers", "Validated learning, every user session sharpens the eval set and the prompt strategy"] },
       { type: "p-html", text: "Speed to production matters more than perfection in the first version. <a href=\"https://github.blog/news-insights/research/the-state-of-open-source-and-ai/\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub's 2024 Octoverse report</a> found that AI-assisted teams ship features 55% faster — the competitive advantage accrues to teams that iterate in production, not teams that perfect in staging." },
       { type: "p", text: "The goal of an AI MVP isn't to ship the AI product. It's to learn whether you should." },
+      { type: "p-html", text: "For scope, deliverables and pricing, see our <a href=\"/ai-mvp-development\">AI MVP development</a> page." },
     ],
   },
   {
@@ -473,6 +479,7 @@ const POSTS = [
       { type: "h2", text: "What production looks like" },
       { type: "bullets", items: ["A defined eval suite that runs nightly against real factory data", "A policy file that an ops manager, not an engineer, can read", "A human-in-the-loop console for any action above a defined risk threshold", "An audit trail every regulator and internal auditor can read", "A monthly review of the policy and a quarterly review of the model choice"] },
       { type: "p", text: "AI agents in manufacturing aren't a 2030 story. They're a 2026 story for the factories that get the architecture right." },
+      { type: "p-html", text: "To see how we build and run agents like these, read about our <a href=\"/service/llm-agent-development\">AI agent development services</a>." },
     ],
   },
   {
@@ -498,6 +505,7 @@ const POSTS = [
       { type: "p", text: "We don't recommend rewriting your CRM or ERP. The wins are at the orchestration layer, the agents, the retrieval, the natural-language interfaces, not in the systems of record. Keep the boring databases boring and put the intelligence in the agents that speak to them." },
       { type: "h2", text: "How to start" },
       { type: "p", text: "Pick one cross-system workflow that costs your operators measurable hours every week. Build a thin agent that does just that workflow. Instrument the eval set. Ship in six weeks. Then expand the agent's tool surface, not the agent's count." },
+      { type: "p-html", text: "See also our <a href=\"/solutions/automate-business-processes\">business process automation services</a> and our <a href=\"/service/llm-agent-development\">AI agent development services</a>." },
     ],
   },
   {
@@ -598,6 +606,7 @@ const POSTS = [
       { type: "p", text: "Distributed AI work rewards engineers who can write clearly, reason about probabilistic systems, and operate without constant supervision. Those are not the same skills that win whiteboard interviews. We hire for written communication, eval literacy, and judgement under uncertainty, in that order." },
       { type: "h2", text: "What we don't compromise on" },
       { type: "p", text: "We don't compromise on the four-hour overlap, the in-person quarter, or the weekly prompt review. Cut any of them and the feedback loops break. Once they break, the eval pass-rate slides quietly for weeks before anyone notices." },
+      { type: "p-html", text: "Want senior engineers in your time zone without building a pod yourself? See our <a href=\"/service/ai-outstaffing\">IT staff augmentation</a> service." },
     ],
   },
   {
@@ -648,6 +657,7 @@ const POSTS = [
       { type: "p", text: "Nearshore AI engineering is meaningfully less expensive than the equivalent in London or San Francisco. That matters. But the headline benefit is velocity and ownership: a pod that ships eval-driven AI features every two weeks is worth more than a cheaper pod that doesn't." },
       { type: "h2", text: "When outstaffing isn't the right shape" },
       { type: "p", text: "We don't recommend outstaffing for the discovery phase or the first MVP. Those are short, fixed-scope engagements where a project-based model aligns incentives better. Outstaffing earns its place from month four onwards, when the product is live, the roadmap is real, and the client needs a long-running team that knows the system." },
+      { type: "p-html", text: "For how this works with 7code in practice, see our <a href=\"/service/ai-outstaffing\">IT staff augmentation</a> service." },
     ],
   },
   {
@@ -926,6 +936,7 @@ const POSTS = [
         "Krakow, Poland: university town with strong CS graduates, growing quickly as a nearshore hub for UK and EU clients. UTC+1.",
       ]},
       { type: "p", text: "The pattern across all of them: strong university computer science programmes, senior engineers who've worked on production AI systems at scale, and timezone overlap that makes real-time collaboration with UK and EU teams natural, not forced." },
+      { type: "p-html", text: "Need one or two senior engineers inside your own team rather than a hire? See our <a href=\"/service/ai-outstaffing\">IT staff augmentation</a> service: senior engineers from €45/h, invoiced monthly." },
       { type: "book-call", title: "Hiring nearshore AI engineers?", text: "Book 20 minutes. Tell us what you are building and the skills you need, and we'll tell you whether we have a senior match and how the first weeks would run." },
       { type: "related-guide", href: "/compare/agency-vs-freelancer", title: "Comparing an agency to a freelancer?", desc: "Delivery speed, accountability, quality, and total cost — compared honestly." },
     ],
