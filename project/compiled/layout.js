@@ -510,7 +510,7 @@ function Footer() {
   }, "Cookie settings")), /*#__PURE__*/React.createElement("div", {
     className: "footer-social"
   }, /*#__PURE__*/React.createElement("a", {
-    href: "https://github.com/7code",
+    href: "https://github.com/7codeRO",
     target: "_blank",
     rel: "noopener noreferrer",
     "aria-label": "GitHub"
