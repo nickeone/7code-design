@@ -925,8 +925,8 @@ function _CaseStudiesPage_DEPRECATED() {
 // ──────────────────────────────────────────────────────────────────
 function AiMvpPage() {
   useSeoMeta(
-    "AI MVP Development — Ship in 6 Weeks | 7code",
-    "AI MVP development by 7Code. LLM-powered products designed, built, and shipped in six weeks. Evaluation harness, cloud infrastructure, and production launch included."
+    "MVP Development Company — AI MVPs in 6 Weeks | 7code",
+    "MVP development company for AI products: we design, build and launch your MVP in six weeks, with an evaluation harness and production cloud. From €50,000."
   );
   const steps = [
     { step: "01", title: "Week 1–2: Discovery & eval design", desc: "We map the product against LLM capabilities, define what 'good' looks like, and build the held-out evaluation dataset before writing a line of product code. Architecture decisions made here have a 10× impact on what's possible at week six." },
@@ -945,6 +945,7 @@ function AiMvpPage() {
     { q: "What is an AI MVP?", a: "An AI MVP is a minimum viable product built around a core LLM or agent capability — a copilot, a RAG search, an intelligent automation — shipped to real users in six weeks to validate the value proposition before a larger build investment. Unlike a traditional MVP, it needs an evaluation harness from day one, because AI quality degrades silently and you need a metric, not a vibe, to know if it's working." },
     { q: "Can you really ship in six weeks?", a: "Yes. OctoLabs (AI support copilot) went from kick-off to a production system deflecting 47% of support tickets in six weeks. Daily8's AI moderation and summarisation features shipped inside a six-month engagement. The pattern: ruthlessly scoped capabilities, eval-gated sprints, and a team that doesn't need to learn the stack mid-project. The six-week clock starts with a real kick-off, not a discovery phase." },
     { q: "What's included in the six-week scope?", a: "Product design (AI-aware UX), the LLM or agent integration, RAG pipeline if needed, evaluation harness, production cloud deployment, basic observability (latency, cost, error rate), and a handover package. It does not include extensive data migration, complex third-party integrations, or mobile apps, those extend the timeline." },
+    { q: "How much does MVP development cost at 7code?", a: "AI MVPs at 7code have a fixed scope, with pricing from €50,000. The price covers design, the LLM or agent build, the evaluation harness, production deployment and 30 days of hypercare after launch. The exact figure depends on the integrations and data the MVP needs." },
     { q: "What if we want to build further after the MVP?", a: "Most clients do. We typically move to a sprint retainer (two-week sprints, rolling monthly) or an outstaffing arrangement where we embed one or two senior engineers in your team. The MVP's clean architecture and eval harness make it straightforward to add features without accumulating technical debt." },
   ];
   return (
@@ -952,7 +953,7 @@ function AiMvpPage() {
       <section className="page-hero">
         <div className="container">
           <span className="eyebrow" style={{ justifyContent: "center" }}>AI MVP Development</span>
-          <h1>AI MVP Development — Production-Ready in Weeks</h1>
+          <h1>AI MVP Development Company — Production-Ready in Six Weeks</h1>
           <p className="answer-first" style={{ maxWidth: 720, margin: "16px auto 0", fontSize: 18, color: "var(--slate-700)" }}>AI MVP development is the process of designing, building, and launching a production-ready AI product around one core LLM or agent capability. 7code ships AI MVPs in six weeks — including an evaluation harness, cloud infrastructure, and a real production launch — with fixed scope and pricing from €50,000.</p>
           <p>We design, build, and ship LLM-powered products end-to-end, with an evaluation harness, cloud infrastructure, and a clean production launch, all inside a six-week fixed scope.</p>
           <div style={{ display: "flex", gap: 12, justifyContent: "center", marginTop: 32, flexWrap: "wrap" }}>
