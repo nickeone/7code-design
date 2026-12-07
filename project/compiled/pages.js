@@ -725,7 +725,7 @@ function ContactPage() {
     style: {
       color: "var(--slate-500)"
     }
-  }, "Cluj-Napoca, Romania")))), /*#__PURE__*/React.createElement("div", {
+  }, "Stables, Strada Onisifor Ghibu 26, Cluj-Napoca, Romania")))), /*#__PURE__*/React.createElement("div", {
     className: "form-card reveal"
   }, sent ? /*#__PURE__*/React.createElement("div", {
     className: "form-success"
@@ -1024,7 +1024,7 @@ function CareersPage() {
     className: "contact-row"
   }, /*#__PURE__*/React.createElement("span", {
     className: "icon-tile"
-  }, /*#__PURE__*/React.createElement(Icon.pin, null)), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("strong", null, "Office"), /*#__PURE__*/React.createElement("span", null, "Cluj-Napoca, Romania")))), /*#__PURE__*/React.createElement("div", {
+  }, /*#__PURE__*/React.createElement(Icon.pin, null)), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("strong", null, "Office"), /*#__PURE__*/React.createElement("span", null, "Stables, Strada Onisifor Ghibu 26, Cluj-Napoca, Romania")))), /*#__PURE__*/React.createElement("div", {
     className: "form-card reveal"
   }, sent ? /*#__PURE__*/React.createElement("div", {
     className: "form-success"
@@ -1535,7 +1535,7 @@ function AiMvpPage() {
 // UK GEO LANDING PAGE
 // ──────────────────────────────────────────────────────────────────
 function UkGeoPage() {
-  useSeoMeta("AI Development Agency for UK Companies | 7code Romania", "AI development agency serving UK companies from Cluj-Napoca, Romania. Same timezone overlap, senior engineers, LLM products, and nearshore rates. From €50,000.");
+  useSeoMeta("AI Development Agency for UK Companies | 7code Romania", "AI development agency for UK companies, from Cluj-Napoca, Romania: senior engineers, 7–8 hours of UK overlap, LLM products. Projects from €50,000.");
   const reasons = [{
     icon: Icon.globe,
     title: "Timezone overlap",
@@ -1555,7 +1555,7 @@ function UkGeoPage() {
   }, {
     icon: Icon.chart,
     title: "Nearshore rates",
-    desc: "30–50% lower than equivalent London or Berlin agency rates. No compromise on quality — same seniority, same delivery standard, priced for a geography that gives us a structural cost advantage."
+    desc: "Senior engineers from €45/h and product builds from €50,000, invoiced monthly. No compromise on quality — same seniority, same delivery standard, priced for a geography that gives us a structural cost advantage."
   }, {
     icon: Icon.layers,
     title: "Proven UK delivery",
@@ -1572,7 +1572,7 @@ function UkGeoPage() {
     a: "Yes. We operate under UK-compatible service agreements (SoW, MSA, or project contracts), invoice in GBP or EUR, and can work inside most UK procurement frameworks. GDPR compliance is a default across all our engagements, not a bespoke add-on."
   }, {
     q: "How much does a typical project cost?",
-    a: "Projects start from €50,000. Mid-scale products (12–20 weeks) typically run £60k–£180k. Ongoing outstaffing retainers are typically £6k–£12k per engineer per month depending on seniority and specialism. We're transparent on pricing in the first call — no hidden fees, no change-order culture."
+    a: "Product projects start from €50,000, senior engineers on staff augmentation from €45/h, and process automation pilots from €10,000. Work is invoiced monthly, in GBP or EUR. We're transparent on pricing in the first call — no hidden fees, no change-order culture."
   }];
   return /*#__PURE__*/React.createElement("div", {
     className: "page"
@@ -1631,7 +1631,38 @@ function UkGeoPage() {
         marginBottom: 12
       }
     }, /*#__PURE__*/React.createElement(I, null)), /*#__PURE__*/React.createElement("h3", null, r.title), /*#__PURE__*/React.createElement("p", null, r.desc));
-  })))), /*#__PURE__*/React.createElement("section", {
+  })), /*#__PURE__*/React.createElement("p", {
+    className: "reveal",
+    style: {
+      marginTop: 32,
+      textAlign: "center",
+      color: "var(--slate-700)"
+    }
+  }, "What UK teams hire us for: ", /*#__PURE__*/React.createElement("a", {
+    style: {
+      color: "var(--cyan-600)",
+      textDecoration: "underline"
+    },
+    href: "/service/ai-outstaffing"
+  }, "IT staff augmentation"), " \xB7 ", /*#__PURE__*/React.createElement("a", {
+    style: {
+      color: "var(--cyan-600)",
+      textDecoration: "underline"
+    },
+    href: "/ai-mvp-development"
+  }, "AI MVP development"), " \xB7 ", /*#__PURE__*/React.createElement("a", {
+    style: {
+      color: "var(--cyan-600)",
+      textDecoration: "underline"
+    },
+    href: "/solutions/automate-business-processes"
+  }, "business process automation"), " \xB7 ", /*#__PURE__*/React.createElement("a", {
+    style: {
+      color: "var(--cyan-600)",
+      textDecoration: "underline"
+    },
+    href: "/solutions/ai-agents-for-business-operations"
+  }, "AI agents for operations")))), /*#__PURE__*/React.createElement("section", {
     className: "section"
   }, /*#__PURE__*/React.createElement("div", {
     className: "container"

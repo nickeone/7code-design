@@ -453,6 +453,8 @@ function Footer() {
   }, "About")), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("a", {
     href: "/solutions"
   }, "Solutions")), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("a", {
+    href: "/ai-development-agency-uk"
+  }, "For UK companies")), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("a", {
     href: "/case-studies"
   }, "Case Studies")), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("a", {
     href: "/process"
@@ -472,7 +474,7 @@ function Footer() {
     href: "https://share.google/kSWr5AJABJj33MMVu",
     target: "_blank",
     rel: "noopener noreferrer"
-  }, "Cluj-Napoca, Romania"))))), /*#__PURE__*/React.createElement("div", {
+  }, "Stables, Strada Onisifor Ghibu 26, Cluj-Napoca, Romania"))))), /*#__PURE__*/React.createElement("div", {
     className: "footer-bottom"
   }, /*#__PURE__*/React.createElement("div", {
     style: {
