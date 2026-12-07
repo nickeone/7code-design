@@ -1048,21 +1048,21 @@ function AiMvpPage() {
 function UkGeoPage() {
   useSeoMeta(
     "AI Development Agency for UK Companies | 7code Romania",
-    "AI development agency serving UK companies from Cluj-Napoca, Romania. Same timezone overlap, senior engineers, LLM products, and nearshore rates. From €50,000."
+    "AI development agency for UK companies, from Cluj-Napoca, Romania: senior engineers, 7–8 hours of UK overlap, LLM products. Projects from €50,000."
   );
   const reasons = [
     { icon: Icon.globe, title: "Timezone overlap", desc: "Cluj-Napoca is UTC+2 (UTC+3 in summer). UK teams get 7–8 hours of real-time overlap every workday — more than most US or Asian vendors." },
     { icon: Icon.users, title: "Senior-only team", desc: "Every engineer is minimum 5 years of production experience. No juniors learning on your project. No outsourced subcontractors. Direct access to the people writing the code." },
     { icon: Icon.zap, title: "AI-native from day one", desc: "We design LLMs, retrieval, and agents into the product from the first sprint — not bolted on after the architecture is set. Faster, cheaper, and categorically better outcomes." },
     { icon: Icon.shield, title: "Compliance-ready", desc: "GDPR-native by default. HIPAA-compliant builds for healthcare clients. SOC 2-aligned practices for regulated industries. UK ICO familiarity across all active engagements." },
-    { icon: Icon.chart, title: "Nearshore rates", desc: "30–50% lower than equivalent London or Berlin agency rates. No compromise on quality — same seniority, same delivery standard, priced for a geography that gives us a structural cost advantage." },
+    { icon: Icon.chart, title: "Nearshore rates", desc: "Senior engineers from €45/h and product builds from €50,000, invoiced monthly. No compromise on quality — same seniority, same delivery standard, priced for a geography that gives us a structural cost advantage." },
     { icon: Icon.layers, title: "Proven UK delivery", desc: "WholeSum (London), Melsonic (London), and multiple undisclosed UK scale-ups are among our active client base. References available from UK founders on request." },
   ];
   const faqs = [
     { q: "Why Romania for UK AI development?", a: "Cluj-Napoca has become one of Europe's strongest engineering hubs — the same universities and talent pool that supply Google, UiPath, and Bitdefender. Paired with strong English fluency, 7–8 hours of daily overlap with the UK, and senior engineers at nearshore rates, it's the most structurally sound nearshore option for UK product companies." },
     { q: "How do collaboration and communication work day-to-day?", a: "Your engineers join your Slack, your standups, and your sprint ceremonies. We document in your tools, review in your repo, and you have direct, unmediated access to the people writing the code. UK clients typically find us easier to communicate with than UK-based agencies, because we don't have layers between you and the engineering team." },
     { q: "Are you familiar with UK contracts and procurement?", a: "Yes. We operate under UK-compatible service agreements (SoW, MSA, or project contracts), invoice in GBP or EUR, and can work inside most UK procurement frameworks. GDPR compliance is a default across all our engagements, not a bespoke add-on." },
-    { q: "How much does a typical project cost?", a: "Projects start from €50,000. Mid-scale products (12–20 weeks) typically run £60k–£180k. Ongoing outstaffing retainers are typically £6k–£12k per engineer per month depending on seniority and specialism. We're transparent on pricing in the first call — no hidden fees, no change-order culture." },
+    { q: "How much does a typical project cost?", a: "Product projects start from €50,000, senior engineers on staff augmentation from €45/h, and process automation pilots from €10,000. Work is invoiced monthly, in GBP or EUR. We're transparent on pricing in the first call — no hidden fees, no change-order culture." },
   ];
   return (
     <div className="page">
@@ -1097,6 +1097,9 @@ function UkGeoPage() {
               );
             })}
           </div>
+          <p className="reveal" style={{ marginTop: 32, textAlign: "center", color: "var(--slate-700)" }}>
+            What UK teams hire us for: <a style={{ color: "var(--cyan-600)", textDecoration: "underline" }} href="/service/ai-outstaffing">IT staff augmentation</a> · <a style={{ color: "var(--cyan-600)", textDecoration: "underline" }} href="/ai-mvp-development">AI MVP development</a> · <a style={{ color: "var(--cyan-600)", textDecoration: "underline" }} href="/solutions/automate-business-processes">business process automation</a> · <a style={{ color: "var(--cyan-600)", textDecoration: "underline" }} href="/solutions/ai-agents-for-business-operations">AI agents for operations</a>
+          </p>
         </div>
       </section>
 

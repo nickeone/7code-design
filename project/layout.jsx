@@ -312,6 +312,7 @@ function Footer() {
             <ul>
               <li><a href="/about">About</a></li>
               <li><a href="/solutions">Solutions</a></li>
+              <li><a href="/ai-development-agency-uk">For UK companies</a></li>
               <li><a href="/case-studies">Case Studies</a></li>
               <li><a href="/process">Our Process</a></li>
               <li><a href="/blog">Blog</a></li>

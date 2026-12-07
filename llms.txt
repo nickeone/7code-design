@@ -32,7 +32,7 @@
 ## Guides
 
 - [MVP Development Company — AI MVPs in 6 Weeks](https://www.7code.tech/ai-mvp-development): MVP development company for AI products: we design, build and launch your MVP in six weeks, with an evaluation harness and production cloud. From €50,000.
-- [AI Development Agency for UK Companies Romania](https://www.7code.tech/ai-development-agency-uk): AI development agency serving UK companies from Cluj-Napoca, Romania. Same timezone overlap, senior engineers, LLM products, and nearshore rates. From €50,000.
+- [AI Development Agency for UK Companies Romania](https://www.7code.tech/ai-development-agency-uk): AI development agency for UK companies, from Cluj-Napoca, Romania: senior engineers, 7–8 hours of UK overlap, LLM products. Projects from €50,000.
 - [AI Agency vs AI Freelancer: Which Is Right for You?](https://www.7code.tech/compare/agency-vs-freelancer): Choosing between an AI agency and a freelancer for your LLM project? Compare delivery speed, accountability, quality, and total cost — then decide.
 - [AI Automation for SMEs: The Complete Guide (2026)](https://www.7code.tech/resources/ai-automation-for-smes): A practical guide to AI automation for small and medium-sized businesses — use cases, ROI math, build vs buy, and how to get started.
 - [AI for Customer Experience in SMEs: Support, Sales Follow-up and Productivity (2026)](https://www.7code.tech/resources/ai-customer-experience-for-smes): Where AI actually helps a small company's customers: support triage, fast sales follow-up and onboarding. What the research shows, what to keep human, and how to start in 30 days.
