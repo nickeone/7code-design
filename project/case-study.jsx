@@ -48,7 +48,7 @@ const CASES = {
       name: "Emily Kucharski",
       role: "CEO & Co-Founder, WholeSum",
     },
-    metaDescription: "Self-serve AI analytics platform for unstructured text by 7Code. Built end-to-end on Next.js + Nest.js + AWS for WholeSum (UK), 16-week design and build, launched on time and raised funding.",
+    metaDescription: "Self-serve AI analytics for unstructured text, built end-to-end by 7code for WholeSum (UK) on Next.js, Nest.js and AWS. 16 weeks from design to launch.",
     next: { slug: "daily8", client: "Daily8", title: "AI-powered news aggregator for the MENA region", kind: "cyan" },
   },
   "daily8": {
@@ -88,7 +88,7 @@ const CASES = {
       { v: "iOS + Android", l: "ready for the stores", sub: "App Store and Play Store" },
     ],
     testimonial: { quote: "", name: "", role: "" },
-    metaDescription: "AI-powered news aggregator for the MENA region by 7Code. Daily8 (UAE), live at daily8.com/en, with React Native mobile, web, AI moderation, daily wrap-up, and unbiased opinion on AWS Lambda + OpenAI. Shipped iOS + Android in 6 months.",
+    metaDescription: "AI news aggregator for the MENA region, built by 7code for Daily8: React Native and web apps, AI moderation and daily wrap-ups on AWS Lambda and OpenAI.",
     next: { slug: "revote", client: "Eurel International", title: "Remote electronic voting platform for the European Parliament", kind: "defence" },
   },
   "revote": {
@@ -132,7 +132,7 @@ const CASES = {
       name: "IT Engineer",
       role: "Electronic Voting Systems Company",
     },
-    metaDescription: "Remote electronic voting platform for the European Parliament, built by 7Code with Eurel International. Secure multi-device voting on the EP network, five modules, eight months, released May 2023.",
+    metaDescription: "Remote electronic voting for the European Parliament, built by 7code with Eurel International: secure multi-device voting, five modules, eight months.",
     next: { slug: "g42-fleet", client: "Group 42", title: "Real-time fleet tracking for EXPO 2020 Dubai", kind: "energy" },
   },
   "g42-fleet": {
@@ -172,7 +172,7 @@ const CASES = {
       { v: "5+ modules", l: "shipped", sub: "TCP server, geofences, map, playback, alerts" },
     ],
     testimonial: { quote: "", name: "", role: "" },
-    metaDescription: "Real-time IoT fleet tracking for EXPO 2020 Dubai by 7Code, partnered with Group 42 (G42, UAE). Custom TCP ingestion, geofence rules, real-time map, and trip playback, 18 months build + 6 months maintenance.",
+    metaDescription: "Real-time IoT fleet tracking for EXPO 2020 Dubai, built by 7code with G42: custom TCP ingestion, geofence rules, live map and trip playback. 18-month build.",
     next: { slug: "cloud-of-legacy", client: "Cloud of Legacy", title: "Cloud-based digital-heritage platform with secure inheritance", kind: "cyan" },
   },
   "cloud-of-legacy": {
@@ -212,7 +212,7 @@ const CASES = {
       { v: "Ongoing", l: "engagement", sub: "continued maintenance & feature work" },
     ],
     testimonial: { quote: "", name: "", role: "" },
-    metaDescription: "Cloud-based digital-heritage platform for Cloud of Legacy (Germany), built by 7Code in 8 months on Next.js + React + Keycloak with 2FA. Subscription cloud where users designate two heirs.",
+    metaDescription: "Digital-heritage cloud platform for Cloud of Legacy (Germany), built by 7code in 8 months on Next.js, React and Keycloak with 2FA. Users name two heirs.",
     next: { slug: "lidl-road-safety", client: "Lidl Romania", title: "Children's road-safety gamification web app", kind: "cyan" },
   },
   "lidl-road-safety": {
@@ -253,7 +253,7 @@ const CASES = {
       { v: "Inclusive", l: "by design", sub: "WCAG-aligned, parent-guided, family-friendly" },
     ],
     testimonial: { quote: "", name: "", role: "" },
-    metaDescription: "Children's road-safety gamification web app for Lidl Romania and the Romanian Police, built by 7Code on React + Nest.js + Heroku in 6 months. Public + private split, episodes, levels, and a points engine.",
+    metaDescription: "Road-safety game for children, built by 7code for Lidl Romania and the Romanian Police on React, Nest.js and Heroku in 6 months: episodes, levels and points.",
     next: { slug: "hera", client: "Hera", title: "AI-powered fertility-clinic patient app", kind: "health" },
   },
   "hera": {
@@ -297,7 +297,7 @@ const CASES = {
       name: "Evyn White",
       role: "Co-Founder, Hera Health Tech",
     },
-    metaDescription: "AI-powered patient-support app for fertility clinics, built by 7Code for Hera Health Tech (UAE). FemTech / FertilityTech MVP on React Native + Serverless on AWS Lambda, LlamaIndex RAG over verified clinical content, HIPAA + GDPR compliant. Shipped in 3 months.",
+    metaDescription: "AI patient-support app for fertility clinics, built by 7code for Hera Health Tech: React Native, AWS Lambda and RAG over clinical content. Shipped in 3 months.",
     next: { slug: "melsonic", client: "Melsonic", title: "AI-powered guitar-learning web app", kind: "cyan" },
   },
   "melsonic": {
@@ -337,7 +337,7 @@ const CASES = {
       { v: "Ongoing", l: "engagement", sub: "continued feature work and platform iteration" },
     ],
     testimonial: { quote: "", name: "", role: "" },
-    metaDescription: "AI-powered guitar-learning web app for Melsonic (UK) by 7Code. Real-time Web Audio API capture, pixi.js canvas rendering, and AI scoring against the original, built on Next.js + Nest.js + PostgreSQL + AWS. Music EdTech MVP shipped in 5 months.",
+    metaDescription: "AI guitar-learning web app for Melsonic (UK), built by 7code: real-time Web Audio capture, canvas rendering and AI scoring on Next.js, Nest.js and AWS.",
     next: { slug: "drum-bun", client: "Drum Bun", title: "Mobile car-services app for the Romanian driver", kind: "ops" },
   },
   "drum-bun": {
@@ -377,7 +377,7 @@ const CASES = {
       { v: "8 modules", l: "shipped", sub: "walkthrough, cars, alerts, OCR, profile, services, payments, history" },
     ],
     testimonial: { quote: "", name: "", role: "" },
-    metaDescription: "Romanian InsurTech mobile app (Drum Bun) for Explorom, built by 7Code on React Native + Node.js + Heroku with an OCR document pipeline. Verify and purchase RCA, ITP, and road vignette in one tap, live on App Store and Play Store.",
+    metaDescription: "Romanian InsurTech app Drum Bun, built by 7code for Explorom with React Native, Node.js and OCR: buy RCA, ITP and road vignette in one tap.",
     next: { slug: "numerize", client: "Numerize", title: "Electronic document management platform with OCR + e-signature", kind: "ops" },
   },
   "numerize": {
@@ -417,7 +417,7 @@ const CASES = {
       { v: "YouSign", l: "e-signature integrated", sub: "multi-signatory, email delivery of signed invoices" },
     ],
     testimonial: { quote: "", name: "", role: "" },
-    metaDescription: "Responsive electronic document management (GED / EDM) and e-signature platform for Numerize (France), built by 7Code on React + Material-UI + Laravel + AWS. OCR-trained invoice pipeline, YouSign multi-signatory e-signatures, Stripe + 3D Secure billing across 6,000+ enterprise accounts.",
+    metaDescription: "Responsive electronic document management (GED / EDM) and e-signature platform for Numerize (France), built by 7code on React + Material-UI + Laravel + AWS. OCR-trained invoice pipeline, YouSign multi-signatory e-signatures, Stripe + 3D Secure billing across 6,000+ enterprise accounts.",
     next: { slug: "lendit", client: "Lendit", title: "Peer-to-peer rental marketplace for local communities", kind: "cyan" },
   },
   "lendit": {
@@ -461,7 +461,7 @@ const CASES = {
       name: "Ross Cooper",
       role: "Director, Brightside Connect",
     },
-    metaDescription: "Peer-to-peer rental marketplace for UK local communities, built end-to-end by 7Code for Lendit. Web app, iOS and Android app, and a Next.js + Nest.js + AWS backend with Stripe payments and Ondato KYC. Ten modules shipped, ongoing partnership.",
+    metaDescription: "Peer-to-peer rental marketplace for UK communities, built by 7code for Lendit: web, iOS and Android apps, Stripe payments and KYC. Ongoing partnership.",
     next: { slug: "wholesum", client: "WholeSum", title: "Self-serve AI analytics platform for unstructured text", kind: "cyan" },
   },
 };

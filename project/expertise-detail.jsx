@@ -41,7 +41,7 @@ const EXPERTISE = {
       { step: "03", title: "Phased rollout with rollback", desc: "Healthcare can't afford a big-bang deployment. We go live behind feature flags, unit by unit, with automated rollback if error rates exceed threshold." },
     ],
     cases: ["hera"],
-    metaDescription: "HealthTech engineering by 7Code. HIPAA + GDPR-compliant clinical platforms, EHR (HL7 / FHIR) interoperability, telehealth, patient engagement, and AI-grounded clinical support, built end-to-end for clinics, hospitals, and FemTech / FertilityTech founders.",
+    metaDescription: "HealthTech engineering by 7code: HIPAA and GDPR-compliant clinical platforms, HL7/FHIR interoperability, telehealth and AI clinical support.",
     faqs: [
       { q: "Are you HIPAA-compliant by default?", a: "Yes. Every healthcare engagement starts with a compliance architecture review, encryption in transit and at rest, audit logs, RBAC, BAA-ready vendor stack, and the technical safeguards your compliance team can sign off in week one. We've shipped HIPAA-compliant platforms for fertility (Hera Health Tech), telehealth, and hospital settings, and we ship GDPR controls alongside HIPAA so cross-border deployments don't need re-architecting." },
       { q: "Do you do EHR / EMR integrations?", a: "Yes. HL7 v2 and FHIR R4 are our defaults. We've integrated with Epic, Cerner, Meditech, and custom HL7 systems, including the parts most teams skip, clinical vocabulary mapping (SNOMED, LOINC, ICD-10), conflict resolution on bi-directional sync, and the audit trail your auditors actually want to see." },
@@ -86,7 +86,7 @@ const EXPERTISE = {
       { step: "03", title: "Parallel run before cutover", desc: "New system runs alongside the old one for 30 days, with daily variance reporting. Cutover happens only when the numbers match to the cent." },
     ],
     cases: [],
-    metaDescription: "FinTech and finance software engineering by 7Code. Real-time treasury dashboards, ERP integration (SAP, Oracle, NetSuite), accounting automation, regulatory reporting, payments, and venture/MarTech platforms for VCs.",
+    metaDescription: "FinTech software engineering by 7code: treasury dashboards, ERP integration (SAP, Oracle, NetSuite), accounting automation, reporting and payments.",
     faqs: [
       { q: "What do you mean by 'finance software'?", a: "Two strands: (1) software for finance teams inside companies, treasury dashboards, ERP integrations, accounting automation, regulatory reporting; (2) FinTech products, payments, lending, embedded finance, venture-studio platforms. We've shipped both, including the marketing platform for Founders Factory (UK venture studio) and treasury-grade tooling with multi-entity consolidation." },
       { q: "Which ERPs do you integrate with?", a: "Native connectors for SAP, Oracle (Fusion + EBS), NetSuite, Microsoft Dynamics 365, and custom on-prem ERPs via SOAP / REST / file-drop. We handle the data-model mapping, delta sync, and the conflict resolution that generic iPaaS tools skip, including the reconciliation breaks that always show up at month-end." },
@@ -131,7 +131,7 @@ const EXPERTISE = {
       { step: "03", title: "Control room co-design", desc: "We run operator shadowing sessions in the control room and iterate on the UI until triage time drops measurably in simulation. We don't ship until it does." },
     ],
     cases: ["g42-fleet"],
-    metaDescription: "Energy, utilities, and IoT software engineering by 7Code. SCADA / Modbus / MQTT ingestion, predictive maintenance, real-time operations cockpits, geofencing, and grid optimisation, built for 24/7 critical infrastructure.",
+    metaDescription: "Energy and IoT software engineering by 7code: SCADA, Modbus and MQTT ingestion, predictive maintenance, real-time operations cockpits and grid optimisation.",
     faqs: [
       { q: "What IoT protocols and sensor stacks do you support?", a: "Protocol-agnostic ingestion: SCADA, Modbus (RTU + TCP), MQTT, OPC UA, custom TCP, and proprietary sensor stacks. We've built the device TCP server behind G42's ESTS fleet platform at EXPO 2020 Dubai, real-time telemetry, geofence rules, and trip event detection across the expo grounds. We normalise into a single canonical schema so analytics and ML pipelines downstream work with one model, not fifty." },
       { q: "Do you build predictive maintenance models?", a: "Yes. We train per-asset health models on historical failure data, maintenance logs, and environmental inputs, with the goal of giving operators actionable 10-day lead time, not binary alerts. The models are paired with a feedback loop so prediction accuracy improves as new failure events are labelled." },
@@ -176,7 +176,7 @@ const EXPERTISE = {
       { step: "03", title: "Accreditation-ready from sprint one", desc: "Evidence packages, audit logs, and security documentation are generated as part of the build process, not assembled retrospectively before the assessment." },
     ],
     cases: ["revote"],
-    metaDescription: "Defence, security, and GovTech / E-Government engineering by 7Code. Mission-critical platforms with multi-domain fusion, information assurance, secure remote-voting (built for the European Parliament), and after-action review tooling.",
+    metaDescription: "Defence, security and GovTech engineering by 7code: mission-critical platforms, information assurance and secure remote voting for the European Parliament.",
     faqs: [
       { q: "Do you work with classified data and accredited environments?", a: "We design to information-assurance standards (NIST 800-53, ISO 27001, MoD Secure-by-Design) and work alongside the client's accreditation authority from week one. For the European Parliament's Revote remote-voting platform, our CTO travelled to Brussels to validate the system on the live network under EP security policy. We don't bolt accreditation on at the end, evidence packages and audit logs are part of the build." },
       { q: "Can you build for E-Government / civic-tech use cases?", a: "Yes, Revote (remote electronic voting for Members of the European Parliament, partnered with Eurel International) shipped in eight months on the EP network. We've designed multi-device authentication, audit-grade vote handling, and the Plenary / Committee / Dashboard surfaces governments and parliaments require." },
@@ -221,7 +221,7 @@ const EXPERTISE = {
       { step: "03", title: "Parallel payroll run", desc: "Any change to payroll infrastructure runs in parallel for at least two pay cycles before cutover. We don't take risks with people's pay." },
     ],
     cases: [],
-    metaDescription: "HR Tech engineering by 7Code. ATS / HRIS integration (Workday, SAP SuccessFactors, BambooHR), recruitment and onboarding workflows, payroll automation, workforce analytics, and compliance reporting (EEO, GDPR, local labour law).",
+    metaDescription: "HR Tech engineering by 7code: ATS and HRIS integration (Workday, SuccessFactors, BambooHR), onboarding workflows, payroll automation and workforce analytics.",
     faqs: [
       { q: "Which HRIS / ATS systems do you integrate with?", a: "Native connectors for Workday, SAP SuccessFactors, BambooHR, Personio, and custom HRIS via REST / SOAP / file-drop. We handle the bi-directional sync, conflict resolution, audit trail, and the surprise edge cases, every system has them, and HR data is uniquely intolerant of silent corruption." },
       { q: "Can you handle payroll integration?", a: "Yes, multi-jurisdiction payroll calculation, statutory filing automation, integration with payroll processors (ADP, Sage, local providers), and the reconciliation layer that catches errors before they reach employees. Any change to payroll infrastructure is parallel-run for at least two pay cycles before cutover. We do not take risks with people's pay." },
@@ -266,7 +266,7 @@ const EXPERTISE = {
       { step: "03", title: "Measure before and after", desc: "We instrument the current process before we change anything, so we can show the before and after in the same units. Impact is calculated, not estimated." },
     ],
     cases: ["g42-fleet"],
-    metaDescription: "Operations software engineering by 7Code. Workflow automation, real-time operations dashboards, OCR-driven document pipelines, systems integration, and process intelligence, for teams that have outgrown spreadsheets, Slack, and heroic individuals.",
+    metaDescription: "Operations software by 7code: workflow automation, real-time dashboards, OCR document pipelines and systems integration for teams past spreadsheets.",
     faqs: [
       { q: "What does 'operations software' actually mean?", a: "The connective tissue of a business, workflow engines, operations dashboards, integrations across CRM/ERP/SaaS tools, and customer-facing portals. We build for companies that have grown past their tooling: too many systems, too much manual work, too little visibility. Recent work includes real-time fleet operations (G42 / EXPO 2020) and OCR-driven document operations (Drum Bun, Numerize)." },
       { q: "Do you do workflow automation?", a: "Yes. Visual workflow authoring, conditional routing, approval chains, SLA monitoring, and event-driven orchestration on Temporal or LangGraph for agentic workflows. We design the workflow engine so operations teams can own and modify it, not so it requires an engineering ticket for every rule change." },

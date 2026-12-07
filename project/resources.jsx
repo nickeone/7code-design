@@ -122,7 +122,7 @@ const RESOURCES_DATA = {
   "ai-customer-experience-for-smes": {
     slug: "ai-customer-experience-for-smes",
     title: "AI for Customer Experience in SMEs: Support, Sales Follow-up and Productivity (2026)",
-    metaDescription: "Where AI actually helps a small company's customers: support triage, fast sales follow-up and onboarding. What the research shows, what to keep human, and how to start in 30 days.",
+    metaDescription: "Where AI helps a small company's customers: support triage, fast sales follow-up and onboarding. What the research shows, what to keep human, how to start.",
     datePublished: "2026-10-20",
     author: "Nicu Mardari, CEO",
     sections: [
@@ -184,7 +184,7 @@ const RESOURCES_DATA = {
   "ai-automation-roi-for-smes": {
     slug: "ai-automation-roi-for-smes",
     title: "AI Automation ROI for SMEs: Benefits, Costs and Payback (2026)",
-    metaDescription: "What AI automation saves a small business, how to calculate the ROI, what it costs and when it does not pay back. With a worked example and a pilot from €10,000.",
+    metaDescription: "What AI automation saves a small business, how to calculate the ROI, what it costs and when it doesn't pay back. Worked example and pilots from €10,000.",
     datePublished: "2026-10-20",
     author: "Nicu Mardari, CEO",
     sections: [
@@ -463,7 +463,7 @@ const RESOURCES_DATA = {
   "build-ai-in-house-vs-partner": {
     slug: "build-ai-in-house-vs-partner",
     title: "Build AI In-House vs With a Partner: The 2026 Decision Framework",
-    metaDescription: "A practical framework for deciding whether to build your AI capability in-house or partner with an AI agency — 5 questions, cost comparison, and when each model wins.",
+    metaDescription: "Build your AI capability in-house or partner with an AI agency? Five questions, a cost comparison and when each model wins.",
     datePublished: "2026-05-12",
     dateModified: "2026-11-10",
     sections: [

@@ -325,7 +325,7 @@ function Footer() {
             <h4>Contact</h4>
             <ul>
               <li><a href="mailto:office@7code.ro">office@7code.ro</a></li>
-              <li><a href="https://share.google/kSWr5AJABJj33MMVu" target="_blank" rel="noopener noreferrer">Cluj-Napoca, Romania</a></li>
+              <li><a href="https://share.google/kSWr5AJABJj33MMVu" target="_blank" rel="noopener noreferrer">Stables, Strada Onisifor Ghibu 26, Cluj-Napoca, Romania</a></li>
             </ul>
           </div>
         </div>

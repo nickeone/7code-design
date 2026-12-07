@@ -57,7 +57,7 @@ const SERVICES_DATA = {
     ],
     cases: ["wholesum", "hera", "melsonic"],
     seoTitle: "AI Product Engineering — Nearshore Senior Team | 7code",
-    metaDescription: "AI-native product engineering by 7Code. LLM-powered web and mobile products, agents, RAG, evals, and cloud infrastructure for production.",
+    metaDescription: "AI-native product engineering by 7code. LLM-powered web and mobile products, agents, RAG, evals, and cloud infrastructure for production.",
     faqs: [
       { q: "What is AI product engineering?", a: "AI product engineering is the end-to-end process of designing, building, and deploying AI-powered software products. It combines machine learning, software architecture, and product thinking to create systems that learn, adapt, and deliver measurable business value — from initial concept through to production deployment and ongoing optimisation." },
       { q: "How does 7code approach AI product development?", a: "7code follows a structured, outcome-first process: discovery to define business goals, architecture design, iterative build sprints, evaluation loops to validate AI behaviour, and production hardening. Senior engineers lead every engagement. We measure success by business outcomes — cost reduction, revenue impact, or efficiency gains — not just technical delivery." },
@@ -119,7 +119,7 @@ const SERVICES_DATA = {
     cases: ["g42-fleet", "numerize", "revote"],
     solutionLink: { text: "Business problem this solves: connect your business systems", url: "/solutions/connect-business-systems" },
     seoTitle: "System Integration Services for AI Workloads | 7code",
-    metaDescription: "System integrations by 7Code. We connect ERPs, CRMs, SaaS tools, data warehouses, and legacy systems into a reliable data fabric for AI workloads.",
+    metaDescription: "System integrations by 7code. We connect ERPs, CRMs, SaaS tools, data warehouses, and legacy systems into a reliable data fabric for AI workloads.",
     faqs: [
       { q: "What types of system integrations does 7code build?", a: "7code builds integrations across the full enterprise technology stack: API-to-API integrations between SaaS platforms, ERP and CRM connectors, HRIS integrations, payment gateway connections, IoT data ingestion pipelines, and custom middleware layers where off-the-shelf connectors cannot meet performance or compliance requirements." },
       { q: "Which APIs, ERPs, and CRMs does 7code have experience integrating?", a: "7code has integration experience with Salesforce, HubSpot, Pipedrive, SAP S/4HANA, Microsoft Dynamics, NetSuite, Workday, BambooHR, Stripe, Adyen, Xero, QuickBooks, and a range of healthcare-specific systems including HL7 FHIR-compliant EHRs. For less common systems, 7code conducts a Connector Feasibility Review before committing to a timeline." },
@@ -173,7 +173,7 @@ const SERVICES_DATA = {
     solutionLink: { text: "Business problem this solves: automate manual business processes", url: "/solutions/automate-business-processes" },
     cases: ["wholesum", "daily8", "melsonic"],
     seoTitle: "AI Process Automation Services — 7code | AI-Native Agency",
-    metaDescription: "AI process automation by 7Code. RAG copilots, agentic workflows, and LLM integrations grounded in your data, evaluated rigorously, shipped to production.",
+    metaDescription: "AI process automation by 7code. RAG copilots, agentic workflows, and LLM integrations grounded in your data, evaluated rigorously, shipped to production.",
     faqs: [
       { q: "What is AI process automation?", a: "AI process automation uses artificial intelligence — including machine learning, natural language processing, and LLM-based agents — to execute, optimise, and monitor business workflows without constant human intervention. Unlike traditional RPA, AI automation can handle unstructured data, make contextual decisions, and adapt to process variations rather than breaking on edge cases." },
       { q: "How quickly can businesses see ROI from AI process automation?", a: "Most SME automation projects reach payback within 6–18 months, depending on the volume of work automated and the cost of manual effort replaced. Quick-win automations — such as invoice processing or report generation — can show positive ROI within the first quarter. 7code always models expected ROI before project start so clients have a clear business case." },
@@ -232,7 +232,7 @@ const SERVICES_DATA = {
     ],
     cases: ["wholesum", "daily8", "hera", "g42-fleet"],
     seoTitle: "Cloud & Agentic Infrastructure for AI Products | 7code",
-    metaDescription: "Cloud & agentic infrastructure by 7Code. AWS, GCP, and Azure for AI products, agent pipelines (LangGraph, Temporal), vector stores, and eval CI.",
+    metaDescription: "Cloud & agentic infrastructure by 7code. AWS, GCP, and Azure for AI products, agent pipelines (LangGraph, Temporal), vector stores, and eval CI.",
     faqs: [
       { q: "What is cloud agentic infrastructure?", a: "Cloud agentic infrastructure is the set of cloud-native services, orchestration layers, data pipelines, and security controls that underpin AI agent systems in production. It covers compute for inference, vector databases, message queues for agent coordination, observability tooling, and the networking and IAM policies that keep agentic workloads secure and compliant at scale." },
       { q: "Which cloud providers does 7code support for agentic infrastructure?", a: "7code designs and deploys agentic infrastructure on AWS, Google Cloud Platform, and Microsoft Azure. For clients with existing cloud commitments, 7code works within the incumbent provider. Multi-cloud and hybrid architectures — where sensitive model inference stays on-premises while orchestration runs in the cloud — are supported for regulated industries." },

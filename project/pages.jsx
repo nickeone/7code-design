@@ -578,7 +578,7 @@ function ContactPage() {
               </div>
               <div className="contact-row">
                 <span className="icon-tile"><Icon.pin /></span>
-                <div><strong>Office</strong><a href="https://share.google/kSWr5AJABJj33MMVu" target="_blank" rel="noopener noreferrer" style={{ color: "var(--slate-500)" }}>Cluj-Napoca, Romania</a></div>
+                <div><strong>Office</strong><a href="https://share.google/kSWr5AJABJj33MMVu" target="_blank" rel="noopener noreferrer" style={{ color: "var(--slate-500)" }}>Stables, Strada Onisifor Ghibu 26, Cluj-Napoca, Romania</a></div>
               </div>
             </div>
 
@@ -757,7 +757,7 @@ function CareersPage() {
               </div>
               <div className="contact-row">
                 <span className="icon-tile"><Icon.pin /></span>
-                <div><strong>Office</strong><span>Cluj-Napoca, Romania</span></div>
+                <div><strong>Office</strong><span>Stables, Strada Onisifor Ghibu 26, Cluj-Napoca, Romania</span></div>
               </div>
             </div>
 

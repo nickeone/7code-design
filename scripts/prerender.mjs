@@ -21,7 +21,7 @@ import { fileURLToPath } from "node:url";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
 const SITE = "https://www.7code.tech";
-const DEFAULT_OG = SITE + "/project/uploads/hera-hero.jpg";
+const DEFAULT_OG = SITE + "/project/uploads/7code-share.jpg";
 
 // ──────────────────────────────────────────────────────────────────────────
 // Page metadata (extracted from JSX data sources)
@@ -63,7 +63,7 @@ const SEO_TITLES = {
   "/blog/logistics-tech-tailored-solutions": "AI-native logistics: beating the coordination tax | 7code",
   "/blog/aws-beanstalk-to-ecs-migration": "AWS Beanstalk to ECS Fargate: AI-engineering recipe | 7code",
   "/blog/cms-wordpress-vs-custom-development": "WordPress vs. custom development: how to choose | 7code",
-  "/blog/osai-revolutionising-ai-interactions": "Osai: revolutionising AI interactions with 7Code | 7code",
+  "/blog/osai-revolutionising-ai-interactions": "Osai: revolutionising AI interactions with 7code | 7code",
   "/blog/low-code-no-code-vs-custom-development": "Low-code vs. custom development: how to choose | 7code",
   "/blog/migrating-users-auth0-python": "Migrating users between Auth0 tenants in Python | 7code",
 };
@@ -97,18 +97,18 @@ const BLOG_UPDATED = {
 const MAIN_PAGES = [
   {
     path: "/about",
-    title: "About 7Code — AI-First Software Engineering Partner",
-    description: "7Code is an AI-first software engineering partner based in Cluj-Napoca, Romania. We design, build, and operate AI-native products end-to-end since 2017.",
+    title: "About 7code — AI-First Software Engineering Partner",
+    description: "7code is an AI-first software engineering partner based in Cluj-Napoca, Romania. We design, build, and operate AI-native products end-to-end since 2017.",
   },
   {
     path: "/process",
-    title: "Our Process — How We Build AI-Native Products | 7Code",
-    description: "How 7Code engagements run, four-week discovery, two-week sprints with AI eval checkpoints, production hardening, and a clean handover with prompt management and observability.",
+    title: "Our Process — How We Build AI-Native Products | 7code",
+    description: "How 7code engagements run: four-week discovery, two-week sprints with AI eval checkpoints, production hardening and a clean handover.",
   },
   {
     path: "/contact",
-    title: "Contact 7Code — Start an AI Engineering Project",
-    description: "Get in touch with 7Code, AI-native software engineering agency in Cluj-Napoca, Romania. Tell us about your project — we'll respond within one business day.",
+    title: "Contact 7code — Start an AI Engineering Project",
+    description: "Get in touch with 7code, AI-native software engineering agency in Cluj-Napoca, Romania. Tell us about your project — we'll respond within one business day.",
   },
   {
     path: "/careers",
@@ -117,18 +117,18 @@ const MAIN_PAGES = [
   },
   {
     path: "/case-studies",
-    title: "Case Studies — AI-Native Products We've Shipped | 7Code",
-    description: "Selected work from 7Code: AI products, integrations, and platforms shipped for clients in healthcare, finance, government, energy, media, and SaaS.",
+    title: "Case Studies — AI-Native Products We've Shipped | 7code",
+    description: "Selected work from 7code: AI products, integrations, and platforms shipped for clients in healthcare, finance, government, energy, media, and SaaS.",
   },
   {
     path: "/expertise",
-    title: "Industry Expertise — Healthcare, Finance, Energy, Defence | 7Code",
-    description: "7Code's industry expertise across healthcare (HIPAA + HL7/FHIR), finance (ERP + treasury), energy (IoT + SCADA), defence and security, HR, and operations.",
+    title: "Industry Expertise — Healthcare, Finance, Energy, Defence | 7code",
+    description: "7code's industry expertise across healthcare (HIPAA + HL7/FHIR), finance (ERP + treasury), energy (IoT + SCADA), defence and security, HR, and operations.",
   },
   {
     path: "/blog",
-    title: "Blog — AI Engineering, Product, and Practice | 7Code",
-    description: "Field notes from 7code's AI engineering practice: LLM features, agentic workflows, AI MVPs, and production AI — written by the team building them in Cluj-Napoca.",
+    title: "Blog — AI Engineering, Product, and Practice | 7code",
+    description: "Field notes from 7code's AI engineering practice: LLM features, agentic workflows, AI MVPs and production AI, from the team building them in Cluj-Napoca.",
   },
   {
     path: "/ai-mvp-development",
@@ -147,23 +147,23 @@ const MAIN_PAGES = [
   },
   {
     path: "/solutions",
-    title: "Solutions — Business Problems We Solve | 7Code",
+    title: "Solutions — Business Problems We Solve | 7code",
     description: "Start from the problem, not the technology: connect ERP, CRM and finance systems, automate manual business processes, and put AI agents to work in operations.",
   },
   {
     path: "/services",
-    title: "Services — AI Engineering, Integrations & Automation | 7Code",
-    description: "7Code's service lines: AI-native product engineering, system integrations, AI & process automation, cloud and agentic infrastructure, AI engineering outstaffing, product strategy, and LLM & agent development.",
+    title: "Services — AI Engineering, Integrations & Automation | 7code",
+    description: "7code's services: AI product engineering, system integrations, process automation, cloud and agentic infrastructure, staff augmentation and LLM development.",
   },
 ];
 
 const SERVICES = [
-  {"slug":"ai-product-engineering","title":"AI-Native Product Engineering","description":"AI-native product engineering by 7Code. We design and ship LLM-powered web and mobile products end-to-end, agents, RAG, evals, and the cloud infrastructure to run them in production.","ogImage":"/project/uploads/daily8-hero.png"},
-  {"slug":"system-integrations","title":"System Integrations","description":"System integrations by 7Code. We connect ERPs, CRMs, SaaS tools, data warehouses, and legacy systems into a single reliable data fabric, built to carry AI workloads on top.","ogImage":"/project/uploads/numerize-hero.jpg"},
-  {"slug":"ai-automation","title":"AI & Process Automation","description":"AI & process automation by 7Code. RAG copilots, agentic workflows, and LLM integrations grounded in your data, evaluated rigorously, and shipped to production in six weeks.","ogImage":"/project/uploads/wholesum-hero.png"},
-  {"slug":"cloud-agentic-infra","title":"Cloud & Agentic Infrastructure","description":"Cloud and agentic infrastructure by 7Code. AWS, GCP, and Azure foundations for AI products, agent pipelines (LangGraph, Temporal), vector stores, eval CI, and cost optimisation.","ogImage":"/project/uploads/g42-fleet-hero.jpg"},
-  {"slug":"ai-outstaffing","title":"AI Engineering Outstaffing","description":"IT staff augmentation from Romania: senior AI and full-stack engineers embedded in your team, from €45/h, monthly rolling. First profiles in 72 hours.","ogImage":"/project/uploads/hera-hero.jpg"},
-  {"slug":"product-strategy","title":"Product Strategy & Design","description":"Product strategy and design by 7Code. Discovery to design system for AI-native products, UX for streaming, confidence, and fallback paths. Figma to code.","ogImage":"/project/uploads/melsonic-hero.jpg"},
+  {"slug":"ai-product-engineering","title":"AI-Native Product Engineering","description":"AI-native product engineering by 7code: LLM-powered web and mobile products, agents, RAG and evals, built end-to-end with the cloud to run them in production.","ogImage":"/project/uploads/daily8-hero.png"},
+  {"slug":"system-integrations","title":"System Integrations","description":"System integrations by 7code: we connect ERPs, CRMs, SaaS tools, data warehouses and legacy systems into one reliable data layer, ready for AI.","ogImage":"/project/uploads/numerize-hero.jpg"},
+  {"slug":"ai-automation","title":"AI & Process Automation","description":"AI and process automation by 7code: RAG copilots, agentic workflows and LLM integrations grounded in your data, evaluated and shipped to production.","ogImage":"/project/uploads/wholesum-hero.png"},
+  {"slug":"cloud-agentic-infra","title":"Cloud & Agentic Infrastructure","description":"Cloud and agentic infrastructure by 7code: AWS, GCP and Azure foundations for AI products, agent pipelines, vector stores, eval CI and cost optimisation.","ogImage":"/project/uploads/g42-fleet-hero.jpg"},
+  {"slug":"ai-outstaffing","title":"AI Engineering Outstaffing","description":"IT staff augmentation from Romania: senior AI and full-stack engineers embedded in your team, from €45/h, monthly rolling. First profiles in 72 hours.","ogImage":"/project/uploads/7code-share.jpg"},
+  {"slug":"product-strategy","title":"Product Strategy & Design","description":"Product strategy and design by 7code. Discovery to design system for AI-native products, UX for streaming, confidence, and fallback paths. Figma to code.","ogImage":"/project/uploads/melsonic-hero.jpg"},
   {"slug":"llm-agent-development","title":"LLM & Agent Development","description":"LLM integration and RAG development: OpenAI and Anthropic integrations, retrieval pipelines, agent workflows and evaluation harnesses for production AI.","ogImage":"/project/uploads/daily8-hero.png"},
 ];
 
@@ -171,49 +171,49 @@ const SERVICES = [
 const SOLUTIONS = [
   {"slug":"connect-business-systems","title":"Connect Your Business Systems","service":"system-integrations","description":"Connect your ERP, CRM and finance systems so data moves automatically, without replacing the software you use. Custom system integration by 7code.","ogImage":"/project/uploads/numerize-hero.jpg"},
   {"slug":"automate-business-processes","title":"Automate Manual Business Processes","service":"ai-automation","description":"Business process automation services for SMEs: invoices, approvals, procurement and documents, with integrations and AI where it helps. Pilots from €10,000.","ogImage":"/project/uploads/wholesum-hero.png","offer":{"name":"Process automation pilot","description":"One business process automated end to end, with a working, measured result in 4–6 weeks.","minPrice":10000}},
-  {"slug":"ai-agents-for-business-operations","title":"AI Agents for Business Operations","service":"llm-agent-development","description":"AI agent development services for business operations: agents that read requests, pull data from your ERP and CRM, decide the next step and act.","ogImage":"/project/uploads/hera-hero.jpg"},
+  {"slug":"ai-agents-for-business-operations","title":"AI Agents for Business Operations","service":"llm-agent-development","description":"AI agent development services for business operations: agents that read requests, pull data from your ERP and CRM, decide the next step and act.","ogImage":"/project/uploads/7code-share.jpg"},
 ];
 
 const EXPERTISE = [
-  {"slug":"healthcare","title":"Healthcare","description":"HealthTech engineering by 7Code. HIPAA + GDPR-compliant clinical platforms, EHR (HL7 / FHIR) interoperability, telehealth, patient engagement, and AI-grounded clinical support, built end-to-end for clinics, hospitals, and FemTech / FertilityTech founders.","ogImage":"/project/uploads/hera-hero.jpg"},
-  {"slug":"finance","title":"Finance","description":"FinTech and finance software engineering by 7Code. Real-time treasury dashboards, ERP integration (SAP, Oracle, NetSuite), accounting automation, regulatory reporting, payments, and venture/MarTech platforms for VCs.","ogImage":"/project/uploads/numerize-hero.jpg"},
-  {"slug":"energy","title":"Energy & Utilities","description":"Energy, utilities, and IoT software engineering by 7Code. SCADA / Modbus / MQTT ingestion, predictive maintenance, real-time operations cockpits, geofencing, and grid optimisation, built for 24/7 critical infrastructure.","ogImage":"/project/uploads/g42-fleet-hero.jpg"},
-  {"slug":"defence","title":"Defence & Security","description":"Defence, security, and GovTech / E-Government engineering by 7Code. Mission-critical platforms with multi-domain fusion, information assurance, secure remote-voting (built for the European Parliament), and after-action review tooling.","ogImage":"/project/uploads/revote-hero.jpg"},
-  {"slug":"hr","title":"HR","description":"HR Tech engineering by 7Code. ATS / HRIS integration (Workday, SAP SuccessFactors, BambooHR), recruitment and onboarding workflows, payroll automation, workforce analytics, and compliance reporting (EEO, GDPR, local labour law).","ogImage":"/project/uploads/wholesum-hero.png"},
-  {"slug":"operations","title":"Operations","description":"Operations software engineering by 7Code. Workflow automation, real-time operations dashboards, OCR-driven document pipelines, systems integration, and process intelligence, for teams that have outgrown spreadsheets, Slack, and heroic individuals.","ogImage":"/project/uploads/drum-bun-hero.jpg"},
+  {"slug":"healthcare","title":"Healthcare","description":"HealthTech engineering by 7code: HIPAA and GDPR-compliant clinical platforms, HL7/FHIR interoperability, telehealth and AI clinical support.","ogImage":"/project/uploads/hera-hero.jpg"},
+  {"slug":"finance","title":"Finance","description":"FinTech software engineering by 7code: treasury dashboards, ERP integration (SAP, Oracle, NetSuite), accounting automation, reporting and payments.","ogImage":"/project/uploads/numerize-hero.jpg"},
+  {"slug":"energy","title":"Energy & Utilities","description":"Energy and IoT software engineering by 7code: SCADA, Modbus and MQTT ingestion, predictive maintenance, real-time operations cockpits and grid optimisation.","ogImage":"/project/uploads/g42-fleet-hero.jpg"},
+  {"slug":"defence","title":"Defence & Security","description":"Defence, security and GovTech engineering by 7code: mission-critical platforms, information assurance and secure remote voting for the European Parliament.","ogImage":"/project/uploads/revote-hero.jpg"},
+  {"slug":"hr","title":"HR","description":"HR Tech engineering by 7code: ATS and HRIS integration (Workday, SuccessFactors, BambooHR), onboarding workflows, payroll automation and workforce analytics.","ogImage":"/project/uploads/wholesum-hero.png"},
+  {"slug":"operations","title":"Operations","description":"Operations software by 7code: workflow automation, real-time dashboards, OCR document pipelines and systems integration for teams past spreadsheets.","ogImage":"/project/uploads/drum-bun-hero.jpg"},
 ];
 
 const CASES = [
-  {"slug":"wholesum","title":"WholeSum: Self-serve AI analytics for unstructured text","description":"Self-serve AI analytics platform for unstructured text by 7Code. Built end-to-end on Next.js + Nest.js + AWS for WholeSum (UK), 16-week design and build, launched on time and raised funding.","ogImage":"/project/uploads/wholesum-hero.png"},
-  {"slug":"daily8","title":"Daily8: AI-powered news aggregator for the MENA region","description":"AI-powered news aggregator for the MENA region by 7Code. Daily8 (UAE), live at daily8.com/en, with React Native mobile, web, AI moderation, daily wrap-up, and unbiased opinion on AWS Lambda + OpenAI. Shipped iOS + Android in 6 months.","ogImage":"/project/uploads/daily8-hero.png"},
-  {"slug":"revote","title":"ReVote: Remote electronic voting for the European Parliament","description":"Remote electronic voting platform for the European Parliament, built by 7Code with Eurel International. Secure multi-device voting on the EP network, five modules, eight months, released May 2023.","ogImage":"/project/uploads/revote-hero.jpg"},
-  {"slug":"g42-fleet","title":"G42 Fleet: Real-time fleet tracking for EXPO 2020 Dubai","description":"Real-time IoT fleet tracking for EXPO 2020 Dubai by 7Code, partnered with Group 42 (G42, UAE). Custom TCP ingestion, geofence rules, real-time map, and trip playback, 18 months build + 6 months maintenance.","ogImage":"/project/uploads/g42-fleet-hero.jpg"},
-  {"slug":"cloud-of-legacy","title":"Cloud of Legacy: Digital-heritage with secure inheritance access","description":"Cloud-based digital-heritage platform for Cloud of Legacy (Germany), built by 7Code in 8 months on Next.js + React + Keycloak with 2FA. Subscription cloud where users designate two heirs.","ogImage":"/project/uploads/cloud-of-legacy-hero.jpg"},
-  {"slug":"lidl-road-safety","title":"Lidl Road Safety: Children's gamification web app","description":"Children's road-safety gamification web app for Lidl Romania and the Romanian Police, built by 7Code on React + Nest.js + Heroku in 6 months. Public + private split, episodes, levels, and a points engine.","ogImage":"/project/uploads/lidl-road-safety-hero.jpg"},
-  {"slug":"hera","title":"Hera: AI patient-support app for fertility clinics","description":"AI-powered patient-support app for fertility clinics, built by 7Code for Hera Health Tech (UAE). FemTech / FertilityTech MVP on React Native + Serverless on AWS Lambda, LlamaIndex RAG over verified clinical content, HIPAA + GDPR compliant. Shipped in 3 months.","ogImage":"/project/uploads/hera-hero.jpg"},
-  {"slug":"melsonic","title":"Melsonic: AI-powered guitar-learning with real-time feedback","description":"AI-powered guitar-learning web app for Melsonic (UK) by 7Code. Real-time Web Audio API capture, pixi.js canvas rendering, and AI scoring against the original, built on Next.js + Nest.js + PostgreSQL + AWS. Music EdTech MVP shipped in 5 months.","ogImage":"/project/uploads/melsonic-hero.jpg"},
-  {"slug":"drum-bun","title":"Drum Bun: Mobile car-services app for Romanian drivers","description":"Romanian InsurTech mobile app (Drum Bun) for Explorom, built by 7Code on React Native + Node.js + Heroku with an OCR document pipeline. Verify and purchase RCA, ITP, and road vignette in one tap, live on App Store and Play Store.","ogImage":"/project/uploads/drum-bun-hero.jpg"},
-  {"slug":"numerize","title":"Numerize: EDM platform with OCR and digital signatures","description":"Responsive electronic document management (GED / EDM) and e-signature platform for Numerize (France), built by 7Code on React + Material-UI + Laravel + AWS. OCR-trained invoice pipeline, YouSign multi-signatories e-signatures, Stripe + 3D Secure billing across 6,000+ enterprise accounts.","ogImage":"/project/uploads/numerize-hero.jpg"},
-  {"slug":"lendit","title":"Lendit: Peer-to-peer rental marketplace for local communities","description":"Peer-to-peer rental marketplace for UK local communities, built end-to-end by 7Code for Lendit. Web app, iOS and Android app, and a Next.js + Nest.js + AWS backend with Stripe payments and Ondato KYC. Ten modules shipped, ongoing partnership.","ogImage":"/project/uploads/lendit-hero.jpg"},
+  {"slug":"wholesum","title":"WholeSum: Self-serve AI analytics for unstructured text","description":"Self-serve AI analytics for unstructured text, built end-to-end by 7code for WholeSum (UK) on Next.js, Nest.js and AWS. 16 weeks from design to launch.","ogImage":"/project/uploads/wholesum-hero.png"},
+  {"slug":"daily8","title":"Daily8: AI-powered news aggregator for the MENA region","description":"AI news aggregator for the MENA region, built by 7code for Daily8: React Native and web apps, AI moderation and daily wrap-ups on AWS Lambda and OpenAI.","ogImage":"/project/uploads/daily8-hero.png"},
+  {"slug":"revote","title":"ReVote: Remote electronic voting for the European Parliament","description":"Remote electronic voting for the European Parliament, built by 7code with Eurel International: secure multi-device voting, five modules, eight months.","ogImage":"/project/uploads/revote-hero.jpg"},
+  {"slug":"g42-fleet","title":"G42 Fleet: Real-time fleet tracking for EXPO 2020 Dubai","description":"Real-time IoT fleet tracking for EXPO 2020 Dubai, built by 7code with G42: custom TCP ingestion, geofence rules, live map and trip playback. 18-month build.","ogImage":"/project/uploads/g42-fleet-hero.jpg"},
+  {"slug":"cloud-of-legacy","title":"Cloud of Legacy: Digital-heritage with secure inheritance access","description":"Digital-heritage cloud platform for Cloud of Legacy (Germany), built by 7code in 8 months on Next.js, React and Keycloak with 2FA. Users name two heirs.","ogImage":"/project/uploads/cloud-of-legacy-hero.jpg"},
+  {"slug":"lidl-road-safety","title":"Lidl Road Safety: Children's gamification web app","description":"Road-safety game for children, built by 7code for Lidl Romania and the Romanian Police on React, Nest.js and Heroku in 6 months: episodes, levels and points.","ogImage":"/project/uploads/lidl-road-safety-hero.jpg"},
+  {"slug":"hera","title":"Hera: AI patient-support app for fertility clinics","description":"AI patient-support app for fertility clinics, built by 7code for Hera Health Tech: React Native, AWS Lambda and RAG over clinical content. Shipped in 3 months.","ogImage":"/project/uploads/hera-hero.jpg"},
+  {"slug":"melsonic","title":"Melsonic: AI-powered guitar-learning with real-time feedback","description":"AI guitar-learning web app for Melsonic (UK), built by 7code: real-time Web Audio capture, canvas rendering and AI scoring on Next.js, Nest.js and AWS.","ogImage":"/project/uploads/melsonic-hero.jpg"},
+  {"slug":"drum-bun","title":"Drum Bun: Mobile car-services app for Romanian drivers","description":"Romanian InsurTech app Drum Bun, built by 7code for Explorom with React Native, Node.js and OCR: buy RCA, ITP and road vignette in one tap.","ogImage":"/project/uploads/drum-bun-hero.jpg"},
+  {"slug":"numerize","title":"Numerize: EDM platform with OCR and digital signatures","description":"Document management and e-signature platform for Numerize (France), built by 7code: OCR invoice pipeline, YouSign signatures, Stripe billing, 6,000+ accounts.","ogImage":"/project/uploads/numerize-hero.jpg"},
+  {"slug":"lendit","title":"Lendit: Peer-to-peer rental marketplace for local communities","description":"Peer-to-peer rental marketplace for UK communities, built by 7code for Lendit: web, iOS and Android apps, Stripe payments and KYC. Ongoing partnership.","ogImage":"/project/uploads/lendit-hero.jpg"},
 ];
 
 const RESOURCES = [
   { slug: "ai-automation-for-smes", title: "AI Automation for SMEs: Use Cases, Cost & ROI (2026)", description: "5 proven use cases, a worked ROI example (708 hours saved in 6 months) and what a pilot costs: from €10,000, live in 4–6 weeks. Built for SMEs.", datePublished: "2026-05-12", dateModified: "2026-11-13" },
-  { slug: "ai-customer-experience-for-smes", title: "AI for Customer Experience in SMEs: Support, Sales Follow-up and Productivity (2026)", description: "Where AI actually helps a small company's customers: support triage, fast sales follow-up and onboarding. What the research shows, what to keep human, and how to start in 30 days.", datePublished: "2026-10-20", author: "Nicu Mardari" },
-  { slug: "ai-automation-roi-for-smes", title: "AI Automation ROI for SMEs: Benefits, Costs and Payback (2026)", description: "What AI automation saves a small business, how to calculate the ROI, what it costs and when it does not pay back. With a worked example and a pilot from €10,000.", datePublished: "2026-10-20", author: "Nicu Mardari" },
+  { slug: "ai-customer-experience-for-smes", title: "AI for Customer Experience in SMEs: Support, Sales Follow-up and Productivity (2026)", description: "Where AI helps a small company's customers: support triage, fast sales follow-up and onboarding. What the research shows, what to keep human, how to start.", datePublished: "2026-10-20", author: "Nicu Mardari" },
+  { slug: "ai-automation-roi-for-smes", title: "AI Automation ROI for SMEs: Benefits, Costs and Payback (2026)", description: "What AI automation saves a small business, how to calculate the ROI, what it costs and when it doesn't pay back. Worked example and pilots from €10,000.", datePublished: "2026-10-20", author: "Nicu Mardari" },
   { slug: "ai-native-product-engineering", title: "AI-Native Product Engineering: How to Build AI Products That Actually Work", description: "A complete guide to AI-native product engineering — architecture, methodology, team composition, and avoiding common failure modes.", datePublished: "2026-05-12" },
   { slug: "nearshore-software-romania", title: "Nearshore Developers in Romania: 2026 Rates & Guide", description: "Hiring nearshore developers in Romania? Senior rates (about $45/h median), Romania vs Poland vs Portugal, time zones, and 5 criteria to pick a partner.", datePublished: "2026-05-12", dateModified: "2026-12-04" },
   { slug: "staff-augmentation-vs-dedicated-team", title: "Staff Augmentation vs Dedicated Team: Which Is Right for You?", description: "A clear comparison of staff augmentation and dedicated team models — decision table, cost structure, control, and 7code's recommendation.", datePublished: "2026-05-12", dateModified: "2026-10-20" },
   { slug: "nearshore-romania-vs-offshore-asia", title: "Nearshore Romania vs Offshore Asia: A Practical Guide for European Businesses", description: "A data-driven comparison of nearshore Romania and offshore India for European tech buyers — time zones, cost, quality, GDPR, and total cost of ownership.", datePublished: "2026-05-12", dateModified: "2026-12-04" },
-  { slug: "build-ai-in-house-vs-partner", title: "Build AI In-House vs With a Partner: The 2026 Decision Framework", description: "A practical framework for deciding whether to build your AI capability in-house or partner with an AI agency — 5 questions, cost comparison, and when each model wins.", datePublished: "2026-05-12", dateModified: "2026-11-10" },
+  { slug: "build-ai-in-house-vs-partner", title: "Build AI In-House vs With a Partner: The 2026 Decision Framework", description: "Build your AI capability in-house or partner with an AI agency? Five questions, a cost comparison and when each model wins.", datePublished: "2026-05-12", dateModified: "2026-11-10" },
 ];
 
 // Blog posts that appear in sitemap.xml
 const BLOG_POSTS = [
   {"slug":"senior-developer-cost-romania-vs-poland","title":"Senior Developer Cost in Romania vs Poland (2026)","description":"What a senior nearshore developer costs per hour in Romania and in Poland in 2026, why published numbers disagree, and how to choose between the two.","datePublished":"2026-11-11"},
   {"slug":"reduce-admin-work-medical-clinic","title":"How to Reduce Admin Work in a Medical Clinic","description":"Most clinic admin comes from the same few tasks. Here is how to tell whether ready-made clinic software is enough, or whether custom automation is worth it.","datePublished":"2026-10-20"},
-  {"slug":"hire-or-automate-which-costs-less","title":"Hire or Automate: Which Costs Less?","description":"Automation usually costs less than hiring when the work is repetitive and follows clear rules. Hiring is the better choice when the work needs judgment or changes every week.","datePublished":"2026-10-20"},
-  {"slug":"which-business-process-to-automate-first","title":"Which Business Process Should You Automate First?","description":"Start with the process that repeats often, follows clear rules, wastes the most hours, and touches only one or two tools. A 10-minute scoring method to pick yours.","datePublished":"2026-10-20"},
+  {"slug":"hire-or-automate-which-costs-less","title":"Hire or Automate: Which Costs Less?","description":"Automation usually costs less than hiring when the work repeats and follows clear rules. Hiring is the better choice when the work needs judgment.","datePublished":"2026-10-20"},
+  {"slug":"which-business-process-to-automate-first","title":"Which Business Process Should You Automate First?","description":"Start with the process that repeats often, follows clear rules, wastes the most hours and touches one or two tools. A 10-minute method to pick yours.","datePublished":"2026-10-20"},
   {"slug":"business-process-automation-cost","title":"How Much Does Business Process Automation Cost?","description":"What decides the price of automating a business process, how to compare it with hiring, and the questions to ask any vendor before you sign.","datePublished":"2026-10-20"},
   {"slug":"ai-discovery-mission-de-risk-ai-products","title":"The AI Discovery Mission: how we de-risk AI products in four weeks","description":"A four-week structured discovery is how we turn a vague AI ambition into a build-ready plan, vision, evals, architecture, and a defensible budget.","datePublished":"2026-04-28"},
   {"slug":"ship-ai-mvp-six-weeks","title":"Why we ship AI MVPs in six weeks, not six months","description":"Validated learning beats elaborate roadmaps. The cadence we use to put an AI product in front of real users, and real evals, in six weeks.","datePublished":"2026-04-16"},
@@ -227,10 +227,10 @@ const BLOG_POSTS = [
   {"slug":"switch-ai-engineering-partner","title":"When to switch your AI engineering partner","description":"Five honest signals that your current vendor is holding back your AI roadmap, and how to make a clean transition.","datePublished":"2025-12-18"},
   {"slug":"ai-engineering-outstaffing","title":"AI engineering outstaffing, done properly","description":"Cost is not the headline. Velocity, ownership, and AI fluency are. How we set up nearshore AI pods that actually ship.","datePublished":"2025-12-04"},
   {"slug":"lessons-from-london-tech-week-ai","title":"Lessons from London Tech Week, through an AI-first lens","description":"What we heard about agentic workflows, evaluation, and AI go-to-market, and what we're betting on next.","datePublished":"2025-11-20"},
-  {"slug":"logistics-tech-tailored-solutions","title":"AI-native logistics software: turning the coordination tax into competitive advantage","description":"Generic logistics platforms cover 60% of the workflow and force teams to absorb the rest in spreadsheets. AI-native, integrated systems absorb the coordination tax and turn real-time data into faster, better operational decisions.","datePublished":"2023-12-10"},
-  {"slug":"aws-beanstalk-to-ecs-migration","title":"Migrating from AWS Beanstalk to ECS on Fargate, the AI-engineering recipe","description":"AI services need a deploy story Beanstalk cannot give them. A practical recipe for moving a containerised AI workload to ECS on Fargate, with VPC, load balancer, and a GitHub Actions deploy pipeline.","datePublished":"2023-10-25"},
-  {"slug":"cms-wordpress-vs-custom-development","title":"CMS (WordPress) vs. custom development: making the right choice for your business","description":"WordPress can launch a web presence in days. Custom development can build a competitive moat that lasts years. Here's how to decide which one your business actually needs.","datePublished":"2023-10-11"},
-  {"slug":"osai-revolutionising-ai-interactions","title":"Osai: revolutionising AI interactions with 7Code's cutting-edge expertise","description":"How we built Osai, a prompt-sharing platform that unlocks collective intelligence across teams working with GPT-4, Midjourney, and DALL-E.","datePublished":"2023-10-11"},
+  {"slug":"logistics-tech-tailored-solutions","title":"AI-native logistics software: turning the coordination tax into competitive advantage","description":"Generic logistics platforms cover 60% of the workflow and leave the rest to spreadsheets. Integrated AI-native systems turn live data into faster decisions.","datePublished":"2023-12-10"},
+  {"slug":"aws-beanstalk-to-ecs-migration","title":"Migrating from AWS Beanstalk to ECS on Fargate, the AI-engineering recipe","description":"AI services need a deploy story Beanstalk can't give them. How to move a containerised AI workload to ECS on Fargate, with a GitHub Actions deploy pipeline.","datePublished":"2023-10-25"},
+  {"slug":"cms-wordpress-vs-custom-development","title":"CMS (WordPress) vs. custom development: making the right choice for your business","description":"WordPress can launch a site in days; custom development can build a moat that lasts years. How to decide which one your business actually needs.","datePublished":"2023-10-11"},
+  {"slug":"osai-revolutionising-ai-interactions","title":"Osai: revolutionising AI interactions with 7code's cutting-edge expertise","description":"How we built Osai, a prompt-sharing platform that unlocks collective intelligence across teams working with GPT-4, Midjourney, and DALL-E.","datePublished":"2023-10-11"},
   {"slug":"low-code-no-code-vs-custom-development","title":"Low code / no code vs. custom development: making the right choice for your product","description":"Low-code platforms are powerful for standard needs. Custom code is the only answer when your product demands performance, flexibility, and long-term viability.","datePublished":"2023-10-10"},
   {"slug":"migrating-users-auth0-python","title":"Migrating users between Auth0 tenants in Python: handling large payloads","description":"A practical guide to the pitfalls, edge cases, and Python patterns for moving users from one Auth0 tenant to another, without data loss or downtime.","datePublished":"2023-10-25"},
   {"slug":"how-to-hire-nearshore-ai-engineers","title":"How to Hire Nearshore AI Engineers: A Practical Guide for CTOs","description":"Hiring nearshore AI engineers is faster and cheaper than most CTOs expect — if you evaluate the right signals and avoid the three most common mistakes.","datePublished":"2026-06-09"},
@@ -330,7 +330,7 @@ function expertiseSchema(e) {
       {
         "@type": "Service",
         "@id": url + "#service",
-        "name": "7Code — " + e.title,
+        "name": "7code — " + e.title,
         "serviceType": e.title,
         "description": e.description,
         "provider": ORG_REF,
@@ -624,7 +624,7 @@ const PAGE_TYPES = {
 
 // Short display names used in breadcrumb trails for main pages
 const PAGE_CRUMB_NAMES = {
-  "/about": "About 7Code",
+  "/about": "About 7code",
   "/process": "Our Process",
   "/contact": "Contact",
   "/careers": "Careers",
