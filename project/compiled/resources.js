@@ -92,7 +92,11 @@ const RESOURCES_DATA = {
       }]
     }, {
       heading: "7code's Approach to SME AI Automation",
-      body: "7code works with SMEs through a structured four-phase process. Phase 1 — Operational Quick Scan (1 week): a senior consultant maps your top five processes by cost and volume and identifies two to three automation candidates with clear ROI potential. Phase 2 — AI-Ready Blueprint (2 weeks): a detailed technical specification covering data flow diagrams, integration requirements, AI model selection rationale, and a phased delivery plan. Phase 3 — Automation Pilot (4–6 weeks): build and deploy the first automation in your environment, validate outputs, tune the model, and document the results. Phase 4 — Department Sprint (6–12 weeks): systematically automate the remainder of the backlog, department by department. 7code's team is senior-only — no junior engineers are placed on client projects."
+      body: "7code works with SMEs through a structured four-phase process. Phase 1 — Operational Quick Scan (1 week): a senior consultant maps your top five processes by cost and volume and identifies two to three automation candidates with clear ROI potential. Phase 2 — AI-Ready Blueprint (2 weeks): a detailed technical specification covering data flow diagrams, integration requirements, AI model selection rationale, and a phased delivery plan. Phase 3 — Automation Pilot (4–6 weeks): build and deploy the first automation in your environment, validate outputs, tune the model, and document the results. Phase 4 — Department Sprint (6–12 weeks): systematically automate the remainder of the backlog, department by department. 7code's team is senior-only — no junior engineers are placed on client projects.",
+      blocks: [{
+        type: "p-html",
+        text: "Related reading: <a href=\"/solutions/ai-agents-for-business-operations\">AI agents for business operations</a>."
+      }]
     }, {
       heading: "Frequently Asked Questions",
       faqs: [{
@@ -289,7 +293,7 @@ const RESOURCES_DATA = {
         items: ["<strong>Pick one process</strong> with you: frequent, rules-heavy, and painful today.", "<strong>Measure the baseline</strong>: hours per week, corrections per month, cycle time.", "<strong>Build the pilot</strong> on that one process, from €10,000.", "<strong>Run it for 30 days</strong> next to the old way and compare against the baseline.", "<strong>Decide</strong>: scale it to more processes, adjust it, or stop. Bigger projects are scoped only after this."]
       }, {
         type: "p-html",
-        text: "Further reading: <a href=\"/resources/ai-automation-for-smes\">AI Automation for SMEs: The Complete Guide</a>, <a href=\"/blog/which-business-process-to-automate-first\">Which business process should you automate first?</a>, <a href=\"/blog/hire-or-automate-which-costs-less\">Hire or automate: which costs less?</a>, <a href=\"/resources/build-ai-in-house-vs-partner\">Build AI in-house vs with a partner</a>, <a href=\"/resources/ai-customer-experience-for-smes\">AI for customer experience in SMEs</a> and our <a href=\"/service/ai-automation\">AI process automation service</a>."
+        text: "Further reading: <a href=\"/resources/ai-automation-for-smes\">AI Automation for SMEs: The Complete Guide</a>, <a href=\"/blog/which-business-process-to-automate-first\">Which business process should you automate first?</a>, <a href=\"/blog/hire-or-automate-which-costs-less\">Hire or automate: which costs less?</a>, <a href=\"/resources/build-ai-in-house-vs-partner\">Build AI in-house vs with a partner</a>, <a href=\"/resources/ai-customer-experience-for-smes\">AI for customer experience in SMEs</a> and our <a href=\"/service/ai-automation\">AI process automation service</a>, <a href=\"/solutions/ai-agents-for-business-operations\">AI agents for business operations</a>."
       }]
     }]
   },
@@ -434,6 +438,9 @@ const RESOURCES_DATA = {
       blocks: [{
         type: "p-html",
         text: "For a team that owns delivery end to end, see <a href=\"/service/ai-product-engineering\">AI-native product engineering</a>."
+      }, {
+        type: "p-html",
+        text: "Related reading: <a href=\"/resources/nearshore-software-romania\">Nearshore Software Development in Romania: The 2026 Guide</a>."
       }]
     }, {
       heading: "Frequently Asked Questions",
@@ -486,7 +493,11 @@ const RESOURCES_DATA = {
       body: "Time zone overlap (vs UK): Romania (CET+2) delivers approximately seven hours of genuine daily overlap. India (IST, +4.5hr) leaves a genuine overlap window of approximately three to four hours, typically in the UK morning. Language and communication: English proficiency across Romania's technology sector is uniformly high; Romanian engineers communicate in fluent business English. In India, proficiency is strong at the senior level but variable in delivery teams. Cost: on headline rate, offshore India is approximately 50–70% cheaper per engineer-hour than Romania. However, total cost of ownership analysis narrows this gap significantly. Quality and seniority assurance: Romania's annual attrition at established technology companies runs at 8–12%. India's outsourcing sector runs at 20–30% annual attrition, frequently involving a bait-and-switch where senior engineers present in sales and junior engineers deliver. GDPR compliance: Romania, as an EU member state, is a native EU data processor. India requires Standard Contractual Clauses, transfer impact assessments, and ongoing legal management."
     }, {
       heading: "Total Cost of Ownership Analysis",
-      body: "When all factors are included — management overhead, communication time (async friction adds 20–40% to decision cycles with offshore India), rework from specification gaps, attrition-driven ramp-up costs, legal/compliance overhead (SCCs, TIAs for India vs simple DPA for Romania), and travel for relationship management (short-haul vs long-haul) — the effective cost difference narrows to 10–20% for complex collaborative AI engineering engagements. For AI engineering where quality drives outcomes, the gap can disappear entirely."
+      body: "When all factors are included — management overhead, communication time (async friction adds 20–40% to decision cycles with offshore India), rework from specification gaps, attrition-driven ramp-up costs, legal/compliance overhead (SCCs, TIAs for India vs simple DPA for Romania), and travel for relationship management (short-haul vs long-haul) — the effective cost difference narrows to 10–20% for complex collaborative AI engineering engagements. For AI engineering where quality drives outcomes, the gap can disappear entirely.",
+      blocks: [{
+        type: "p-html",
+        text: "Related reading: <a href=\"/resources/nearshore-software-romania\">Nearshore Software Development in Romania: The 2026 Guide</a>."
+      }]
     }, {
       heading: "Frequently Asked Questions",
       faqs: [{
@@ -537,6 +548,9 @@ const RESOURCES_DATA = {
       blocks: [{
         type: "p-html",
         text: "Example: for <a href=\"/case-study/wholesum\">WholeSum</a> (UK) we designed and built a self-serve AI analytics platform in 16 weeks; it launched on time and raised funding. For <a href=\"/case-study/lendit\">Lendit</a> (UK) we build the web app, mobile apps and backend in an ongoing partnership. See <a href=\"/service/ai-product-engineering\">AI product engineering</a>."
+      }, {
+        type: "p-html",
+        text: "Related reading: <a href=\"/resources/ai-automation-for-smes\">AI Automation for SMEs: The Complete Guide</a>."
       }, {
         type: "book-call",
         title: "Still deciding between hiring and a partner?",

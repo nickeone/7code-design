@@ -355,6 +355,9 @@ const POSTS = [{
     type: "p-html",
     text: "If automation wins for your case, our <a href=\"/solutions/automate-business-processes\">business process automation services</a> start with a pilot on one process."
   }, {
+    type: "p-html",
+    text: "Related reading: <a href=\"/resources/ai-automation-for-smes\">AI Automation for SMEs: The Complete Guide</a>."
+  }, {
     type: "book-call",
     text: "Book 20 minutes with us. Tell us the process, and we’ll tell you honestly whether to automate or hire."
   }, {
@@ -449,6 +452,9 @@ const POSTS = [{
     type: "p-html",
     text: "Once you have picked the process, see how our <a href=\"/solutions/automate-business-processes\">business process automation services</a> take it from pilot to production."
   }, {
+    type: "p-html",
+    text: "Related reading: <a href=\"/resources/ai-automation-for-smes\">AI Automation for SMEs: The Complete Guide</a>, <a href=\"/solutions/ai-agents-for-business-operations\">AI agents for business operations</a>."
+  }, {
     type: "book-call",
     text: "Book 20 minutes with us. Tell us your top three manual processes and we’ll tell you which one to do first."
   }, {
@@ -502,6 +508,9 @@ const POSTS = [{
   }, {
     type: "p",
     text: "Automation isn’t always the better choice. If the process changes every month, or only one person ever does it, a hire may be cheaper. We’ll tell you if that’s the case, and we’d rather say it on a 20-minute call than after a three-month project."
+  }, {
+    type: "p-html",
+    text: "Related reading: <a href=\"/resources/ai-automation-for-smes\">AI Automation for SMEs: The Complete Guide</a>, <a href=\"/solutions/ai-agents-for-business-operations\">AI agents for business operations</a>."
   }, {
     type: "related-guide",
     href: "/resources/ai-automation-roi-for-smes",
@@ -847,6 +856,9 @@ const POSTS = [{
   }, {
     type: "p-html",
     text: "See also our <a href=\"/solutions/automate-business-processes\">business process automation services</a> and our <a href=\"/solutions/ai-agents-for-business-operations\">AI agent development services</a>."
+  }, {
+    type: "p-html",
+    text: "Related reading: <a href=\"/resources/ai-automation-for-smes\">AI Automation for SMEs: The Complete Guide</a>."
   }]
 }, {
   slug: "adrenaline-ai-debugger-case-study",
@@ -1058,6 +1070,9 @@ const POSTS = [{
   }, {
     type: "p-html",
     text: "Want senior engineers in your time zone without building a pod yourself? See our <a href=\"/service/ai-outstaffing\">IT staff augmentation</a> service."
+  }, {
+    type: "p-html",
+    text: "Related reading: <a href=\"/resources/nearshore-software-romania\">Nearshore Software Development in Romania: The 2026 Guide</a>."
   }]
 }, {
   slug: "switch-ai-engineering-partner",
@@ -1165,6 +1180,9 @@ const POSTS = [{
   }, {
     type: "p-html",
     text: "For how this works with 7code in practice, see our <a href=\"/service/ai-outstaffing\">IT staff augmentation</a> service."
+  }, {
+    type: "p-html",
+    text: "Related reading: <a href=\"/resources/nearshore-software-romania\">Nearshore Software Development in Romania: The 2026 Guide</a>."
   }]
 }, {
   slug: "lessons-from-london-tech-week-ai",
@@ -1463,6 +1481,9 @@ const POSTS = [{
   }, {
     type: "p",
     text: "Pick the highest-volume, lowest-risk coordination task on the operations team's plate. Supplier follow-ups, work-order reconciliation, and shift-handover summaries are typical first wins, they have clear inputs, clear outputs, and meaningful time savings. Build a thin agent that does just that workflow, instrument the eval set against real operational data, and ship in six weeks. Then expand the agent's tool surface, not the agent count."
+  }, {
+    type: "p-html",
+    text: "Related reading: <a href=\"/solutions/ai-agents-for-business-operations\">AI agents for business operations</a>."
   }]
 }, {
   slug: "aws-beanstalk-to-ecs-migration",
@@ -1599,6 +1620,9 @@ const POSTS = [{
     type: "p-html",
     text: "Need one or two senior engineers inside your own team rather than a hire? See our <a href=\"/service/ai-outstaffing\">IT staff augmentation</a> service: senior engineers from €45/h, invoiced monthly."
   }, {
+    type: "p-html",
+    text: "Related reading: <a href=\"/resources/nearshore-software-romania\">Nearshore Software Development in Romania: The 2026 Guide</a>."
+  }, {
     type: "book-call",
     title: "Hiring nearshore AI engineers?",
     text: "Book 20 minutes. Tell us what you are building and the skills you need, and we'll tell you whether we have a senior match and how the first weeks would run."
@@ -1654,6 +1678,9 @@ const POSTS = [{
   }, {
     type: "p",
     text: "7Code is built specifically for AI-native product engineering: LLM integrations, RAG pipelines, multi-step agents, and the evaluation harnesses that make them reliable in production. Every senior engineer on a client engagement is minimum 5 years' production experience, and AI is the primary practice, not a feature of a broader software agency. The public portfolio includes Daily8 (AI news aggregator, UAE), WholeSum (qualitative AI analytics, UK), Hera Health Tech (HIPAA-compliant AI patient support, UAE), and OctoLabs (AI support copilot, 47% ticket deflection). AI MVPs ship in six weeks. Clutch rating: 5.0."
+  }, {
+    type: "p-html",
+    text: "Related reading: <a href=\"/resources/nearshore-software-romania\">Nearshore Software Development in Romania: The 2026 Guide</a>."
   }]
 }];
 
