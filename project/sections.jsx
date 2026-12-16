@@ -211,6 +211,20 @@ function VerifiedAccredited() {
           <h2>The credentials behind the work</h2>
           <p>Audited where it matters, listed where buyers look, certified for the regulated industries we ship in.</p>
         </div>
+        <a className="award-card reveal" href="https://techbehemoths.com/awards-2026/certificates/01a27afa-5981-717e-b43a-49d1bef2703e"
+           target="_blank" rel="noopener noreferrer">
+          <span className="award-icon"><Icon.award /></span>
+          <span className="award-text">
+            <span className="award-kicker">TechBehemoths Awards 2026</span>
+            <span className="award-title">Winner in Romania</span>
+            <span className="award-cats">
+              <span>Artificial Intelligence</span>
+              <span>Custom Software Development</span>
+              <span>Web Development</span>
+            </span>
+          </span>
+          <span className="award-link">View the certificate <Icon.arrow /></span>
+        </a>
         <div className="trust-grid">
           {items.map((item, i) => {
             const inner = (

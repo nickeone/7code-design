@@ -762,6 +762,42 @@ p { margin: 0; color: var(--slate-700); }
   height: auto;
   object-fit: contain;
 }
+/* Award card: one row above the credentials grid */
+.award-card {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 24px;
+  max-width: 1040px;
+  margin: 0 auto 16px;
+  padding: 24px 28px;
+  background: var(--ink);
+  border: 1px solid var(--ink);
+  border-radius: var(--radius-lg);
+  color: #fff;
+  text-decoration: none;
+  transition: border-color .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+.award-card:hover { border-color: var(--cyan-500); transform: translateY(-2px); box-shadow: 0 12px 24px -12px rgba(6,182,212,.35); }
+.award-card:focus-visible { outline: 3px solid var(--cyan-500); outline-offset: 3px; }
+.award-icon { width: 56px; height: 56px; border-radius: 14px; display: grid; place-items: center; background: rgba(6,182,212,.14); color: var(--cyan-300); }
+.award-icon svg { width: 28px; height: 28px; }
+.award-text { display: grid; gap: 4px; }
+.award-kicker { font-size: 14px; font-weight: 600; color: var(--cyan-300); }
+.award-title { font-family: var(--font-display); font-size: 24px; font-weight: 700; line-height: 1.2; letter-spacing: -0.01em; }
+.award-cats { display: flex; flex-wrap: wrap; gap: 4px 0; margin-top: 2px; font-size: 15px; color: #CBD5E1; }
+.award-cats span + span::before { content: "\00b7"; margin: 0 8px; color: var(--cyan-400); }
+.award-link { display: inline-flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 600; white-space: nowrap; }
+.award-link svg { width: 16px; height: 16px; }
+@media (max-width: 760px) {
+  .award-card { grid-template-columns: auto 1fr; gap: 16px; padding: 20px; align-items: start; }
+  .award-icon { width: 44px; height: 44px; border-radius: 12px; }
+  .award-icon svg { width: 22px; height: 22px; }
+  .award-title { font-size: 21px; }
+  .award-cats { display: grid; gap: 2px; }
+  .award-cats span + span::before { content: none; }
+  .award-link { grid-column: 2; }
+}
 .exp-card .icon-tile { width: 56px; height: 56px; border-radius: 14px; }
 .exp-card .icon-tile svg { width: 24px; height: 24px; }
 .exp-card h3 { font-size: 22px; margin-bottom: 8px; }

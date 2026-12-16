@@ -455,7 +455,24 @@ function VerifiedAccredited() {
     className: "section-head reveal"
   }, /*#__PURE__*/React.createElement("span", {
     className: "eyebrow"
-  }, "Verified & accredited"), /*#__PURE__*/React.createElement("h2", null, "The credentials behind the work"), /*#__PURE__*/React.createElement("p", null, "Audited where it matters, listed where buyers look, certified for the regulated industries we ship in.")), /*#__PURE__*/React.createElement("div", {
+  }, "Verified & accredited"), /*#__PURE__*/React.createElement("h2", null, "The credentials behind the work"), /*#__PURE__*/React.createElement("p", null, "Audited where it matters, listed where buyers look, certified for the regulated industries we ship in.")), /*#__PURE__*/React.createElement("a", {
+    className: "award-card reveal",
+    href: "https://techbehemoths.com/awards-2026/certificates/01a27afa-5981-717e-b43a-49d1bef2703e",
+    target: "_blank",
+    rel: "noopener noreferrer"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "award-icon"
+  }, /*#__PURE__*/React.createElement(Icon.award, null)), /*#__PURE__*/React.createElement("span", {
+    className: "award-text"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "award-kicker"
+  }, "TechBehemoths Awards 2026"), /*#__PURE__*/React.createElement("span", {
+    className: "award-title"
+  }, "Winner in Romania"), /*#__PURE__*/React.createElement("span", {
+    className: "award-cats"
+  }, /*#__PURE__*/React.createElement("span", null, "Artificial Intelligence"), /*#__PURE__*/React.createElement("span", null, "Custom Software Development"), /*#__PURE__*/React.createElement("span", null, "Web Development"))), /*#__PURE__*/React.createElement("span", {
+    className: "award-link"
+  }, "View the certificate ", /*#__PURE__*/React.createElement(Icon.arrow, null))), /*#__PURE__*/React.createElement("div", {
     className: "trust-grid"
   }, items.map((item, i) => {
     const inner = /*#__PURE__*/React.createElement("img", {
