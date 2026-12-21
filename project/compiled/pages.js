@@ -27,7 +27,7 @@ function HomePage({
     a: "7code can typically begin a Discovery Sprint within one to two weeks of agreement signature. Full team mobilisation for a build engagement follows two to three weeks after Discovery. For urgent requirements, a fast-track onboarding process is available. Contact office@7code.ro to discuss your timeline — 7code will confirm availability within 48 hours."
   }, {
     q: "What is 7code's Clutch rating?",
-    a: "7code holds a 4.9-star rating on Clutch.co based on 11 verified client reviews (as of 2025). Clutch reviews cover engagement quality, delivery timeliness, communication, and willingness to recommend. All reviews are verified by Clutch's research team through direct client interviews. View 7code's Clutch profile at clutch.co/profile/7code."
+    a: "7code holds a 4.8-star rating on Clutch.co based on 14 verified client reviews (as of December 2026). Clutch reviews cover engagement quality, delivery timeliness, communication, and willingness to recommend. All reviews are verified by Clutch's research team through direct client interviews. View 7code's Clutch profile at clutch.co/profile/7code."
   }, {
     q: "What makes 7code different from other software agencies?",
     a: "7code is senior-only and AI-first — no juniors, no generalist teams learning AI on the job. Every engagement is led by engineers who have shipped AI products in production. 7code's nearshore Romania base delivers Western-quality engineering at nearshore rates, with timezone alignment to UK and EU clients. Business-outcome focus means we measure success by your KPIs, not hours billed."
@@ -1978,7 +1978,7 @@ function FAQPage() {
     a: "Yes. 7code works with funded startups from Seed stage upward, as well as scale-ups and enterprise clients. For early-stage companies, 7code offers a Startup Track with a phased engagement model — beginning with a focused Discovery and MVP build before scaling the team. Equity arrangements in lieu of partial fees can be discussed for the right opportunities."
   }, {
     q: "What is 7code’s Clutch rating?",
-    a: "7code holds a 4.9-star rating on Clutch.co based on 11 verified client reviews (as of 2025). Clutch reviews cover engagement quality, delivery timeliness, communication, and willingness to recommend. All reviews are verified by Clutch’s research team through direct client interviews. View 7code’s Clutch profile at clutch.co/profile/7code."
+    a: "7code holds a 4.8-star rating on Clutch.co based on 14 verified client reviews (as of December 2026). Clutch reviews cover engagement quality, delivery timeliness, communication, and willingness to recommend. All reviews are verified by Clutch’s research team through direct client interviews. View 7code’s Clutch profile at clutch.co/profile/7code."
   }, {
     q: "Does 7code offer fixed-price or time-and-materials contracts?",
     a: "7code offers both. Fixed-price contracts are available for well-defined scopes — typically used for Discovery Sprints, MVP builds, and integration projects. Time-and-materials is the default for ongoing product development and outstaffing engagements where requirements evolve. Hybrid models are also available: fixed-price phases within a broader T&M programme."
