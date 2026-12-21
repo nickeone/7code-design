@@ -1975,7 +1975,7 @@ function FAQPage() {
     a: "7code is senior-only and AI-first — no juniors, no generalist teams learning AI on the job. Every engagement is led by engineers who have shipped AI products in production. 7code’s nearshore Romania base delivers Western-quality engineering at nearshore rates, with timezone alignment to UK and EU clients. Business-outcome focus means we measure success by your KPIs, not hours billed."
   }, {
     q: "Does 7code work with startups?",
-    a: "Yes. 7code works with funded startups from Seed stage upward, as well as scale-ups and enterprise clients. For early-stage companies, 7code offers a Startup Track with a phased engagement model — beginning with a focused Discovery and MVP build before scaling the team. Equity arrangements in lieu of partial fees can be discussed for the right opportunities."
+    a: "Yes. 7code works with funded startups from Seed stage upward, as well as scale-ups and enterprise clients. For early-stage companies, we usually start with a focused Discovery and MVP build before scaling the team."
   }, {
     q: "What is 7code’s Clutch rating?",
     a: "7code holds a 4.8-star rating on Clutch.co based on 14 verified client reviews (as of December 2026). Clutch reviews cover engagement quality, delivery timeliness, communication, and willingness to recommend. All reviews are verified by Clutch’s research team through direct client interviews. View 7code’s Clutch profile at clutch.co/profile/7code."
@@ -1987,16 +1987,16 @@ function FAQPage() {
     a: "7code has delivered projects across healthcare, financial services, energy and utilities, defence, HR technology, and operations/logistics. Each industry brings specific compliance, data sensitivity, and integration requirements that 7code’s senior team is familiar with — from GDPR and HIPAA-adjacent data handling to sector-specific system integrations and regulatory reporting requirements."
   }, {
     q: "How does 7code ensure quality?",
-    a: "Quality is enforced through a senior-only hiring policy, mandatory peer code review on all pull requests, AI-specific evaluation frameworks for model outputs, automated test suites (unit, integration, and end-to-end), and a pre-launch quality gate sign-off process. Each project has a named QA engineer. 7code does not ship without a passing test suite and architecture review sign-off."
+    a: "Quality is enforced through a senior-only hiring policy, mandatory peer code review on all pull requests, automated test suites (unit, integration, and end-to-end), and AI-specific quality gates: golden datasets, regression tests on every model version change, and human-in-the-loop checkpoints for high-stakes outputs. 7code does not ship without a passing test suite and architecture review sign-off."
   }, {
     q: "What does 7code do?",
-    a: "7code is an AI-native nearshore software engineering partner based in Cluj-Napoca, Romania. We build custom software, LLM integrations, agentic workflows, and system integrations for startups and SMEs in the UK, EU, and US. Our team is senior-only (70%+ senior engineers) and we operate an AI-first delivery model — every project is assessed for automation and AI opportunities from day one."
+    a: "7code is an AI-native nearshore software engineering partner based in Cluj-Napoca, Romania. We build custom software, LLM integrations, agentic workflows, and system integrations for startups and SMEs in the UK, EU, and US. Our team is senior-only and we operate an AI-first delivery model — every project is assessed for automation and AI opportunities from day one."
   }, {
     q: "What is nearshore software development?",
     a: "Nearshore software development means working with an engineering team in a nearby country with timezone overlap, shared working culture, and EU legal alignment. For UK and EU companies, Romania is a leading nearshore destination — 1–2 hour timezone difference with the UK, GDPR-native environment, and a deep pool of senior engineering talent. 7code operates from Cluj-Napoca, Romania, serving clients across the UK, Europe, and the US."
   }, {
     q: "What AI services does 7code offer?",
-    a: "7code offers five core AI service lines: LLM integration (embedding GPT-4o, Claude, Gemini into existing products); agentic workflow automation (multi-step AI agents for complex business processes); RAG systems (connecting AI to proprietary data); AI copilots (custom AI assistants for internal or customer-facing use); and AI process automation (replacing manual workflows with intelligent pipelines). We also offer an Operational Quick Scan to identify and prioritise automation opportunities."
+    a: "7code offers five core AI service lines: LLM integration (embedding OpenAI, Anthropic and Google models into existing products); agentic workflow automation (multi-step AI agents for complex business processes); RAG systems (connecting AI to proprietary data); AI copilots (custom AI assistants for internal or customer-facing use); and AI process automation (replacing manual workflows with intelligent pipelines). We also offer an Operational Quick Scan to identify and prioritise automation opportunities."
   }, {
     q: "How do you integrate LLMs into an existing product?",
     a: "7code follows a five-step LLM integration process: (1) Use-case mapping — identifying whether your need is extraction, generation, classification, or agentic reasoning; (2) Context architecture — designing RAG pipelines, conversation history, or summarisation chains; (3) Model selection — matching capability to latency and cost; (4) Evaluation framework — golden datasets and regression tests before shipping; (5) Observability — cost-per-query tracking from sprint one. Most production LLM features take 6–10 weeks from spec to deployment."
@@ -2016,26 +2016,23 @@ function FAQPage() {
     q: "What is RAG and when should I use it?",
     a: "RAG (Retrieval-Augmented Generation) retrieves relevant documents from a knowledge base and injects them into the LLM's context at query time. Use RAG when your AI feature needs to answer questions from your proprietary data — support documentation, product manuals, legal contracts, internal wikis. Without RAG, the model answers from its training data only and will hallucinate company-specific information. 7code has built production RAG systems for document Q&A, compliance tools, and customer support copilots."
   }, {
-    q: "How does 7code ensure quality?",
-    a: "Quality is enforced through: senior-only hiring (70% of engineers are senior-level); multi-stage technical screening including case studies; delivery governance with weekly sprint demos and monthly steering committees; and AI-specific quality gates — golden datasets, regression tests on every model version change, and human-in-the-loop checkpoints for high-stakes outputs. We track velocity, predictability, bug escape rate, and team utilisation as standard KPIs."
-  }, {
     q: "What engagement models does 7code offer?",
     a: "Three primary models: Staff Augmentation (client-managed, 7code provides engineers); Dedicated Teams (7code-managed delivery with full governance); End-to-End Product Development (7code owns the full lifecycle). We also offer four productized packages: Operational Quick Scan (2–3 weeks), AI-Ready Ops Blueprint (4–6 weeks), Automation Pilot (4–6 weeks), and Department Automation Sprint (10–16 weeks)."
   }, {
     q: "Why choose a Romanian engineering team?",
-    a: "Romania is a tier-1 European engineering hub. Cluj-Napoca hosts R&D centres for major EU tech companies and produces thousands of IT graduates annually. Key advantages: 1–2 hour timezone overlap with the UK; EU legal framework (GDPR-native); strong technical education and high English proficiency. 7code adds a senior-only hiring model on top of this baseline."
+    a: "For UK and EU companies, the key advantages are: 1–2 hour timezone overlap with the UK; EU legal framework (GDPR-native); strong technical education and high English proficiency. 7code adds a senior-only hiring model on top of this baseline."
   }, {
     q: "How does 7code handle AI projects that change scope mid-build?",
-    a: "AI projects are inherently non-linear — architectures that look correct in the spec often need 2–3 pivots before they're production-ready. 7code manages this through transparent communication on architecture decisions as they emerge; time-and-materials contracts for AI work; weekly steering committees where scope changes are assessed and repriced; and a culture of strategic opinions, not just execution."
+    a: "AI projects are inherently non-linear — architectures that look correct in the spec often need 2–3 pivots before they're production-ready. 7code manages this through transparent communication on architecture decisions as they emerge; time-and-materials contracts for AI work; sprint reviews where scope changes are assessed and repriced; and a culture of strategic opinions, not just execution."
   }, {
     q: "What is the Operational Quick Scan?",
-    a: "The Operational Quick Scan is 7code's entry-point productized service. Over 2–3 weeks, we audit your processes, identify manual bottlenecks, map automation opportunities, and produce an ROI estimate per initiative. Output: a prioritised automation roadmap with effort, timeline, and expected return for each item. Designed for companies evaluating AI that don't know where to start. Cost: typically €5,000–€10,000 depending on scope."
+    a: "The Operational Quick Scan is 7code's entry-point productized service. Over 2–3 weeks, we audit your processes, identify manual bottlenecks, map automation opportunities, and produce an ROI estimate per initiative. Output: a prioritised automation roadmap with effort, timeline, and expected return for each item. Designed for companies evaluating AI that don't know where to start."
   }, {
     q: "How does 7code handle AI observability?",
     a: "7code instruments every agent action: inputs, tool calls, intermediate reasoning, outputs, latency, and cost per query. We use structured logging and build replay systems so failures can be debugged against real inputs. For LLM observability tooling we work with Langfuse, Helicone, and Braintrust. Cost-per-query is tracked as a first-class metric from sprint one."
   }, {
     q: "How do I start a project with 7code?",
-    a: "Contact us at office@7code.ro or book a discovery call at 7code.tech/contact. We run a 60-minute discovery session to understand your needs and constraints, then propose an engagement model and scope. Once agreed, team allocation begins within 2–4 weeks. For AI projects, we typically recommend starting with an Operational Quick Scan before committing to a build — it de-risks the investment and clarifies ROI."
+    a: "Contact us at office@7code.ro or book a discovery call at 7code.tech/contact. We start with a short discovery call to understand your needs and constraints, then propose an engagement model and scope. Once agreed, Discovery usually begins within one to two weeks. For AI projects, we typically recommend starting with an Operational Quick Scan before committing to a build — it de-risks the investment and clarifies ROI."
   }];
   useSeoMeta("FAQ — AI Engineering, Nearshore Dev & LLM Integration | 7code", "Answers to common questions about 7code's AI engineering services, nearshore development from Romania, LLM integration, pricing, GDPR compliance, and how to start a project.");
   const [open, setOpen] = useStateP(null);
