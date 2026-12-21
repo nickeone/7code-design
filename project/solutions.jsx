@@ -236,7 +236,7 @@ const SOLUTIONS_DATA = {
     navTitle: "AI agents for operations",
     navDesc: "Agents that gather data, decide the next step and act",
     eyebrow: "AI agents for business operations",
-    h1: "AI agent development for business operations.",
+    h1: "AI agents for business operations.",
     h1Accent: "For work that needs more than rules.",
     lead: "We build AI agents that read requests, pull data from your systems, decide the next step and act on it, and pass anything outside their remit to a person.",
     sub: "Each agent is connected to your ERP, CRM and internal tools, grounded in your data with RAG, limited by explicit guardrails and eval-gated every release.",

@@ -44,7 +44,7 @@ const SEO_TITLES = {
   "/solutions": "Business Problems We Solve: Integration, Automation, AI Agents | 7code",
   "/solutions/connect-business-systems": "Connect ERP, CRM & Business Systems Without Replacing Them | 7code",
   "/solutions/automate-business-processes": "Business Process Automation Services for SMEs | 7code",
-  "/solutions/ai-agents-for-business-operations": "AI Agent Development Services for Operations | 7code",
+  "/solutions/ai-agents-for-business-operations": "AI Agents for Business Operations: Development Services | 7code",
   "/case-study/revote": "ReVote: Remote Voting for the European Parliament | 7code",
   "/case-study/cloud-of-legacy": "Cloud of Legacy: Secure Digital Inheritance | 7code",
   "/case-study/melsonic": "Melsonic: AI Guitar Learning with Live Feedback | 7code",
