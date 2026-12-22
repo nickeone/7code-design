@@ -660,7 +660,12 @@ function Services() {
     style: {
       color: "var(--cyan-600)"
     }
-  }, "guide to SME automation: use cases, costs and ROI"), "."))));
+  }, "guide to SME automation: use cases, costs and ROI"), ". Hiring senior engineers? Read our guide to ", /*#__PURE__*/React.createElement("a", {
+    href: "/resources/nearshore-software-romania",
+    style: {
+      color: "var(--cyan-600)"
+    }
+  }, "nearshore developers in Romania"), "."))));
 }
 
 // Testimonials, verified Clutch reviews, 2x2 grid with client photos

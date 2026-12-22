@@ -377,7 +377,7 @@ const RESOURCES_DATA = {
     title: "Nearshore Software Development in Romania: The 2026 Guide",
     metaDescription: "Why Romania is Europe's leading nearshore software destination — talent, time zones, cost, and how to choose the right partner.",
     datePublished: "2026-05-12",
-    dateModified: "2026-10-20",
+    dateModified: "2026-12-22",
     sections: [{
       heading: "What is nearshore software development in Romania?",
       body: "Nearshore software development in Romania means hiring engineers based in Romania to build or maintain your software while you work from the UK or elsewhere in Europe. Romania is in the EU, so GDPR applies. It is two hours ahead of the UK, which leaves most of the working day shared."
@@ -399,6 +399,22 @@ const RESOURCES_DATA = {
     }, {
       heading: "How to Evaluate a Romanian Software Partner: 5 Criteria",
       body: "1. Seniority of actual delivery team — ask to meet the engineers who will work on your project before you sign. A company that uses senior staff in business development and junior staff in delivery is a pattern to avoid. 2. References from clients in your market — ask for two to three references from clients in your sector or of similar size and speak to them directly. 3. Security and compliance maturity — review the partner's ISO 27001 status, GDPR data processing practices, code security review process, and incident response procedures. 4. Commercial transparency — understand the rate card fully, including how additional work is priced, what the notice period is, and how rate increases are handled. 5. Technical alignment with your stack and problem type — if you are building AI products, evaluate the partner's specific AI engineering experience, not their general software capability."
+    }, {
+      heading: "Hiring Nearshore Developers or a Dedicated Team in Romania",
+      blocks: [{
+        type: "p",
+        text: "There are two common ways to work with nearshore developers in Romania. Pick by who leads the work day to day."
+      }, {
+        type: "table",
+        head: ["Model", "Best when", "How it works"],
+        rows: [["Staff augmentation", "You have a tech lead and a backlog, and need more senior capacity", "One or more developers join your team, your tools and your stand-ups"], ["Dedicated team", "You want a team to own a product area end to end", "A team works on your product as one unit, scoped with you"]]
+      }, {
+        type: "p",
+        text: "For an affordable start, begin with one or two developers on a monthly rolling contract and grow the team once they have proven themselves. Senior contract rates in Romania sit around $45/hr at the median (Lemon.io, September 2026), close to Poland and Portugal, so judge partners on seniority and fit rather than on rate alone."
+      }, {
+        type: "p-html",
+        text: "At 7code, senior engineers start from €45/h. We present 2–3 matched profiles within 72 hours, contracts roll monthly, and you can scale up or down with 30 days' notice. See <a href=\"/service/ai-outstaffing\">IT staff augmentation</a>, or compare the two models in <a href=\"/resources/staff-augmentation-vs-dedicated-team\">staff augmentation vs dedicated team</a>."
+      }]
     }, {
       heading: "7code's Position in the Romanian Market",
       body: "7code (Seven Code Development SRL) was founded in 2017 in Cluj-Napoca. The company has grown from a generalist software agency to a specialist AI product engineering firm serving clients in the UK, EU, and US. 7code's differentiation within the Romanian market rests on three pillars: AI-first specialisation — 7code has structured its entire service line around AI product engineering, AI process automation, LLM agent development, and cloud agentic infrastructure. Senior-only policy — 7code does not place junior engineers on client engagements. Business-outcome focus — 7code measures project success by client business outcomes and begins with a business case.",
