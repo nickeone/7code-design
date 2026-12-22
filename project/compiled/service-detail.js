@@ -538,8 +538,8 @@ const SERVICES_DATA = {
       q: "What does an AI outstaffing team from 7code typically include?",
       a: "A typical outstaffing team includes one to three senior AI/ML engineers, optionally an AI architect for system design decisions, and a QA engineer for AI evaluation. Team composition is adjusted to the client’s backlog and roadmap. 7code does not outstaff junior engineers — every placed engineer has a minimum of five years of relevant professional experience."
     }, {
-      q: "How quickly can 7code place an AI outstaffing team?",
-      a: "7code can typically present matched engineer profiles within five business days of a signed agreement and completed technical brief. First engineers can be onboarded and operational within two to three weeks. For urgent requirements, a fast-track process is available — contact office@7code.ro with your timeline and 7code will confirm feasibility within 24 hours."
+      q: "How quickly can 7code place engineers in my team?",
+      a: "We present matched profiles within 72 hours of a clear brief. The start date then depends on your interviews and paperwork, typically two to four weeks."
     }, {
       q: "Does 7code operate a senior-only policy for outstaffing?",
       a: "Yes. 7code’s outstaffing service places senior engineers only — defined as a minimum of five years of professional experience, with specific AI/ML domain depth. This policy exists because clients using outstaffing typically need engineers who can operate independently, make sound technical decisions without oversight, and integrate quickly without extended ramp-up periods."

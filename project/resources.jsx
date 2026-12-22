@@ -498,7 +498,7 @@ const RESOURCES_DATA = {
           { q: "How do I handle GDPR when working with a Romanian software company?", a: "Engagement with a Romanian software company requires only a standard Data Processing Agreement — the same as you would use with a UK or German vendor. No Standard Contractual Clauses required." },
           { q: "Is the quality of Romanian engineers comparable to top offshore India engineers?", a: "At the senior level, yes — and in AI engineering specifically, Romanian senior engineers are competitive with the strongest Indian AI talent. The key difference is consistency: variance in quality within a Romanian senior team is lower." },
           { q: "Which model is better for long-term AI product development?", a: "For long-term AI product development requiring sustained collaboration and architectural judgment, nearshore Romania has a structural advantage: time zone alignment, lower attrition preserving accumulated AI domain knowledge, and cultural alignment with EU/UK product thinking." },
-          { q: "How quickly can I start with a Romanian development team?", a: "7code can present matched engineer profiles within five business days of a signed agreement. First engineers can be active within two to three weeks. Contact office@7code.ro." },
+          { q: "How quickly can I start with a Romanian development team?", a: "We present matched profiles within 72 hours of a clear brief. The start date then depends on your interviews and paperwork, typically two to four weeks." },
         ],
       },
     ],

@@ -556,7 +556,7 @@ const RESOURCES_DATA = {
         a: "For long-term AI product development requiring sustained collaboration and architectural judgment, nearshore Romania has a structural advantage: time zone alignment, lower attrition preserving accumulated AI domain knowledge, and cultural alignment with EU/UK product thinking."
       }, {
         q: "How quickly can I start with a Romanian development team?",
-        a: "7code can present matched engineer profiles within five business days of a signed agreement. First engineers can be active within two to three weeks. Contact office@7code.ro."
+        a: "We present matched profiles within 72 hours of a clear brief. The start date then depends on your interviews and paperwork, typically two to four weeks."
       }]
     }]
   },
