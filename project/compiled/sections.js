@@ -610,8 +610,8 @@ function Services() {
   }, {
     icon: Icon.users,
     slug: "ai-outstaffing",
-    title: "AI Engineering Outstaffing",
-    desc: "Senior AI engineers embedded in your team, matched in 72 hours, monthly rolling contracts, no long-term lock-in."
+    title: "Staff Augmentation Services",
+    desc: "Senior AI and software engineers embedded in your team, matched in 72 hours, monthly rolling contracts, no long-term lock-in."
   }];
   return /*#__PURE__*/React.createElement("section", {
     className: "section section--alt"

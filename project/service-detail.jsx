@@ -243,16 +243,16 @@ const SERVICES_DATA = {
       { q: "What monitoring and observability does 7code build into AI infrastructure?", a: "Standard observability includes: model latency and error rate dashboards, token usage and cost tracking per agent, anomaly detection on output distributions, human-in-the-loop review queues for flagged outputs, and alerting for infrastructure events. 7code typically delivers observability via Grafana, Datadog, or AWS CloudWatch depending on the client’s existing tooling." },
       { q: "How does 7code support migration from legacy infrastructure to cloud agentic architecture?", a: "7code conducts a Legacy Infrastructure Assessment to map existing systems, identify integration points, and define a phased migration path that keeps current operations running throughout. Migration is staged: infrastructure is rebuilt in parallel, workloads are migrated incrementally with rollback capability, and the legacy system is decommissioned only after the new architecture is validated in production." },
     ],
-    next: { slug: "ai-outstaffing", title: "AI Engineering Outstaffing" },
+    next: { slug: "ai-outstaffing", title: "Staff Augmentation Services" },
   },
 
   "ai-outstaffing": {
     slug: "ai-outstaffing",
-    title: "AI Engineering Outstaffing",
-    h1: "IT Staff Augmentation & AI Engineering Outstaffing",
-    shortTitle: "AI Outstaffing",
-    tagline: "Senior AI engineers embedded in your team, matched in days, not months. Your roadmap, your rituals, our engineers.",
-    summary: "The AI talent market is broken for most companies. Senior engineers with production LLM experience are expensive, rare, and not responding to LinkedIn. The teams winning with AI right now aren't the ones with the biggest recruiting budgets, they're the ones who found a smarter way to access the talent. We embed our engineers directly into your team: your Slack, your standups, your sprint cadence. You get the leverage of a specialist without the overhead of a hire.",
+    title: "Staff Augmentation Services",
+    h1: "Staff Augmentation Services: Senior AI & Software Engineers",
+    shortTitle: "Staff Augmentation",
+    tagline: "Senior AI and software engineers from Romania embedded in your team, matched in days, not months. Your roadmap, your rituals, our engineers.",
+    summary: "Staff augmentation adds senior engineers to your own team for as long as you need them: they work in your tools and sprints, under your direction, while 7code employs them. The AI talent market is broken for most companies. Senior engineers with production LLM experience are expensive, rare, and not responding to LinkedIn. The teams winning with AI right now aren't the ones with the biggest recruiting budgets, they're the ones who found a smarter way to access the talent. We embed our engineers directly into your team: your Slack, your standups, your sprint cadence. You get the leverage of a specialist without the overhead of a hire.",
     icon: "users",
     accentColor: "#0891B2",
     stats: [
@@ -263,7 +263,7 @@ const SERVICES_DATA = {
     ],
     problem: {
       title: "The AI talent gap is real. Most companies can't close it by hiring.",
-      body: "A senior AI engineer with production LLM and MLOps experience commands €150–280k in Europe and expects frontier model access, interesting problems, and a team that moves fast. Most product companies outside the top 20 tech firms can't compete on all three. The result: long hiring cycles, expensive mis-hires, or, most commonly, AI initiatives that stall because the right engineer was never in the room. Outstaffing solves this without the risk, the overhead, or the equity dilution of a permanent hire.",
+      body: "A senior AI engineer with production LLM and MLOps experience commands €150–280k in Europe and expects frontier model access, interesting problems, and a team that moves fast. Most product companies outside the top 20 tech firms can't compete on all three. The result: long hiring cycles, expensive mis-hires, or, most commonly, AI initiatives that stall because the right engineer was never in the room. Staff augmentation solves this without the risk, the overhead, or the equity dilution of a permanent hire.",
     },
     whatWeDeliver: [
       { title: "Senior AI & ML engineers", desc: "Engineers with production experience across LLM integration, RAG pipelines, fine-tuning, and MLOps. Matched to your stack, your domain, and the specific problem you're trying to solve, not just keyword-matched." },
@@ -285,8 +285,8 @@ const SERVICES_DATA = {
       { step: "03", title: "Ongoing engagement with a dedicated account lead", desc: "Monthly rolling contract. A dedicated account lead on our side handles performance, feedback, and any escalations, so you get the responsiveness of a direct hire without the HR overhead. Scale up or down with 30 days' notice." },
     ],
     cases: ["numerize", "drum-bun", "lidl-road-safety"],
-    seoTitle: "IT Staff Augmentation Services — Senior Engineers | 7code",
-    metaDescription: "IT staff augmentation from Romania: senior AI and full-stack engineers embedded in your team, from €45/h, monthly rolling. First profiles in 72 hours.",
+    seoTitle: "Staff Augmentation Services — Senior AI & Software Engineers | 7code",
+    metaDescription: "Staff augmentation services from Romania: senior AI and software engineers in your team from €45/h, monthly rolling. First profiles in 72 hours.",
     faqs: [
       { q: "What is IT staff augmentation?", a: "IT staff augmentation means adding external engineers to your own team for as long as you need them. They work inside your tools, standups and sprints, under your direction, while 7code employs them and handles contracts, equipment and replacement. You get senior capacity without a permanent hire." },
       { q: "How much does IT staff augmentation cost with 7code?", a: "Senior engineers start from €45 per hour. You are invoiced monthly for the work done, on a monthly rolling contract. The rate for a specific role depends on seniority and skills; we confirm it together with the matched profiles." },

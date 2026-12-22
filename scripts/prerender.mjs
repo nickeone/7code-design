@@ -39,7 +39,7 @@ const SEO_TITLES = {
   "/service/system-integrations": "System Integration Services for AI Workloads | 7code",
   "/service/ai-automation": "AI Process Automation Services | 7code",
   "/service/cloud-agentic-infra": "Cloud & Agentic Infrastructure for AI Products | 7code",
-  "/service/ai-outstaffing": "IT Staff Augmentation Services — Senior Engineers | 7code",
+  "/service/ai-outstaffing": "Staff Augmentation Services — Senior AI & Software Engineers | 7code",
   "/service/llm-agent-development": "LLM Integration & RAG Development Services | 7code",
   "/solutions": "Business Problems We Solve: Integration, Automation, AI Agents | 7code",
   "/solutions/connect-business-systems": "Connect ERP, CRM & Business Systems Without Replacing Them | 7code",
@@ -162,7 +162,7 @@ const SERVICES = [
   {"slug":"system-integrations","title":"System Integrations","description":"System integrations by 7code: we connect ERPs, CRMs, SaaS tools, data warehouses and legacy systems into one reliable data layer, ready for AI.","ogImage":"/project/uploads/numerize-hero.jpg"},
   {"slug":"ai-automation","title":"AI & Process Automation","description":"AI and process automation by 7code: RAG copilots, agentic workflows and LLM integrations grounded in your data, evaluated and shipped to production.","ogImage":"/project/uploads/wholesum-hero.png"},
   {"slug":"cloud-agentic-infra","title":"Cloud & Agentic Infrastructure","description":"Cloud and agentic infrastructure by 7code: AWS, GCP and Azure foundations for AI products, agent pipelines, vector stores, eval CI and cost optimisation.","ogImage":"/project/uploads/g42-fleet-hero.jpg"},
-  {"slug":"ai-outstaffing","title":"AI Engineering Outstaffing","description":"IT staff augmentation from Romania: senior AI and full-stack engineers embedded in your team, from €45/h, monthly rolling. First profiles in 72 hours.","ogImage":"/project/uploads/7code-share.jpg"},
+  {"slug":"ai-outstaffing","title":"Staff Augmentation Services","description":"Staff augmentation services from Romania: senior AI and software engineers in your team from €45/h, monthly rolling. First profiles in 72 hours.","ogImage":"/project/uploads/7code-share.jpg"},
   {"slug":"product-strategy","title":"Product Strategy & Design","description":"Product strategy and design by 7code. Discovery to design system for AI-native products, UX for streaming, confidence, and fallback paths. Figma to code.","ogImage":"/project/uploads/melsonic-hero.jpg"},
   {"slug":"llm-agent-development","title":"LLM & Agent Development","description":"LLM integration and RAG development: OpenAI and Anthropic integrations, retrieval pipelines, agent workflows and evaluation harnesses for production AI.","ogImage":"/project/uploads/daily8-hero.png"},
 ];

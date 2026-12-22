@@ -110,8 +110,8 @@ function Nav() {
       bullets: ["Cloud-Native Deployments", "Agentic Pipelines & Orchestration", "AI Observability"],
     },
     {
-      icon: Icon.users, title: "AI Engineering Outstaffing", slug: "ai-outstaffing",
-      bullets: ["Dedicated AI Engineers", "Embedded Team Leads", "Domain Specialists"],
+      icon: Icon.users, title: "Staff Augmentation Services", slug: "ai-outstaffing",
+      bullets: ["Senior AI & Software Engineers", "Embedded Team Leads", "Domain Specialists"],
     },
   ];
 
@@ -281,7 +281,7 @@ function Footer() {
               <li><a href="/service/ai-automation">AI &amp; Process Automation</a></li>
               <li><a href="/service/llm-agent-development">LLM &amp; Agent Development</a></li>
               <li><a href="/service/cloud-agentic-infra">Cloud &amp; Agentic Infra</a></li>
-              <li><a href="/service/ai-outstaffing">AI Engineering Outstaffing</a></li>
+              <li><a href="/service/ai-outstaffing">Staff Augmentation Services</a></li>
             </ul>
           </div>
           <div>

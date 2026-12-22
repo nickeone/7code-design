@@ -145,9 +145,9 @@ function Nav() {
     bullets: ["Cloud-Native Deployments", "Agentic Pipelines & Orchestration", "AI Observability"]
   }, {
     icon: Icon.users,
-    title: "AI Engineering Outstaffing",
+    title: "Staff Augmentation Services",
     slug: "ai-outstaffing",
-    bullets: ["Dedicated AI Engineers", "Embedded Team Leads", "Domain Specialists"]
+    bullets: ["Senior AI & Software Engineers", "Embedded Team Leads", "Domain Specialists"]
   }];
 
   // Problem-focused pages (project/solutions.jsx). Kept here so the nav renders before the routes bundle loads.
@@ -422,7 +422,7 @@ function Footer() {
     href: "/service/cloud-agentic-infra"
   }, "Cloud & Agentic Infra")), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("a", {
     href: "/service/ai-outstaffing"
-  }, "AI Engineering Outstaffing")))), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("h4", null, "Expertise"), /*#__PURE__*/React.createElement("ul", null, /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("a", {
+  }, "Staff Augmentation Services")))), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("h4", null, "Expertise"), /*#__PURE__*/React.createElement("ul", null, /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("a", {
     href: "/expertise/healthcare"
   }, "Healthcare")), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("a", {
     href: "/expertise/finance"
