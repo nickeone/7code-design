@@ -352,6 +352,7 @@ function Services() {
         </div>
         <div style={{ textAlign: "center", marginTop: 48 }}>
           <a href="/contact" className="btn btn--cyan">Discuss your project <Icon.arrow /></a>
+          <p style={{ marginTop: 20, color: "var(--slate-500)" }}>Automating a small or mid-sized business? Start with our <a href="/resources/ai-automation-for-smes" style={{ color: "var(--cyan-600)" }}>guide to SME automation: use cases, costs and ROI</a>.</p>
         </div>
       </div>
     </section>

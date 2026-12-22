@@ -7,7 +7,7 @@ const RESOURCES_DATA = {
     title: "AI Automation for SMEs: The Complete Guide (2026)",
     metaDescription: "A practical guide to AI automation for small and medium-sized businesses — use cases, ROI math, build vs buy, and how to get started.",
     datePublished: "2026-05-12",
-    dateModified: "2026-11-13",
+    dateModified: "2026-12-22",
     sections: [
       {
         heading: "Introduction",
@@ -23,14 +23,27 @@ const RESOURCES_DATA = {
       },
       {
         heading: "What Is AI Automation for SMEs?",
-        body: "AI automation for SMEs is the application of artificial intelligence — including machine learning models, large language models (LLMs), and intelligent workflow orchestration — to execute, monitor, and optimise business processes that previously required human effort. It is not RPA (Robotic Process Automation): traditional RPA automates deterministic, rule-based tasks and is brittle. AI automation interprets intent, handles variation, processes unstructured inputs like emails and PDFs, and improves over time. Key components include: workflow orchestration (triggering, sequencing, and monitoring automated processes); an AI decision layer (LLMs that interpret inputs and decide on actions); integration connectors (APIs and middleware connecting the automation to your ERP, CRM, HRIS, or document stores); human-in-the-loop gates (defined checkpoints where humans review AI decisions before consequential actions are taken); and observability (dashboards and alerting so you can see what the automation is doing and catch issues early).",
+        body: "AI automation for SMEs is the application of artificial intelligence — including machine learning models, large language models (LLMs), and intelligent workflow orchestration — to execute, monitor, and optimise business processes that previously required human effort. It is not RPA (Robotic Process Automation): traditional RPA automates deterministic, rule-based tasks and is brittle. AI automation interprets intent, handles variation, processes unstructured inputs like emails and PDFs, and improves over time.",
+      },
+      {
+        heading: "SME Automation Systems: The 5 Parts of a Working Setup",
+        blocks: [
+          { type: "p", text: "An SME automation system is not one tool. It is five parts working together on top of the systems you already use:" },
+          { type: "bullets", items: [
+            "<strong>Workflow orchestration:</strong> triggering, sequencing, and monitoring automated processes.",
+            "<strong>An AI decision layer:</strong> LLMs that interpret inputs and decide on actions.",
+            "<strong>Integration connectors:</strong> APIs and middleware connecting the automation to your ERP, CRM, HRIS, or document stores.",
+            "<strong>Human-in-the-loop gates:</strong> defined checkpoints where humans review AI decisions before consequential actions are taken.",
+            "<strong>Observability:</strong> dashboards and alerting so you can see what the automation is doing and catch issues early.",
+          ]},
+        ],
       },
       {
         heading: "Why Now: The 2026 SME AI Window",
         body: "Three forces have converged to make 2026 the practical inflection point for SME AI adoption. Cost collapse: the cost of AI inference has fallen dramatically since 2023. Open-source maturity: models like Meta's Llama series and Mistral's open-weight releases now match or exceed the capability of proprietary models from 2022. Regulatory clarity: the EU AI Act has made clear that most SME automation use cases — document processing, internal workflow automation, customer service triage — fall into the minimal or limited risk categories. Competitive pressure: companies using AI for process automation are seeing productivity improvements of 20–40% in the specific functions automated.",
       },
       {
-        heading: "5 SME Use Cases",
+        heading: "5 AI Solutions for SMEs: Use Cases",
         body: "1. Operations — Invoice processing automation: an AI document processing pipeline extracts structured data from invoices, performs automated three-way matching against purchase orders in the ERP, and routes exceptions to a human reviewer queue. 2. HR — CV screening and candidate scoring agent: an LLM-based screening agent reads each CV against the job specification, scores candidates on defined criteria, generates a structured summary, and ranks candidates into tiers. 3. Finance — Automated financial reporting and anomaly detection: an automated reporting pipeline pulls data from accounting, CRM, and budget systems, runs reconciliation checks, flags anomalies, and generates a formatted management pack with LLM narrative commentary. 4. Customer service — LLM-powered support agent with human escalation: an LLM agent handles inbound queries, classifies them by type and complexity, resolves routine queries autonomously using RAG against a knowledge base, and escalates complex queries to human agents with a pre-populated context summary. 5. Sales — AI-assisted CRM data enrichment and lead scoring: new leads are automatically enriched with company data, existing records are updated on a rolling basis, and a scoring model trained on historical closed-won data ranks leads by conversion probability.",
         blocks: [
           { type: "p-html", text: "For a sector example, see <a href=\"/blog/reduce-admin-work-medical-clinic\">How to reduce admin work in a medical clinic</a>." },
@@ -72,6 +85,18 @@ const RESOURCES_DATA = {
         ],
       },
       {
+        heading: "What an SME Automation Package Includes and Costs",
+        blocks: [
+          { type: "p", text: "At 7code, the first package is a pilot on one process. You see a working, measured result before you commit to more." },
+          { type: "table", head: ["Step", "What you get", "Time and cost"], rows: [
+            ["Automation pilot", "One process automated on the systems you already use, with accuracy and hours saved measured against how your team works today", "4–6 weeks, from €10,000"],
+            ["Running it", "Hosting, AI usage and monitoring", "Typically a few hundred euros a month, depending on volume"],
+            ["Department sprint", "The rest of the backlog, department by department", "6–12 weeks, scoped after the pilot"],
+          ]},
+          { type: "book-call", title: "Want to know if your process fits the pilot?", text: "Book 20 minutes. Tell us the process, and we'll tell you whether it is worth automating and roughly what it would pay back. If it isn't worth it, we'll say so." },
+        ],
+      },
+      {
         heading: "Build vs. Buy vs. Partner Analysis",
         body: "Build in-house is slow (6–18 months to first result) and expensive in Year 1 (hiring + tooling), but gives full control. Buy SaaS is fast (days–weeks) and low Year 1 cost, but limited to vendor roadmap and licence escalation over time. Partner with an AI agency is medium speed (4–12 weeks), medium cost (project fee), high control (you own the IP), and includes immediate access to AI engineering expertise. 7code's recommendation for most SMEs: use SaaS for commodity functions and partner for automation that is core to your competitive differentiation, involves proprietary data, or requires deep integration with your existing systems.",
         blocks: [
@@ -79,7 +104,7 @@ const RESOURCES_DATA = {
         ],
       },
       {
-        heading: "How to Choose an AI Automation Partner",
+        heading: "How to Choose the Best AI Automation Company for Your SME",
         blocks: [
           { type: "p", text: "Choose a partner that starts with one process, measures it, and builds on the systems you already use. How a partner answers the questions below tells you more than its portfolio." },
           { type: "table", head: ["Ask", "A good answer", "A warning sign"], rows: [

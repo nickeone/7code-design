@@ -650,7 +650,17 @@ function Services() {
   }, /*#__PURE__*/React.createElement("a", {
     href: "/contact",
     className: "btn btn--cyan"
-  }, "Discuss your project ", /*#__PURE__*/React.createElement(Icon.arrow, null)))));
+  }, "Discuss your project ", /*#__PURE__*/React.createElement(Icon.arrow, null)), /*#__PURE__*/React.createElement("p", {
+    style: {
+      marginTop: 20,
+      color: "var(--slate-500)"
+    }
+  }, "Automating a small or mid-sized business? Start with our ", /*#__PURE__*/React.createElement("a", {
+    href: "/resources/ai-automation-for-smes",
+    style: {
+      color: "var(--cyan-600)"
+    }
+  }, "guide to SME automation: use cases, costs and ROI"), "."))));
 }
 
 // Testimonials, verified Clutch reviews, 2x2 grid with client photos
