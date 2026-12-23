@@ -257,9 +257,9 @@ const SERVICES_DATA = {
     accentColor: "#0891B2",
     stats: [
       { v: "72 hrs", l: "to first matched profile" },
-      { v: "Senior only", l: "5+ yrs production AI" },
+      { v: "Senior only", l: "AI and software engineers" },
       { v: "30 days", l: "scale up or down" },
-      { v: "6 industries", l: "domain coverage" },
+      { v: "From €45/h", l: "invoiced monthly" },
     ],
     problem: {
       title: "The AI talent gap is real. Most companies can't close it by hiring.",
@@ -276,12 +276,12 @@ const SERVICES_DATA = {
     techStack: {
       "AI & ML profiles": ["PyTorch", "Hugging Face", "LangChain", "LlamaIndex", "pgvector"],
       "Product engineering": ["React", "Next.js", "TypeScript", "Node.js", "Python"],
-      "Infrastructure": ["AWS", "GCP", "Kubernetes", "Terraform", "Docker"],
+      "Infrastructure": ["AWS", "Azure", "Kubernetes", "Terraform", "Docker"],
       "Evaluation & ops": ["RAGAS", "Braintrust", "Datadog", "OpenTelemetry"],
     },
     process: [
       { step: "01", title: "Requirements and matching, 72 hours", desc: "We scope the role together: skills, seniority, timezone, domain knowledge, and team fit. Within 72 hours we present 2–3 matched profiles with a technical summary and relevant project history attached to each. No generic CVs." },
-      { step: "02", title: "Two-week embedded trial", desc: "The engineer joins your team for a trial sprint, real work, your codebase, your processes. If the fit isn't right technically or culturally, we replace at no cost and no delay. Most engagements pass the trial and move straight to ongoing." },
+      { step: "02", title: "Interviews and start", desc: "You interview the matched engineers and choose who joins. The start date depends on your interviews and paperwork, typically two to four weeks after a clear brief." },
       { step: "03", title: "Ongoing engagement with a dedicated account lead", desc: "Monthly rolling contract. A dedicated account lead on our side handles performance, feedback, and any escalations, so you get the responsiveness of a direct hire without the HR overhead. Scale up or down with 30 days' notice." },
     ],
     saServices: {
@@ -329,8 +329,8 @@ const SERVICES_DATA = {
       { q: "How quickly can 7code place engineers in my team?", a: "We present matched profiles within 72 hours of a clear brief. The start date then depends on your interviews and paperwork, typically two to four weeks." },
       { q: "Does 7code operate a senior-only policy for outstaffing?", a: "Yes. 7code’s outstaffing service places senior engineers only — defined as a minimum of five years of professional experience, with specific AI/ML domain depth. This policy exists because clients using outstaffing typically need engineers who can operate independently, make sound technical decisions without oversight, and integrate quickly without extended ramp-up periods." },
       { q: "How does 7code protect IP and confidentiality for outstaffing clients?", a: "All outstaffing engagements are covered by a comprehensive NDA signed before any technical discussions begin. Engineers placed at client sites sign individual confidentiality agreements as part of their engagement terms. IP developed during the engagement belongs to the client by default. 7code’s standard contract includes explicit IP assignment clauses — clients can also use their own paper." },
-      { q: "What does the onboarding process look like for a 7code outstaffing engagement?", a: "Onboarding begins with a two-day technical immersion: engineers review the client’s codebase, architecture docs, and toolchain, then meet key stakeholders. By end of week one, they are typically contributing to the active sprint. 7code provides an onboarding checklist and assigns a technical lead as a point of contact for the first 30 days." },
-      { q: "How long do AI outstaffing engagements typically last?", a: "Most 7code outstaffing engagements run for six to twenty-four months. The minimum engagement is three months to ensure meaningful ramp-up and delivery. Engagements are governed by rolling monthly terms after the initial period, with a standard 30-day notice clause. Long-term clients often expand team size over time as product scope grows." },
+      { q: "What does the onboarding process look like for a 7code outstaffing engagement?", a: "The engineer joins your team on your codebase, tools and processes, and you lead the work. 7code employs them and handles contracts and payroll, and checks in with you every two weeks on how it's going." },
+      { q: "How long do AI outstaffing engagements typically last?", a: "As long as you need the engineer. Contracts are monthly rolling: you scale up or down with 30 days' notice, and billing is monthly for the hours worked." },
     ],
     resourceLinks: [
       { text: "Compare staff augmentation vs dedicated team", url: "/resources/staff-augmentation-vs-dedicated-team" },
