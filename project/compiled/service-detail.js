@@ -536,7 +536,7 @@ const SERVICES_DATA = {
       terms: {
         title: "Terms, in short",
         head: ["What", "How it works at 7code"],
-        rows: [["Rate", "Senior engineers from €45/h; the exact rate depends on seniority and skills"], ["Billing", "Invoiced monthly for the hours worked"], ["Contract", "Monthly rolling; scale up or down with 30 days' notice"], ["Profiles", "Matched profiles within 72 hours of a clear brief"], ["Start", "Typically two to four weeks, depending on your interviews and paperwork"], ["Check-ins", "A short call with you every two weeks on how the engineer is doing"]]
+        rows: [["Rate", "Senior engineers from €45/h; the exact rate depends on seniority and skills"], ["Billing", "Invoiced monthly"], ["Contract", "Monthly rolling; scale up or down with 30 days' notice"], ["Profiles", "Matched profiles within 72 hours of a clear brief"], ["Start", "Typically two to four weeks, depending on your interviews and paperwork"], ["Check-ins", "A short call with you every two weeks on how the engineer is doing"]]
       },
       compare: {
         title: "Staff augmentation vs dedicated team vs project outsourcing",
@@ -579,7 +579,7 @@ const SERVICES_DATA = {
       a: "The engineer joins your team on your codebase, tools and processes, and you lead the work. 7code employs them and handles contracts and payroll, and checks in with you every two weeks on how it's going."
     }, {
       q: "How long do AI outstaffing engagements typically last?",
-      a: "As long as you need the engineer. Contracts are monthly rolling: you scale up or down with 30 days' notice, and billing is monthly for the hours worked."
+      a: "As long as you need the engineer. Contracts are monthly rolling: you scale up or down with 30 days' notice, and billing is monthly."
     }],
     resourceLinks: [{
       text: "Compare staff augmentation vs dedicated team",

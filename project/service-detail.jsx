@@ -299,7 +299,7 @@ const SERVICES_DATA = {
         head: ["What", "How it works at 7code"],
         rows: [
           ["Rate", "Senior engineers from €45/h; the exact rate depends on seniority and skills"],
-          ["Billing", "Invoiced monthly for the hours worked"],
+          ["Billing", "Invoiced monthly"],
           ["Contract", "Monthly rolling; scale up or down with 30 days' notice"],
           ["Profiles", "Matched profiles within 72 hours of a clear brief"],
           ["Start", "Typically two to four weeks, depending on your interviews and paperwork"],
@@ -330,7 +330,7 @@ const SERVICES_DATA = {
       { q: "Does 7code operate a senior-only policy for outstaffing?", a: "Yes. 7code’s outstaffing service places senior engineers only — defined as a minimum of five years of professional experience, with specific AI/ML domain depth. This policy exists because clients using outstaffing typically need engineers who can operate independently, make sound technical decisions without oversight, and integrate quickly without extended ramp-up periods." },
       { q: "How does 7code protect IP and confidentiality for outstaffing clients?", a: "All outstaffing engagements are covered by a comprehensive NDA signed before any technical discussions begin. Engineers placed at client sites sign individual confidentiality agreements as part of their engagement terms. IP developed during the engagement belongs to the client by default. 7code’s standard contract includes explicit IP assignment clauses — clients can also use their own paper." },
       { q: "What does the onboarding process look like for a 7code outstaffing engagement?", a: "The engineer joins your team on your codebase, tools and processes, and you lead the work. 7code employs them and handles contracts and payroll, and checks in with you every two weeks on how it's going." },
-      { q: "How long do AI outstaffing engagements typically last?", a: "As long as you need the engineer. Contracts are monthly rolling: you scale up or down with 30 days' notice, and billing is monthly for the hours worked." },
+      { q: "How long do AI outstaffing engagements typically last?", a: "As long as you need the engineer. Contracts are monthly rolling: you scale up or down with 30 days' notice, and billing is monthly." },
     ],
     resourceLinks: [
       { text: "Compare staff augmentation vs dedicated team", url: "/resources/staff-augmentation-vs-dedicated-team" },
