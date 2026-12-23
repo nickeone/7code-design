@@ -158,7 +158,7 @@ function Nav() {
     slug: "connect-business-systems"
   }, {
     icon: Icon.cpu,
-    title: "Automate manual processes",
+    title: "Business process automation",
     desc: "Invoices, approvals and documents without manual effort",
     slug: "automate-business-processes"
   }, {

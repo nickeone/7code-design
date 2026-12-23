@@ -118,7 +118,7 @@ function Nav() {
   // Problem-focused pages (project/solutions.jsx). Kept here so the nav renders before the routes bundle loads.
   const solutions = [
     { icon: Icon.globe, title: "Connect business systems", desc: "ERP, CRM and finance tools that share data automatically", slug: "connect-business-systems" },
-    { icon: Icon.cpu,   title: "Automate manual processes", desc: "Invoices, approvals and documents without manual effort", slug: "automate-business-processes" },
+    { icon: Icon.cpu,   title: "Business process automation", desc: "Invoices, approvals and documents without manual effort", slug: "automate-business-processes" },
     { icon: Icon.zap,   title: "AI agents for operations", desc: "Agents that gather data, decide the next step and act", slug: "ai-agents-for-business-operations" },
   ];
 

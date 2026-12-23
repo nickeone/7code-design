@@ -124,7 +124,7 @@ const SOLUTIONS_DATA = {
 
   "automate-business-processes": {
     slug: "automate-business-processes",
-    navTitle: "Automate manual processes",
+    navTitle: "Business process automation",
     navDesc: "Invoices, approvals and documents without manual effort",
     eyebrow: "Business process automation",
     h1: "Business process automation services.",
@@ -192,6 +192,11 @@ const SOLUTIONS_DATA = {
           { title: "Testing and deployment", desc: "We test the full workflow, including wrong inputs, missing data, failed operations and exceptions." },
           { title: "Monitoring and improvement", desc: "We monitor results against the original baseline and refine the solution as requirements change." },
         ],
+      },
+      {
+        type: "cases", eyebrow: "Proof of work", title: "Document and invoice automation we've shipped",
+        intro: "Automation built into a platform our client already runs, used across thousands of customer accounts.",
+        slugs: ["numerize"],
       },
       {
         type: "roi", eyebrow: "Measuring ROI", title: "How do you measure the ROI of business process automation?",
