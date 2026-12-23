@@ -516,6 +516,34 @@ const SERVICES_DATA = {
       title: "Ongoing engagement with a dedicated account lead",
       desc: "Monthly rolling contract. A dedicated account lead on our side handles performance, feedback, and any escalations, so you get the responsiveness of a direct hire without the HR overhead. Scale up or down with 30 days' notice."
     }],
+    saServices: {
+      eyebrow: "Staff augmentation services",
+      title: "How our staff augmentation services work",
+      intro: "Senior engineers from Romania join your team for as long as you need them. You lead the work; 7code employs them, handles contracts and payroll, and checks in with you on how it's going.",
+      roles: [{
+        title: "Full-stack engineers",
+        desc: "JavaScript and TypeScript (React, Node.js) and Python engineers who work in your codebase, your sprints and your review process."
+      }, {
+        title: "AI engineers",
+        desc: "Engineers who build LLM integrations, retrieval (RAG) and AI agents into your product, and who code with AI tools every day."
+      }, {
+        title: "Cloud engineers",
+        desc: "AWS and Azure engineers for infrastructure, deployment pipelines and keeping production running."
+      }, {
+        title: "Microsoft specialists",
+        desc: "Microsoft 365 and Power Platform engineers for automations, apps and integrations on the Microsoft stack."
+      }],
+      terms: {
+        title: "Terms, in short",
+        head: ["What", "How it works at 7code"],
+        rows: [["Rate", "Senior engineers from €45/h; the exact rate depends on seniority and skills"], ["Billing", "Invoiced monthly for the hours worked"], ["Contract", "Monthly rolling; scale up or down with 30 days' notice"], ["Profiles", "Matched profiles within 72 hours of a clear brief"], ["Start", "Typically two to four weeks, depending on your interviews and paperwork"], ["Check-ins", "A short call with you every two weeks on how the engineer is doing"]]
+      },
+      compare: {
+        title: "Staff augmentation vs dedicated team vs project outsourcing",
+        head: ["Model", "Best when"],
+        rows: [["Staff augmentation", "You have a tech lead and a backlog, and need more senior capacity. You direct the work."], ["Dedicated team", "You want a team to own a product area end to end. You set priorities; the team runs as one unit."], ["Project outsourcing", "The scope is fixed and you want a delivered result. The vendor directs the work to the agreed scope."]]
+      }
+    },
     cases: ["numerize", "drum-bun", "lidl-road-safety"],
     seoTitle: "Staff Augmentation Services — Senior AI & Software Engineers | 7code",
     metaDescription: "Staff augmentation services from Romania: senior AI and software engineers in your team from €45/h, monthly rolling. First profiles in 72 hours.",
@@ -825,7 +853,65 @@ function ServiceDetailPage({
     style: {
       color: "var(--ink)"
     }
-  }, "Shipped:"), " ", d.proof)))))), /*#__PURE__*/React.createElement("section", {
+  }, "Shipped:"), " ", d.proof)))))), svc.saServices && /*#__PURE__*/React.createElement("section", {
+    className: "section section--alt"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "container"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "section-head reveal"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "eyebrow"
+  }, svc.saServices.eyebrow), /*#__PURE__*/React.createElement("h2", null, svc.saServices.title), /*#__PURE__*/React.createElement("p", null, svc.saServices.intro)), /*#__PURE__*/React.createElement("div", {
+    className: "svc-deliver-grid"
+  }, svc.saServices.roles.map((d, i) => /*#__PURE__*/React.createElement("div", {
+    key: i,
+    className: "svc-deliver-card reveal"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "svc-deliver-num"
+  }, "0", i + 1), /*#__PURE__*/React.createElement("h3", null, d.title), /*#__PURE__*/React.createElement("p", null, d.desc)))), [svc.saServices.terms, svc.saServices.compare].map((t, k) => /*#__PURE__*/React.createElement("div", {
+    key: k,
+    style: {
+      marginTop: 56
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "section-head reveal"
+  }, /*#__PURE__*/React.createElement("h3", {
+    style: {
+      fontSize: 26
+    }
+  }, t.title)), /*#__PURE__*/React.createElement("dl", {
+    className: "reveal",
+    style: {
+      margin: 0,
+      background: "#fff",
+      border: "1px solid var(--slate-200)",
+      borderRadius: 16,
+      overflow: "hidden"
+    }
+  }, t.rows.map((r, i) => /*#__PURE__*/React.createElement("div", {
+    key: i,
+    style: {
+      display: "flex",
+      flexWrap: "wrap",
+      columnGap: 24,
+      rowGap: 4,
+      padding: "18px 24px",
+      borderTop: i ? "1px solid var(--slate-200)" : "none"
+    }
+  }, /*#__PURE__*/React.createElement("dt", {
+    style: {
+      flex: "0 0 220px",
+      maxWidth: "100%",
+      fontWeight: 600,
+      color: "var(--ink)"
+    }
+  }, r[0]), /*#__PURE__*/React.createElement("dd", {
+    style: {
+      flex: "1 1 280px",
+      margin: 0,
+      color: "var(--slate-600)"
+    }
+  }, r[1])))))))), /*#__PURE__*/React.createElement("section", {
     className: "section"
   }, /*#__PURE__*/React.createElement("div", {
     className: "container"

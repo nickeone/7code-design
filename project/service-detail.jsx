@@ -284,6 +284,38 @@ const SERVICES_DATA = {
       { step: "02", title: "Two-week embedded trial", desc: "The engineer joins your team for a trial sprint, real work, your codebase, your processes. If the fit isn't right technically or culturally, we replace at no cost and no delay. Most engagements pass the trial and move straight to ongoing." },
       { step: "03", title: "Ongoing engagement with a dedicated account lead", desc: "Monthly rolling contract. A dedicated account lead on our side handles performance, feedback, and any escalations, so you get the responsiveness of a direct hire without the HR overhead. Scale up or down with 30 days' notice." },
     ],
+    saServices: {
+      eyebrow: "Staff augmentation services",
+      title: "How our staff augmentation services work",
+      intro: "Senior engineers from Romania join your team for as long as you need them. You lead the work; 7code employs them, handles contracts and payroll, and checks in with you on how it's going.",
+      roles: [
+        { title: "Full-stack engineers", desc: "JavaScript and TypeScript (React, Node.js) and Python engineers who work in your codebase, your sprints and your review process." },
+        { title: "AI engineers", desc: "Engineers who build LLM integrations, retrieval (RAG) and AI agents into your product, and who code with AI tools every day." },
+        { title: "Cloud engineers", desc: "AWS and Azure engineers for infrastructure, deployment pipelines and keeping production running." },
+        { title: "Microsoft specialists", desc: "Microsoft 365 and Power Platform engineers for automations, apps and integrations on the Microsoft stack." },
+      ],
+      terms: {
+        title: "Terms, in short",
+        head: ["What", "How it works at 7code"],
+        rows: [
+          ["Rate", "Senior engineers from €45/h; the exact rate depends on seniority and skills"],
+          ["Billing", "Invoiced monthly for the hours worked"],
+          ["Contract", "Monthly rolling; scale up or down with 30 days' notice"],
+          ["Profiles", "Matched profiles within 72 hours of a clear brief"],
+          ["Start", "Typically two to four weeks, depending on your interviews and paperwork"],
+          ["Check-ins", "A short call with you every two weeks on how the engineer is doing"],
+        ],
+      },
+      compare: {
+        title: "Staff augmentation vs dedicated team vs project outsourcing",
+        head: ["Model", "Best when"],
+        rows: [
+          ["Staff augmentation", "You have a tech lead and a backlog, and need more senior capacity. You direct the work."],
+          ["Dedicated team", "You want a team to own a product area end to end. You set priorities; the team runs as one unit."],
+          ["Project outsourcing", "The scope is fixed and you want a delivered result. The vendor directs the work to the agreed scope."],
+        ],
+      },
+    },
     cases: ["numerize", "drum-bun", "lidl-road-safety"],
     seoTitle: "Staff Augmentation Services — Senior AI & Software Engineers | 7code",
     metaDescription: "Staff augmentation services from Romania: senior AI and software engineers in your team from €45/h, monthly rolling. First profiles in 72 hours.",
@@ -489,6 +521,41 @@ function ServiceDetailPage({ slug = "ai-product-engineering" }) {
                 </div>
               ))}
             </div>
+          </div>
+        </section>
+      )}
+
+      {/* ── Staff augmentation services (optional) ─────────── */}
+      {svc.saServices && (
+        <section className="section section--alt">
+          <div className="container">
+            <div className="section-head reveal">
+              <span className="eyebrow">{svc.saServices.eyebrow}</span>
+              <h2>{svc.saServices.title}</h2>
+              <p>{svc.saServices.intro}</p>
+            </div>
+            <div className="svc-deliver-grid">
+              {svc.saServices.roles.map((d, i) => (
+                <div key={i} className="svc-deliver-card reveal">
+                  <div className="svc-deliver-num">0{i + 1}</div>
+                  <h3>{d.title}</h3>
+                  <p>{d.desc}</p>
+                </div>
+              ))}
+            </div>
+            {[svc.saServices.terms, svc.saServices.compare].map((t, k) => (
+              <div key={k} style={{ marginTop: 56 }}>
+                <div className="section-head reveal"><h3 style={{ fontSize: 26 }}>{t.title}</h3></div>
+                <dl className="reveal" style={{ margin: 0, background: "#fff", border: "1px solid var(--slate-200)", borderRadius: 16, overflow: "hidden" }}>
+                  {t.rows.map((r, i) => (
+                    <div key={i} style={{ display: "flex", flexWrap: "wrap", columnGap: 24, rowGap: 4, padding: "18px 24px", borderTop: i ? "1px solid var(--slate-200)" : "none" }}>
+                      <dt style={{ flex: "0 0 220px", maxWidth: "100%", fontWeight: 600, color: "var(--ink)" }}>{r[0]}</dt>
+                      <dd style={{ flex: "1 1 280px", margin: 0, color: "var(--slate-600)" }}>{r[1]}</dd>
+                    </div>
+                  ))}
+                </dl>
+              </div>
+            ))}
           </div>
         </section>
       )}
