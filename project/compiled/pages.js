@@ -2329,6 +2329,22 @@ function PrivacyPolicyPage() {
     style: uls
   }, /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("strong", null, "Legal basis: "), "Article 6(1)(b) GDPR \u2014 steps prior to entering into a contract."), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("strong", null, "Purpose: "), "Respond to your enquiry and prepare a commercial offer."), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("strong", null, "Retention: "), "12 months from last contact, then deleted or anonymised.")), /*#__PURE__*/React.createElement("h3", {
     style: h3s
+  }, "Job Applications"), /*#__PURE__*/React.createElement("p", {
+    style: ps
+  }, "When you apply through our ", /*#__PURE__*/React.createElement("a", {
+    href: "/careers",
+    style: {
+      color: "var(--cyan-600)"
+    }
+  }, "careers page"), ", we collect: Name, Email address, Phone number, Location, LinkedIn profile, Role, Skills and experience, English level, Notice periods, Preferred form of collaboration, Expected compensation, CV."), /*#__PURE__*/React.createElement("ul", {
+    style: uls
+  }, /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("strong", null, "Purpose: "), "Assess your application for current and future roles and, if you agree, propose you to our clients, partners and recruitment platforms for projects that match your profile."), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("strong", null, "What we share: "), "Your name, CV and work experience, only after you tick the consent box in the application form. Some of these clients, partners and platforms may be outside the EU/EEA."), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("strong", null, "Legal basis: "), "Article 6(1)(b) GDPR \u2014 steps prior to entering into a contract; Article 6(1)(a) GDPR \u2014 your consent, for future roles and for sharing your profile."), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("strong", null, "Retention: "), "24 months from last contact, then deleted or anonymised."), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("strong", null, "Withdrawing consent: "), "Email ", /*#__PURE__*/React.createElement("a", {
+    href: "mailto:office@7code.ro",
+    style: {
+      color: "var(--cyan-600)"
+    }
+  }, "office@7code.ro"), " at any time. We then stop sharing your profile.")), /*#__PURE__*/React.createElement("h3", {
+    style: h3s
   }, "Website Analytics"), /*#__PURE__*/React.createElement("p", {
     style: ps
   }, "If you accept analytics cookies, we use Google Analytics to collect anonymised data: IP address (anonymised), Browser and device type, Pages visited, time on page, referrer."), /*#__PURE__*/React.createElement("ul", {
@@ -2341,7 +2357,9 @@ function PrivacyPolicyPage() {
     style: ps
   }, "We share data only with the following processors under signed Data Processing Agreements:"), /*#__PURE__*/React.createElement("ul", {
     style: uls
-  }, /*#__PURE__*/React.createElement("li", null, "Google Ireland Ltd \u2014 Google Analytics"), /*#__PURE__*/React.createElement("li", null, "Email provider \u2014 to receive and respond to contact form submissions")), /*#__PURE__*/React.createElement("p", {
+  }, /*#__PURE__*/React.createElement("li", null, "Google Ireland Ltd \u2014 Google Analytics, and storage of job applications and CVs"), /*#__PURE__*/React.createElement("li", null, "Email provider \u2014 to receive and respond to contact form submissions")), /*#__PURE__*/React.createElement("p", {
+    style: ps
+  }, "If you apply for a job and give your consent, we also share your name, CV and work experience with clients, partners and recruitment platforms, as described in section 2."), /*#__PURE__*/React.createElement("p", {
     style: ps
   }, "We never sell or rent your personal data.")), /*#__PURE__*/React.createElement("div", {
     key: "s4"
@@ -2457,7 +2475,7 @@ function PrivacyPolicyPage() {
       fontSize: 13,
       marginTop: 8
     }
-  }, "Last updated: May 2026")), /*#__PURE__*/React.createElement("div", {
+  }, "Last updated: December 2026")), /*#__PURE__*/React.createElement("div", {
     key: "s9"
   }, /*#__PURE__*/React.createElement("h2", {
     style: h2s

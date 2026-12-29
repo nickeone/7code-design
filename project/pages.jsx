@@ -1445,6 +1445,15 @@ function PrivacyPolicyPage() {
                 <li><strong>Purpose: </strong>Respond to your enquiry and prepare a commercial offer.</li>
                 <li><strong>Retention: </strong>12 months from last contact, then deleted or anonymised.</li>
               </ul>
+              <h3 style={h3s}>Job Applications</h3>
+              <p style={ps}>When you apply through our <a href="/careers" style={{ color: "var(--cyan-600)" }}>careers page</a>, we collect: Name, Email address, Phone number, Location, LinkedIn profile, Role, Skills and experience, English level, Notice periods, Preferred form of collaboration, Expected compensation, CV.</p>
+              <ul style={uls}>
+                <li><strong>Purpose: </strong>Assess your application for current and future roles and, if you agree, propose you to our clients, partners and recruitment platforms for projects that match your profile.</li>
+                <li><strong>What we share: </strong>Your name, CV and work experience, only after you tick the consent box in the application form. Some of these clients, partners and platforms may be outside the EU/EEA.</li>
+                <li><strong>Legal basis: </strong>Article 6(1)(b) GDPR — steps prior to entering into a contract; Article 6(1)(a) GDPR — your consent, for future roles and for sharing your profile.</li>
+                <li><strong>Retention: </strong>24 months from last contact, then deleted or anonymised.</li>
+                <li><strong>Withdrawing consent: </strong>Email <a href="mailto:office@7code.ro" style={{ color: "var(--cyan-600)" }}>office@7code.ro</a> at any time. We then stop sharing your profile.</li>
+              </ul>
               <h3 style={h3s}>Website Analytics</h3>
               <p style={ps}>If you accept analytics cookies, we use Google Analytics to collect anonymised data: IP address (anonymised), Browser and device type, Pages visited, time on page, referrer.</p>
               <ul style={uls}>
@@ -1456,9 +1465,10 @@ function PrivacyPolicyPage() {
               <h2 style={h2s}>3. Who We Share Data With</h2>
               <p style={ps}>We share data only with the following processors under signed Data Processing Agreements:</p>
               <ul style={uls}>
-                <li>Google Ireland Ltd — Google Analytics</li>
+                <li>Google Ireland Ltd — Google Analytics, and storage of job applications and CVs</li>
                 <li>Email provider — to receive and respond to contact form submissions</li>
               </ul>
+              <p style={ps}>If you apply for a job and give your consent, we also share your name, CV and work experience with clients, partners and recruitment platforms, as described in section 2.</p>
               <p style={ps}>We never sell or rent your personal data.</p>
             </div>,
             <div key="s4">
@@ -1520,7 +1530,7 @@ function PrivacyPolicyPage() {
             <div key="s8">
               <h2 style={h2s}>8. Changes to This Policy</h2>
               <p style={ps}>We may update this Privacy &amp; Cookie Policy from time to time. The current version is always published on this page with the latest update date.</p>
-              <p style={{ color: "var(--slate-400)", fontSize: 13, marginTop: 8 }}>Last updated: May 2026</p>
+              <p style={{ color: "var(--slate-400)", fontSize: 13, marginTop: 8 }}>Last updated: December 2026</p>
             </div>,
             <div key="s9">
               <h2 style={h2s}>9. Contact</h2>
