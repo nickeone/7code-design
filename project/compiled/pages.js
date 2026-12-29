@@ -888,6 +888,7 @@ function CareersPage() {
     noticeInterview: "",
     collab: [],
     salary: "",
+    consentShare: false,
     website: ""
   };
   const [form, setForm] = useStateP(empty);
@@ -938,6 +939,7 @@ function CareersPage() {
     if (form.linkedin && !/linkedin\.com\//i.test(form.linkedin)) errs.linkedin = "Paste your LinkedIn profile URL";
     if (form.collab.length === 0) errs.collab = "Pick at least one";
     if (!cv) errs.cv = "Please attach your CV";
+    if (!form.consentShare) errs.consentShare = "Please tick this box to send your application";
     setErrors(errs);
     if (Object.keys(errs).length > 0) {
       const first = document.querySelector(".field--error");
@@ -954,6 +956,7 @@ function CareersPage() {
       const payload = {
         ...form,
         collab: form.collab.join(", "),
+        consentShare: form.consentShare ? "Yes" : "",
         cvName: cv.name,
         cvType: cv.type,
         cvData: await readBase64(cv)
@@ -1172,6 +1175,41 @@ function CareersPage() {
     x2: "12",
     y2: "15"
   })), /*#__PURE__*/React.createElement("span", null, cv ? cv.name : "Choose a file"), /*#__PURE__*/React.createElement("small", null, cv ? (cv.size / 1024 / 1024).toFixed(1) + " MB" : "PDF, DOC or DOCX, up to " + CAREERS_MAX_CV_MB + " MB"))), /*#__PURE__*/React.createElement("div", {
+    className: "field" + (errors.consentShare ? " field--error" : "")
+  }, /*#__PURE__*/React.createElement("label", {
+    htmlFor: "cv-consentShare",
+    style: {
+      display: "flex",
+      alignItems: "flex-start",
+      gap: 10,
+      fontWeight: 400,
+      fontSize: 14,
+      lineHeight: 1.5,
+      cursor: "pointer"
+    }
+  }, /*#__PURE__*/React.createElement("input", {
+    id: "cv-consentShare",
+    name: "consentShare",
+    type: "checkbox",
+    "aria-required": "true",
+    checked: form.consentShare,
+    onChange: e => setForm({
+      ...form,
+      consentShare: e.target.checked
+    }),
+    style: {
+      width: 18,
+      height: 18,
+      minWidth: 18,
+      marginTop: 2,
+      padding: 0,
+      accentColor: "var(--cyan-700)"
+    }
+  }), /*#__PURE__*/React.createElement("span", null, "I agree that 7code may share my name, CV and work experience with its clients, partners and recruitment platforms, to propose me for projects that match my profile. I can withdraw this at any time by writing to office@7code.ro. ", /*#__PURE__*/React.createElement("span", {
+    className: "careers-req"
+  }, "*"))), errors.consentShare && /*#__PURE__*/React.createElement("span", {
+    className: "field-error"
+  }, errors.consentShare)), /*#__PURE__*/React.createElement("div", {
     className: "careers-hp",
     "aria-hidden": "true"
   }, /*#__PURE__*/React.createElement("label", {

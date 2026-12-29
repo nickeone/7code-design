@@ -668,7 +668,7 @@ function CareersPage() {
     "Careers at 7code — Apply as a Software Engineer",
     "Apply to work with 7code, AI-native software engineering company in Cluj-Napoca, Romania. Send your experience and CV in a few minutes."
   );
-  const empty = { email: "", name: "", phone: "", location: "", linkedin: "", role: "", tech: "", english: "", noticeStart: "", noticeInterview: "", collab: [], salary: "", website: "" };
+  const empty = { email: "", name: "", phone: "", location: "", linkedin: "", role: "", tech: "", english: "", noticeStart: "", noticeInterview: "", collab: [], salary: "", consentShare: false, website: "" };
   const [form, setForm] = useStateP(empty);
   const [cv, setCv] = useStateP(null);
   const [errors, setErrors] = useStateP({});
@@ -702,6 +702,7 @@ function CareersPage() {
     if (form.linkedin && !/linkedin\.com\//i.test(form.linkedin)) errs.linkedin = "Paste your LinkedIn profile URL";
     if (form.collab.length === 0) errs.collab = "Pick at least one";
     if (!cv) errs.cv = "Please attach your CV";
+    if (!form.consentShare) errs.consentShare = "Please tick this box to send your application";
     setErrors(errs);
     if (Object.keys(errs).length > 0) {
       const first = document.querySelector(".field--error");
@@ -712,7 +713,7 @@ function CareersPage() {
     setServerError(null);
     try {
       if (!CAREERS_ENDPOINT) throw new Error("preview");
-      const payload = { ...form, collab: form.collab.join(", "), cvName: cv.name, cvType: cv.type, cvData: await readBase64(cv) };
+      const payload = { ...form, collab: form.collab.join(", "), consentShare: form.consentShare ? "Yes" : "", cvName: cv.name, cvType: cv.type, cvData: await readBase64(cv) };
       // text/plain keeps this a simple request (no CORS preflight) for Apps Script.
       const res = await fetch(CAREERS_ENDPOINT, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(payload) });
       const data = await res.json();
@@ -818,6 +819,15 @@ function CareersPage() {
                       <small>{cv ? (cv.size / 1024 / 1024).toFixed(1) + " MB" : "PDF, DOC or DOCX, up to " + CAREERS_MAX_CV_MB + " MB"}</small>
                     </label>
                   </CareersField>
+
+                  {/* Unticked by default. The answer is saved in the "Consent to share CV" column. */}
+                  <div className={"field" + (errors.consentShare ? " field--error" : "")}>
+                    <label htmlFor="cv-consentShare" style={{ display: "flex", alignItems: "flex-start", gap: 10, fontWeight: 400, fontSize: 14, lineHeight: 1.5, cursor: "pointer" }}>
+                      <input id="cv-consentShare" name="consentShare" type="checkbox" aria-required="true" checked={form.consentShare} onChange={(e) => setForm({ ...form, consentShare: e.target.checked })} style={{ width: 18, height: 18, minWidth: 18, marginTop: 2, padding: 0, accentColor: "var(--cyan-700)" }} />
+                      <span>I agree that 7code may share my name, CV and work experience with its clients, partners and recruitment platforms, to propose me for projects that match my profile. I can withdraw this at any time by writing to office@7code.ro. <span className="careers-req">*</span></span>
+                    </label>
+                    {errors.consentShare && <span className="field-error">{errors.consentShare}</span>}
+                  </div>
 
                   <div className="careers-hp" aria-hidden="true">
                     <label htmlFor="cv-website">Website</label>

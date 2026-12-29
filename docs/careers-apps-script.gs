@@ -44,6 +44,7 @@ const COLUMNS = [
   ["What is the desired form of collaboration", "collab"],
   ["Upload you", "cvUrl"],
   ["Expected salary", "salary"],
+  ["Consent to share CV", "consentShare"], // "Yes" when the box on /careers was ticked
 ];
 
 function doPost(e) {
