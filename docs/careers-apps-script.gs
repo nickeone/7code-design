@@ -15,7 +15,7 @@
  *   4. Copy the web app URL into CAREERS_ENDPOINT in project/pages.jsx.
  *
  * Live: Apps Script project "7code Careers page to Job Application Sheet"
- * (nicu.mardari@7code.ro), web app deployment "Careers page v1", version 2.
+ * (nicu.mardari@7code.ro), web app deployment version 3 (29 Dec 2026, adds "Consent to share CV").
  * To change it: edit there, then Deploy → Manage deployments → edit →
  * New version (keeps the same URL).
  */
