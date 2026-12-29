@@ -2217,7 +2217,9 @@ const tdStyle = {
   fontSize: 14,
   lineHeight: 1.6
 };
-function LegalContactBlock() {
+function LegalContactBlock({
+  address = "Onisifor Ghibu 20A, Cluj-Napoca, 400185, Romania"
+}) {
   return /*#__PURE__*/React.createElement("div", {
     style: {
       marginTop: 40,
@@ -2251,7 +2253,7 @@ function LegalContactBlock() {
     style: {
       color: "var(--cyan-600)"
     }
-  }, "+4 0774 542 081")), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("strong", null, "Address: "), "Onisifor Ghibu 20A, Cluj-Napoca, 400185, Romania"), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("strong", null, "Contact form: "), /*#__PURE__*/React.createElement("a", {
+  }, "+4 0774 542 081")), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("strong", null, "Address: "), address), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("strong", null, "Contact form: "), /*#__PURE__*/React.createElement("a", {
     href: "/contact",
     style: {
       color: "var(--cyan-600)"
@@ -2312,7 +2314,7 @@ function PrivacyPolicyPage() {
     style: h2s
   }, "1. Data Controller"), /*#__PURE__*/React.createElement("ul", {
     style: uls
-  }, /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("strong", null, "Legal name: "), "SEVEN CODE DEVELOPMENT SRL"), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("strong", null, "CUI: "), "38088795"), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("strong", null, "Address: "), "Onisifor Ghibu 20A, Cluj-Napoca, 400185, Romania"), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("strong", null, "Email: "), /*#__PURE__*/React.createElement("a", {
+  }, /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("strong", null, "Legal name: "), "SEVEN CODE DEVELOPMENT SRL"), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("strong", null, "CUI: "), "38088795"), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("strong", null, "Address: "), "Soporului 8/191, Cluj-Napoca, 400482, Romania"), /*#__PURE__*/React.createElement("li", null, /*#__PURE__*/React.createElement("strong", null, "Email: "), /*#__PURE__*/React.createElement("a", {
     href: "mailto:office@7code.ro",
     style: {
       color: "var(--cyan-600)"
@@ -2479,7 +2481,9 @@ function PrivacyPolicyPage() {
     key: "s9"
   }, /*#__PURE__*/React.createElement("h2", {
     style: h2s
-  }, "9. Contact"), /*#__PURE__*/React.createElement(LegalContactBlock, null))].filter(Boolean))));
+  }, "9. Contact"), /*#__PURE__*/React.createElement(LegalContactBlock, {
+    address: "Soporului 8/191, Cluj-Napoca, 400482, Romania"
+  }))].filter(Boolean))));
 }
 
 // ──────────────────────────────────────────────────────────────────

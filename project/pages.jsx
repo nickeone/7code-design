@@ -1375,14 +1375,14 @@ window.FAQPage = FAQPage;
 const thStyle = { padding: "10px 12px", textAlign: "left", fontWeight: 600, fontSize: 13, letterSpacing: ".04em", borderBottom: "1px solid var(--slate-200)", color: "var(--ink)" };
 const tdStyle = { padding: "10px 12px", borderBottom: "1px solid var(--slate-200)", color: "var(--slate-700)", verticalAlign: "top", fontSize: 14, lineHeight: 1.6 };
 
-function LegalContactBlock() {
+function LegalContactBlock({ address = "Onisifor Ghibu 20A, Cluj-Napoca, 400185, Romania" }) {
   return (
     <div style={{ marginTop: 40, padding: 28, background: "var(--bg-alt)", borderRadius: "var(--radius-lg)", border: "1px solid var(--slate-200)" }}>
       <h3 style={{ margin: "0 0 16px", fontSize: 16 }}>Get in touch</h3>
       <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "grid", gap: 8, fontSize: 15, color: "var(--slate-700)" }}>
         <li><strong>Email: </strong><a href="mailto:office@7code.ro" style={{ color: "var(--cyan-600)" }}>office@7code.ro</a></li>
         <li><strong>Phone: </strong><a href="tel:+40774542081" style={{ color: "var(--cyan-600)" }}>+4 0774 542 081</a></li>
-        <li><strong>Address: </strong>Onisifor Ghibu 20A, Cluj-Napoca, 400185, Romania</li>
+        <li><strong>Address: </strong>{address}</li>
         <li><strong>Contact form: </strong><a href="/contact" style={{ color: "var(--cyan-600)" }}>7code.tech/contact</a></li>
       </ul>
     </div>
@@ -1432,7 +1432,7 @@ function PrivacyPolicyPage() {
               <ul style={uls}>
                 <li><strong>Legal name: </strong>SEVEN CODE DEVELOPMENT SRL</li>
                 <li><strong>CUI: </strong>38088795</li>
-                <li><strong>Address: </strong>Onisifor Ghibu 20A, Cluj-Napoca, 400185, Romania</li>
+                <li><strong>Address: </strong>Soporului 8/191, Cluj-Napoca, 400482, Romania</li>
                 <li><strong>Email: </strong><a href="mailto:office@7code.ro" style={{ color: "var(--cyan-600)" }}>office@7code.ro</a></li>
               </ul>
             </div>,
@@ -1534,7 +1534,7 @@ function PrivacyPolicyPage() {
             </div>,
             <div key="s9">
               <h2 style={h2s}>9. Contact</h2>
-              <LegalContactBlock />
+              <LegalContactBlock address="Soporului 8/191, Cluj-Napoca, 400482, Romania" />
             </div>,
           ].filter(Boolean)}
         </div>
